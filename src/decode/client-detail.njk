@@ -1,0 +1,85 @@
+---
+pagination:
+  data: clients
+  size: 1
+  alias: client
+  addAllPagesToCollections: true
+permalink: "/decode/clients/{{ client.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ client.name }} 机场推荐与订阅导入教程"
+  description: "2026年适合 {{ client.name }} 使用的机场怎么选？汇总 {{ client.name }} 官方下载途径、支持系统、配置边界与导入失败排查。"
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": {{ (client.name ~ " 客户端配置边界与订阅适配指南") | jsonString | safe }},
+      "description": {{ client.summary | jsonString | safe }},
+      "dateModified": "{{ client.updatedAt }}",
+      "inLanguage": "zh-CN",
+      "author": { "@type": "Organization", "name": {{ site.author | jsonString | safe }} }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "网络解码", "item": "{{ site.url }}/decode/" },
+        { "@type": "ListItem", "position": 3, "name": {{ client.name | jsonString | safe }}, "item": "{{ site.url }}/decode/clients/{{ client.slug }}/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+<article class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/decode/">教程与测评</a> / <span>{{ client.name }}</span>
+  </nav>
+
+  <header class="reading-measure pb-2" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
+    <p class="section-kicker">CLIENT GUIDE · 机场客户端教程</p>
+    <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ client.name }} 机场推荐与客户端使用教程</h1>
+    <p class="hero-lead">{{ client.summary }}</p>
+  </header>
+
+  <div class="grid-12 mt-3">
+    <section class="col-span-6 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.2rem;">系统矩阵与官方来源</h2>
+      <dl class="spec-dl">
+        <dt>底层核心</dt><dd>{{ client.kernel }}</dd>
+        <dt>支持系统</dt><dd>{{ client.platforms | join(" / ") }}</dd>
+        <dt>授权与开源协议</dt><dd>{{ client.license }}</dd>
+        <dt>最近核对</dt><dd>{{ client.updatedAt }}</dd>
+      </dl>
+      <div class="mt-2">
+        <a href="{{ client.officialSource }}" target="_blank" rel="nofollow noopener" class="btn btn--sm btn--primary">访问官方项目/商店主页 ↗</a>
+      </div>
+    </section>
+
+    <section class="col-span-6 editorial-box editorial-box--tint">
+      <h2 class="serif-heading mb-1" style="font-size:1.2rem;">技术规格与常见故障点</h2>
+      <dl class="spec-dl">
+        {% for row in client.matrix %}
+        <dt>{{ row.item }}</dt><dd style="font-family:var(--font-sans);text-align:end;">{{ row.detail }}</dd>
+        {% endfor %}
+      </dl>
+    </section>
+
+    <section class="col-span-12 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.2rem;">必须知道的功能边界与安全警示</h2>
+      <ul style="display:grid;gap:0.55rem;list-style:disc;padding-inline-start:1.3rem;">
+        {% for b in client.boundaries %}
+        <li>{{ b }}</li>
+        {% endfor %}
+      </ul>
+      <div class="mt-2 flex-wrap-gap">
+        <a href="/select/directory/" class="btn btn--sm">查看56家服务商链接核验目录</a>
+        <a href="/clinic/clients/" class="btn btn--sm">进入客户端问题诊所</a>
+      </div>
+    </section>
+  </div>
+</article>

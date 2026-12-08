@@ -1,0 +1,60 @@
+{
+  "tracks": [
+    {
+      "code": "01",
+      "id": "select",
+      "label": "HOT",
+      "zhLabel": "机场推荐",
+      "url": "/select/",
+      "items": [
+        { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026机场选购四步法与合作席位说明" },
+        { "label": "56家机场排行榜与目录大全", "url": "/select/directory/", "desc": "全量机场序列、官网链接核验与人工队列" },
+        { "label": "便宜机场与按量计费攻略", "url": "/select/budget/", "desc": "月付、不限时流量包与性价比拆解" },
+        { "label": "ChatGPT与流媒体解锁机场", "url": "/select/use-cases/", "desc": "AI工具、Netflix、Disney+与TikTok选法" },
+        { "label": "机场优惠码与一元试用指南", "url": "/select/offers/", "desc": "试用测试清单与优惠活动防坑" },
+        { "label": "机场套餐真实算价器", "url": "/lab/cost/", "desc": "一键算清月均成本与每 GB 单价" },
+        { "label": "多机场参数并排对比", "url": "/lab/compare/", "desc": "对比56家机场已核验档案信息" }
+      ]
+    },
+    {
+      "code": "02",
+      "id": "decode",
+      "label": "GUIDE",
+      "zhLabel": "教程与测评",
+      "url": "/decode/",
+      "items": [
+        { "label": "机场使用教程总索引", "url": "/decode/", "desc": "客户端下载、订阅导入与线路常识" },
+        { "label": "Clash机场与Verge教程", "url": "/decode/clients/clash-verge-rev/", "desc": "Windows/Mac 主力客户端教程" },
+        { "label": "小火箭Shadowrocket教程", "url": "/decode/clients/shadowrocket/", "desc": "iPhone / iPad 苹果用户导入订阅指南" },
+        { "label": "v2rayN与安卓v2rayNG教程", "url": "/decode/clients/v2rayn/", "desc": "电脑与安卓手机常见导入配置" },
+        { "label": "sing-box与Hiddify客户端", "url": "/decode/clients/sing-box/", "desc": "新一代轻量通用客户端介绍" },
+        { "label": "IPLC / IEPL专线与中转区别", "url": "/decode/network/routes-and-transit/", "desc": "看懂专线机场为什么贵、晚高峰稳不稳" },
+        { "label": "原生IP、住宅IP与防封常识", "url": "/decode/network/ip-reputation/", "desc": "为什么能看视频却打不开 ChatGPT" },
+        { "label": "机场常见问题189问百科", "url": "/clinic/basics/", "desc": "连不上、全红、节点倍率等全解答" }
+      ]
+    },
+    {
+      "code": "03",
+      "id": "explore",
+      "label": "TOOLS",
+      "zhLabel": "常用海外资源",
+      "url": "/explore/ai/",
+      "items": [
+        { "label": "AI工具官网大全", "url": "/explore/ai/", "desc": "ChatGPT、Claude、Gemini、Cursor 官方入口" },
+        { "label": "海外学习与学术网站", "url": "/explore/sites/", "desc": "arXiv、Wikipedia、公开课直达索引" },
+        { "label": "常用海外手机App", "url": "/explore/apps/", "desc": "Telegram、Notion、密码管理工具" },
+        { "label": "海外流媒体视频平台", "url": "/explore/media/", "desc": "YouTube、Netflix、Disney+ 地区边界" },
+        { "label": "开发者与网速检测工具", "url": "/explore/developer/", "desc": "GitHub、IP归属查询与延迟丢包检测" }
+      ]
+    }
+  ],
+  "footerPolicyLinks": [
+    { "label": "测评标准与客观声明", "url": "/policy/editorial/" },
+    { "label": "合作推广与佣金披露", "url": "/policy/affiliate/" },
+    { "label": "隐私安全声明", "url": "/policy/privacy/" },
+    { "label": "链接纠错与更正反馈", "url": "/policy/corrections/" },
+    { "label": "关于机场严选", "url": "/about/" },
+    { "label": "RSS 文章订阅", "url": "/feed.xml" },
+    { "label": "全站 Sitemap", "url": "/sitemap.xml" }
+  ]
+}

@@ -1,0 +1,109 @@
+<div class="directory-module" data-directory-root>
+  <div class="table-toolbar" role="region" aria-label="目录筛选控件">
+    <div style="flex:1 1 220px;">
+      <label for="dir-search" class="visually-hidden">搜索机场名字或注册域名</label>
+      <input id="dir-search" type="search" placeholder="输入机场名称或域名筛选（如 极连云、光年梯）…" data-dir-search style="inline-size:100%;">
+    </div>
+    <div>
+      <label for="dir-status-filter" class="visually-hidden">按核验状态筛选</label>
+      <select id="dir-status-filter" data-dir-status>
+        <option value="all">全部机场 ({{ providers.length }}家)</option>
+        <option value="sponsored">合作推荐前三席 (极连云/光年梯/大佬云)</option>
+        <option value="link_verified">官网链接已安全核验 (HTTPS可用)</option>
+        <option value="manual_review">待人工核验队列 (暂不放外链)</option>
+        <option value="has_logo">已展示品牌图标 (Logo)</option>
+      </select>
+    </div>
+    <p class="mono" style="font-size:0.8rem;color:var(--muted-ink);margin-inline-start:auto;" data-dir-count>
+      当前显示 {{ providers.length }} / {{ providers.length }} 家
+    </p>
+  </div>
+
+  <p id="dir-live-status" role="status" class="visually-hidden"></p>
+
+  <div tabindex="0" role="region" aria-labelledby="dir-table-caption" class="table-wrapper">
+    <table class="data-table" id="provider-directory-table">
+      <caption id="dir-table-caption">
+        2026 机场排行榜与 56 家机场注册入口安全核验台账（第 1–3 为合作推荐席位，4–56 按固定顺位排列；未实测的价格/协议/专线保持待核验，绝不编造虚假评分）
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col" data-type="number" aria-sort="ascending">
+            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">顺位</button>
+          </th>
+          <th scope="col" data-type="string">
+            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">品牌与图标</button>
+          </th>
+          <th scope="col" data-type="string">
+            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">席位属性</button>
+          </th>
+          <th scope="col" data-type="string">
+            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">链接安全状态</button>
+          </th>
+          <th scope="col">价格 / 协议 / 线路</th>
+          <th scope="col">档案与核验入口</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in providers %}
+        <tr
+          data-order="{{ p.displayOrder }}"
+          data-name="{{ p.name | lower }}"
+          data-host="{{ p.probeHost | lower }}"
+          data-placement="{{ p.placement }}"
+          data-verification="{{ p.verification }}"
+          data-has-logo="{{ 'true' if p.logo else 'false' }}"
+        >
+          <td class="mono" data-value="{{ p.displayOrder }}">#{{ p.displayOrder | padOrder }}</td>
+          <th scope="row" data-value="{{ p.name }}">
+            <div class="provider-identity">
+              {% if p.logo %}
+              <img
+                src="{{ p.logo.localPath }}"
+                alt="{{ p.name }} 品牌图标"
+                width="{{ p.logo.width }}"
+                height="{{ p.logo.height }}"
+                loading="lazy"
+                class="provider-logo provider-logo--sm"
+              >
+              {% else %}
+              <span class="provider-monogram provider-monogram--sm" aria-hidden="true">{{ p.name | initials }}</span>
+              {% endif %}
+              <div>
+                <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;">{{ p.name }}</a>
+                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">{{ p.dossierCode }} · {{ p.probeHost }}</div>
+              </div>
+            </div>
+          </th>
+          <td data-value="{{ p.placement }}">
+            {% if p.placement == 'sponsored' %}
+            <span class="badge badge--sponsored">合作推荐席位</span>
+            {% else %}
+            <span class="badge">目录收录</span>
+            {% endif %}
+          </td>
+          <td data-value="{{ p.verification }}">
+            {% if p.publishLink %}
+            <span class="badge badge--verified">HTTPS已核验 ({{ p.probeHttpStatus }})</span>
+            {% else %}
+            <span class="badge badge--manual">人工队列 · 暂不外链</span>
+            <div style="font-size:0.74rem;color:var(--vermilion-ink);margin-block-start:0.2rem;">{{ p.manualQueueReasons | join('；') }}</div>
+            {% endif %}
+          </td>
+          <td class="mono" style="font-size:0.8rem;color:var(--muted-ink);">
+            待核验 (null)
+          </td>
+          <td>
+            <div class="flex-wrap-gap">
+              <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看档案</a>
+              {% if p.publishLink %}
+              <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">直达官网注册 ↗</a>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>

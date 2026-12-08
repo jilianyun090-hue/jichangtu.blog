@@ -1,0 +1,40 @@
+---
+layout: layouts/base.njk
+title: 机场客户端教程与专线科普：Clash、小火箭、v2rayN、IPLC专线全解
+description: 汇总Clash Verge Rev、Shadowrocket小火箭、v2rayN/NG、Quantumult X、Surge、Stash、sing-box与Hiddify客户端教程，以及IPLC/IEPL专线、原生IP科普。
+permalink: /decode/index.html
+---
+<section class="container section-band">
+  <p class="section-kicker">02 教程与测评 · 机场怎么用 &amp; 客户端大全</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">机场客户端下载教程与线路技术科普</h1>
+  <p class="hero-lead reading-measure">
+    买完机场不知道怎么连？节点全红或 ChatGPT 报错怎么办？这里整理了 8 款主流代理软件（Clash、小火箭、v2rayN 等）的官方下载出处、使用边界，以及 IPLC/IEPL 专线和原生 IP 的大白话解释。
+  </p>
+
+  <h2 class="serif-heading mt-3 mb-2" style="font-size:1.45rem;">一、8 款常用机场客户端使用指南</h2>
+  <div class="grid-12">
+    {% for c in clients %}
+    <article class="col-span-3 editorial-box">
+      <p class="mono" style="font-size:0.74rem;color:var(--vermilion-ink);">{{ c.kernel }}</p>
+      <h3 class="serif-heading mt-1 mb-1" style="font-size:1.12rem;">
+        <a href="/decode/clients/{{ c.slug }}/" style="text-decoration:none;">{{ c.name }} 教程</a>
+      </h3>
+      <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.65rem;">{{ c.summary }}</p>
+      <p class="mono" style="font-size:0.74rem;">{{ c.platforms | join(" · ") }}</p>
+    </article>
+    {% endfor %}
+  </div>
+
+  <h2 class="serif-heading mt-3 mb-2" style="font-size:1.45rem;">二、机场线路、原生 IP 与故障排查科普</h2>
+  <div class="grid-12">
+    {% for nt in networkTopics %}
+    <article class="col-span-4 editorial-box editorial-box--tint">
+      <p class="mono" style="font-size:0.76rem;color:var(--vermilion-ink);">{{ nt.code }}</p>
+      <h3 class="serif-heading mt-1 mb-1" style="font-size:1.18rem;">
+        <a href="/decode/network/{{ nt.slug }}/" style="text-decoration:none;">{{ nt.title }}</a>
+      </h3>
+      <p style="font-size:0.9rem;color:var(--muted-ink);">{{ nt.summary }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

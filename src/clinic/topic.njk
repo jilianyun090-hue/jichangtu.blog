@@ -1,0 +1,110 @@
+---
+pagination:
+  data: clinic.topics
+  size: 1
+  alias: topic
+  addAllPagesToCollections: true
+permalink: "/clinic/{{ topic.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ topic.title }}（收录{{ topic.count }}问）— 问题诊所"
+  description: "{{ topic.summary }} 全量收录并解答本分类下 {{ topic.count }} 条真实用户检索疑问。"
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "name": {{ (topic.title ~ " — 问题诊所") | jsonString | safe }},
+      "url": "{{ site.url }}/clinic/{{ topic.slug }}/",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+        {% for item in topic.questions %}
+        {
+          "@type": "Question",
+          "name": {{ item.question | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ item.answer | jsonString | safe }}
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "问题诊所", "item": "{{ site.url }}/clinic/basics/" },
+        { "@type": "ListItem", "position": 3, "name": {{ topic.title | jsonString | safe }}, "item": "{{ site.url }}/clinic/{{ topic.slug }}/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+<section class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <span>机场常见问题大百科 ({{ clinic.totalQuestions }}问)</span> / <span>{{ topic.code }}</span>
+  </nav>
+
+  <header class="reading-measure" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
+    <p class="section-kicker">{{ topic.code }} · 机场 189 问 · 本类 {{ topic.count }} 问</p>
+    <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ topic.title }}</h1>
+    <p class="hero-lead">{{ topic.summary }}</p>
+  </header>
+
+  <!-- 专题切换导航 -->
+  <nav aria-label="问题诊所六大专题" class="flex-wrap-gap mt-2 mb-2">
+    {% for t in clinic.topics %}
+    <a
+      href="/clinic/{{ t.slug }}/"
+      class="btn btn--sm {% if t.slug == topic.slug %}btn--primary{% endif %}"
+      {% if t.slug == topic.slug %}aria-current="page"{% endif %}
+    >
+      {{ t.code }} {{ t.title }} ({{ t.count }})
+    </a>
+    {% endfor %}
+  </nav>
+
+  <div class="grid-12 mt-2">
+    <aside class="col-span-4">
+      <div class="editorial-box editorial-box--tint mb-2">
+        <h2 class="serif-heading mb-1" style="font-size:1.15rem;">诊断决策树</h2>
+        <ol style="display:grid;gap:0.65rem;list-style:decimal;padding-inline-start:1.2rem;font-size:0.9rem;">
+          {% for step in topic.diagnosisSteps %}
+          <li>{{ step }}</li>
+          {% endfor %}
+        </ol>
+        <div class="mt-2">
+          <a href="{{ topic.relatedUrl }}" class="btn btn--sm btn--primary">{{ topic.relatedLabel }} →</a>
+        </div>
+      </div>
+
+      <div class="editorial-box">
+        <h2 class="serif-heading mb-1" style="font-size:1.05rem;">本页问题快速锚点</h2>
+        <ul style="display:grid;gap:0.35rem;font-size:0.82rem;max-block-size:420px;overflow-y:auto;">
+          {% for item in topic.questions %}
+          <li><a href="#{{ item.id }}" style="text-decoration:none;">#{{ item.index }} {{ item.question }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </aside>
+
+    <section class="col-span-8" aria-label="{{ topic.title }}问答列表">
+      {% for item in topic.questions %}
+      <details class="clinic-item" id="{{ item.id }}" {% if loop.index <= 3 %}open{% endif %}>
+        <summary class="clinic-summary">
+          <span>{{ item.question }}</span>
+        </summary>
+        <div class="clinic-answer">
+          <p>{{ item.answer }}</p>
+          <p class="mono mt-1" style="font-size:0.74rem;">锚点ID: #{{ item.id }} · 原始题号: {{ item.index }}</p>
+        </div>
+      </details>
+      {% endfor %}
+    </section>
+  </div>
+</section>

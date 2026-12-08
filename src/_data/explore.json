@@ -1,0 +1,69 @@
+{
+  "updatedAt": "2026-12-08",
+  "disclaimer": "以下所有海外平台均仅录入官方主站链接、公开价格模式、账号地区与权限要求核验结果；受当地网络条件、服务商风控及账号政策影响，机场严选不保证任何外部平台的可访问性。",
+  "categories": [
+    {
+      "slug": "ai",
+      "code": "EX-01",
+      "title": "AI 工具与模型工作流",
+      "subtitle": "大语言模型、代码助手与多模态协作平台的官方入口、账号与地区限制核验",
+      "items": [
+        { "name": "ChatGPT (OpenAI)", "officialUrl": "https://chatgpt.com/", "region": "部分受支持国家/地区（非中国大陆）", "pricing": "免费基础版 + Plus ($20/月) / Team", "platforms": "Web / iOS / Android / macOS / Windows", "authRequirements": "邮箱注册 + 高信誉非风险 IP；部分地区需手机号", "updatedAt": "2026-12-08" },
+        { "name": "Claude (Anthropic)", "officialUrl": "https://claude.ai/", "region": "美/英/日/欧等受支持地区（风控极严）", "pricing": "免费限量 + Pro ($20/月)", "platforms": "Web / iOS / Android / 桌面端", "authRequirements": "支持地区手机号验证 + 低共享风控出口 IP", "updatedAt": "2026-12-08" },
+        { "name": "Gemini (Google)", "officialUrl": "https://gemini.google.com/", "region": "全球多数 Google 服务区（非中国大陆）", "pricing": "免费 + Google One AI Premium", "platforms": "Web / Android / iOS", "authRequirements": "Google 账号（建议账号归属地与常用出口稳定）", "updatedAt": "2026-12-08" },
+        { "name": "Perplexity AI", "officialUrl": "https://www.perplexity.ai/", "region": "全球开放（部分功能受区域合规影响）", "pricing": "免费 + Pro ($20/月)", "platforms": "Web / iOS / Android / macOS", "authRequirements": "邮箱/Google 账号即可", "updatedAt": "2026-12-08" },
+        { "name": "Cursor", "officialUrl": "https://www.cursor.com/", "region": "全球可用（调用底层模型受模型商地域条款约束）", "pricing": "Hobby 免费限量 + Pro ($20/月)", "platforms": "Windows / macOS / Linux", "authRequirements": "GitHub/邮箱登录；内置 Claude/GPT 模型受地区限制", "updatedAt": "2026-12-08" }
+      ]
+    },
+    {
+      "slug": "sites",
+      "code": "EX-02",
+      "title": "海外知识平台与学术站点",
+      "subtitle": "技术文档、学术预印本、开源社区与开放课程平台官方索引",
+      "items": [
+        { "name": "arXiv", "officialUrl": "https://arxiv.org/", "region": "全球公开开放获取", "pricing": "完全免费", "platforms": "Web / API", "authRequirements": "浏览免注册；投稿需学术认证", "updatedAt": "2026-12-08" },
+        { "name": "MDN Web Docs", "officialUrl": "https://developer.mozilla.org/", "region": "全球公开", "pricing": "完全免费", "platforms": "Web", "authRequirements": "无需账号即可查阅全量标准文档", "updatedAt": "2026-12-08" },
+        { "name": "MIT OpenCourseWare", "officialUrl": "https://ocw.mit.edu/", "region": "全球公开", "pricing": "完全免费（CC 协议）", "platforms": "Web / 视频镜像", "authRequirements": "免注册直接下载讲义与视频", "updatedAt": "2026-12-08" },
+        { "name": "Wikipedia", "officialUrl": "https://www.wikipedia.org/", "region": "国际社区维护（部分地区访问受限）", "pricing": "完全免费无广告", "platforms": "Web / iOS / Android", "authRequirements": "阅读免账号", "updatedAt": "2026-12-08" },
+        { "name": "Internet Archive", "officialUrl": "https://archive.org/", "region": "美国非营利馆藏（部分地区访问不稳定）", "pricing": "免费", "platforms": "Web / CLI", "authRequirements": "普通检索免登录；借阅电子书需免费账号", "updatedAt": "2026-12-08" }
+      ]
+    },
+    {
+      "slug": "apps",
+      "code": "EX-03",
+      "title": "海外移动应用与跨端效率软件",
+      "subtitle": "系统兼容性、商店分区规则与隐私权限检查要点",
+      "items": [
+        { "name": "Telegram", "officialUrl": "https://telegram.org/", "region": "跨国通讯（部分地区需代理接入）", "pricing": "基础免费 + Premium 订阅", "platforms": "iOS / Android / Desktop / Web", "authRequirements": "手机号注册（强烈建议开启两步验证密码与隐藏手机号）", "updatedAt": "2026-12-08" },
+        { "name": "Notion", "officialUrl": "https://www.notion.so/", "region": "全球（部分商业制裁区除外）", "pricing": "个人免费 + Plus/AI 付费", "platforms": "Web / Windows / macOS / iOS / Android", "authRequirements": "邮箱/SSO；离线编辑能力较弱需稳定联网", "updatedAt": "2026-12-08" },
+        { "name": "Obsidian", "officialUrl": "https://obsidian.md/", "region": "全球本地优先", "pricing": "个人完全免费；官方 Sync 付费", "platforms": "Windows / macOS / Linux / iOS / Android", "authRequirements": "纯本地 Markdown，无需登录即可使用全部核心功能", "updatedAt": "2026-12-08" },
+        { "name": "Bitwarden", "officialUrl": "https://bitwarden.com/", "region": "全球（支持开源自托管）", "pricing": "个人基础免费 / Premium $10/年", "platforms": "全平台浏览器插件与客户端", "authRequirements": "主密码 + 2FA；切勿在任何站点复用主密码", "updatedAt": "2026-12-08" }
+      ]
+    },
+    {
+      "slug": "media",
+      "code": "EX-04",
+      "title": "全球影音平台与内容授权边界",
+      "subtitle": "版权地区锁、同户限制与出口 IP 属性说明",
+      "items": [
+        { "name": "YouTube", "officialUrl": "https://www.youtube.com/", "region": "全球多数地区（非中国大陆）", "pricing": "含广告免费 + Premium 会员", "platforms": "Web / iOS / Android / TV", "authRequirements": "观看无需特殊 IP 解锁；跨区买会员近年来风控极严", "updatedAt": "2026-12-08" },
+        { "name": "Netflix", "officialUrl": "https://www.netflix.com/", "region": "分国家版权库（非中国大陆）", "pricing": "分地区定价（含广告基础/标准/4K高级）", "platforms": "Web / App / TV", "authRequirements": "强烈检测非自制剧 IP 归属及“同户设备”网络一致性", "updatedAt": "2026-12-08" },
+        { "name": "Disney+", "officialUrl": "https://www.disneyplus.com/", "region": "分地区上架", "pricing": "月付/年付订阅", "platforms": "Web / iOS / Android / TV", "authRequirements": "对广播 IP 及部分机房 IP 屏蔽较严格", "updatedAt": "2026-12-08" },
+        { "name": "Spotify", "officialUrl": "https://open.spotify.com/", "region": "按账号注册区提供曲库", "pricing": "免费（14天漫游限制）+ Premium", "platforms": "全平台", "authRequirements": "免费账户在异国 IP 停留超过 14 天需与账号区一致重新登录", "updatedAt": "2026-12-08" }
+      ]
+    },
+    {
+      "slug": "developer",
+      "code": "EX-05",
+      "title": "独立开发者工具箱与网络检测",
+      "subtitle": "代码托管、包管理、云部署与浏览器端连接诊断工具",
+      "items": [
+        { "name": "GitHub", "officialUrl": "https://github.com/", "region": "全球", "pricing": "免费 + Pro/Team", "platforms": "Web / CLI / Desktop", "authRequirements": "建议开启 Passkey 或 TOTP 2FA；Git 代理需单独配置", "updatedAt": "2026-12-08" },
+        { "name": "Cloudflare", "officialUrl": "https://www.cloudflare.com/", "region": "全球边缘网络", "pricing": "Free 套餐极慷慨 + 按量付费", "platforms": "Web / Wrangler CLI", "authRequirements": "邮箱注册；Pages/Workers 适合静态站", "updatedAt": "2026-12-08" },
+        { "name": "ipinfo.io", "officialUrl": "https://ipinfo.io/", "region": "全球", "pricing": "免费查询 + API 配额", "platforms": "Web / curl", "authRequirements": "用于核验当前出口 IP 的 ASN、城市与 Hosting/ISP 属性", "updatedAt": "2026-12-08" },
+        { "name": "Cloudflare Speed Test", "officialUrl": "https://speed.cloudflare.com/", "region": "全球", "pricing": "免费", "platforms": "浏览器", "authRequirements": "可观测下载/上传抖动（Jitter）、延迟与分组丢包率", "updatedAt": "2026-12-08" },
+        { "name": "DNSLeakTest", "officialUrl": "https://www.dnsleaktest.com/", "region": "全球", "pricing": "免费", "platforms": "浏览器", "authRequirements": "排查代理开启后本地 ISP DNS 是否依然泄漏直连请求", "updatedAt": "2026-12-08" }
+      ]
+    }
+  ]
+}

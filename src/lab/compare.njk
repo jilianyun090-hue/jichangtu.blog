@@ -1,0 +1,69 @@
+---
+layout: layouts/base.njk
+title: 56家机场并排对比工具：合作席位与安全核验对照
+description: 任选3家机场并排对比顺位、合作推荐属性、官网HTTPS安全核验结果与待测参数状态，不编造虚假打分。
+permalink: /lab/compare/index.html
+---
+<section class="container section-band" data-compare-lab>
+  <p class="section-kicker">LAB 02 · 多机场对比</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.7rem);margin-block:0.4rem 0.85rem;">多机场参数并排对比器</h1>
+  <p class="hero-lead reading-measure">
+    从全量 56 家台账中任选三席进行并排对照。所有尚缺实际测试的商业参数（价格、协议、线路、解锁与退款政策）严格显示为“待核验 (null)”。
+  </p>
+
+  <div class="lab-form-grid mt-2 mb-2 editorial-box editorial-box--tint">
+    {% for slot in [0, 1, 2] %}
+    <div class="field-group">
+      <label for="compare-slot-{{ slot }}">对比席位 {{ slot + 1 }}</label>
+      <select id="compare-slot-{{ slot }}" data-compare-select>
+        {% for p in providers %}
+        <option value="{{ p.slug }}" {% if loop.index0 == slot %}selected{% endif %}>
+          #{{ p.displayOrder | padOrder }} {{ p.name }} ({{ "合作席位" if p.placement == "sponsored" else "目录" }})
+        </option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="compare-table-cap">
+    <table class="data-table">
+      <caption id="compare-table-cap">三席品牌档案并排对照表</caption>
+      <thead>
+        <tr>
+          <th scope="col">对比维度</th>
+          <th scope="col" data-compare-col="0">席位 1</th>
+          <th scope="col" data-compare-col="1">席位 2</th>
+          <th scope="col" data-compare-col="2">席位 3</th>
+        </tr>
+      </thead>
+      <tbody data-compare-tbody>
+        <tr>
+          <th scope="row">档案加载状态</th>
+          <td colspan="3">正在初始化对比数据…（请确认浏览器已启用 JavaScript，或前往 <a href="/select/directory/">全量目录表</a> 查看）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script type="application/json" id="compare-providers-data">
+    [
+      {% for p in providers %}
+      {
+        "displayOrder": {{ p.displayOrder }},
+        "name": {{ p.name | jsonString | safe }},
+        "slug": {{ p.slug | jsonString | safe }},
+        "dossierCode": {{ p.dossierCode | jsonString | safe }},
+        "placement": {{ p.placement | jsonString | safe }},
+        "publishLink": {{ p.publishLink }},
+        "registrationUrl": {{ p.registrationUrl | jsonString | safe }},
+        "probeHost": {{ p.probeHost | jsonString | safe }},
+        "probeHttpStatus": {{ p.probeHttpStatus if p.probeHttpStatus !== null else "null" }},
+        "manualQueueReasons": {{ p.manualQueueReasons | jsonString | safe }},
+        "evidenceCount": {{ p.evidence.length }},
+        "hasLogo": {{ "true" if p.logo else "false" }}
+      }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  </script>
+</section>

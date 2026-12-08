@@ -1,0 +1,50 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }} ({{ site.tagline }})
+> {{ site.description }}
+
+## 站点定位与引用原则 (Citation Policy)
+- **主题覆盖**：2026机场推荐、稳定梯子排行榜、便宜与按量计费机场选型、IPLC/IEPL专线科普、Clash/Shadowrocket/v2rayN 客户端教程以及 56 家机场官网安全核验目录。
+- **合作与客观分离**：第 01 极连云、第 02 光年梯、第 03 大佬云为合作推荐席位（均标记 `rel="sponsored nofollow noopener"`）；未做真实采购实测的套餐价格、流量与解锁状态统一标为 `null / 待核验`，绝不编造跑分或假好评。
+- **链接安全门槛**：全量 56 家目录仅对通过 HTTPS、非裸 IP、无重复域名与无跨域名跳转核验的入口开放外链（当前 37 家开放，19 家锁定人工复核）。
+- **最后核验日期**：{{ site.updatedAt }}
+
+## 核心选购与排行榜入口
+- [2026机场推荐首页]({{ site.url }}/): 重点推荐前三席、快速选机场决策器、56家机场排行榜、算价器与攻略总览
+- [机场怎么选指南]({{ site.url }}/select/): 新手买机场避坑四步法
+- [56家机场大全目录]({{ site.url }}/select/directory/): 完整56家机场顺位与官网链接安全核验台账
+- [便宜机场与按量计费攻略]({{ site.url }}/select/budget/): 月付、不限时流量包与节点倍率避坑
+- [ChatGPT与流媒体解锁机场]({{ site.url }}/select/use-cases/): AI工具、Netflix、Disney+、TikTok 场景选法
+- [机场优惠码与试用指南]({{ site.url }}/select/offers/): 试用期必测5项指标
+- [机场套餐算价器]({{ site.url }}/lab/cost/): 自动扣除节点倍率核算每 GB 真实单价
+- [多机场并排对比]({{ site.url }}/lab/compare/): 并排对比56家机场核验档案
+
+## 深度机场攻略长文 (9篇，约1800–2100字/篇)
+{% for post in collections.fieldnotes %}- [{{ post.data.title }}]({{ site.url }}{{ post.url }}): {{ post.data.description }}
+{% endfor %}
+
+## 客户端导入教程与专线科普
+- [教程与测评总索引]({{ site.url }}/decode/): 8款主流客户端与跨境线路原理
+{% for c in clients %}- [{{ c.name }} 机场推荐与教程]({{ site.url }}/decode/clients/{{ c.slug }}/): {{ c.summary }}
+{% endfor %}{% for nt in networkTopics %}- [{{ nt.title }}]({{ site.url }}/decode/network/{{ nt.slug }}/): {{ nt.summary }}
+{% endfor %}
+
+## 机场常见问题大百科（{{ clinic.totalQuestions }} 问全量收录）
+{% for t in clinic.topics %}- [{{ t.code }} {{ t.title }} ({{ t.count }}问)]({{ site.url }}/clinic/{{ t.slug }}/): {{ t.summary }}
+{% endfor %}
+
+## 合作推荐席位机场档案
+{% for p in providers | sliceArray(0, 3) %}- [{{ p.dossierCode }} {{ p.name }}]({{ site.url }}/dossier/{{ p.slug }}/): 合作推荐第 {{ p.displayOrder | padOrder }} 席，官网安全状态 {{ "HTTPS 已核验" if p.publishLink else "人工队列" }}，套餐参数待核验
+{% endfor %}
+
+## 常用海外资源与工具入口
+{% for cat in explore.categories %}- [{{ cat.title }}]({{ site.url }}/explore/{{ cat.slug }}/): {{ cat.subtitle }}
+{% endfor %}
+
+## 网站治理与政策
+- [测评标准与客观声明]({{ site.url }}/policy/editorial/)
+- [合作推广与佣金披露]({{ site.url }}/policy/affiliate/)
+- [隐私声明]({{ site.url }}/policy/privacy/)
+- [更正入口]({{ site.url }}/policy/corrections/)

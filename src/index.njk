@@ -1,0 +1,393 @@
+---
+layout: layouts/base.njk
+title: 2026机场推荐与稳定机场排行榜｜便宜/专线梯子评测导航
+description: 2026稳定机场推荐与梯子排行榜：极连云、光年梯、大佬云合作推荐席位透明披露，56家机场官网HTTPS安全核验目录、便宜按量机场与IPLC专线对比、Clash与小火箭教程及套餐算价器。
+permalink: /index.html
+usePagefind: true
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": {{ site.name | jsonString | safe }},
+      "url": "{{ site.url }}/",
+      "description": {{ site.description | jsonString | safe }}
+    },
+    {
+      "@type": "WebSite",
+      "name": {{ site.name | jsonString | safe }},
+      "url": "{{ site.url }}/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "{{ site.url }}/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "2026机场推荐合作席位（前三席明确披露）",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {% for p in providers | sliceArray(0, 3) %}
+        {
+          "@type": "ListItem",
+          "position": {{ p.displayOrder }},
+          "name": {{ p.name | jsonString | safe }},
+          "url": "{{ site.url }}/dossier/{{ p.slug }}/"
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<section class="hero-band">
+  <div class="container grid-12" style="align-items:end;">
+    <div class="col-span-8">
+      <p class="section-kicker mb-1">2026 机场推荐 · 稳定梯子排行榜 · 科学上网导航</p>
+      <h1 class="hero-headline">2026 稳定机场推荐与梯子排行榜：好用的机场不靠吹</h1>
+      <p class="hero-lead">
+        买机场最怕遇到“假测速截图 + 暗广跑路链接”。<strong>机场严选</strong>直接把 56 家机场的入口安全、合作推荐席位（01 极连云、02 光年梯、03 大佬云）和防坑参数摊开在台面上：未做真实账号实测的价格与线路保持 <span class="mono">待核验</span>，搭配 Clash/小火箭教程与真实每 GB 算价器帮你稳妥上车。
+      </p>
+      <div class="flex-wrap-gap">
+        <a href="#directory-table-section" class="btn btn--primary" data-magnetic>查看56家机场排行榜</a>
+        <a href="/lab/cost/" class="btn btn--signal" data-magnetic>算清机场套餐每GB单价</a>
+        <a href="/select/" class="btn">新手怎么选机场？</a>
+      </div>
+    </div>
+
+    <div class="col-span-4">
+      <div class="hero-waveform-box">
+        <svg viewBox="0 0 360 130" width="360" height="130" role="img" aria-label="机场节点连接质量示意波形图">
+          <title>机场节点信号示意装饰图</title>
+          <rect x="0" y="0" width="360" height="130" fill="#E7DFCA"/>
+          <line x1="0" y1="65" x2="360" y2="65" stroke="#D9D5C9" stroke-width="1"/>
+          <line x1="90" y1="0" x2="90" y2="130" stroke="#D9D5C9" stroke-width="1"/>
+          <line x1="180" y1="0" x2="180" y2="130" stroke="#D9D5C9" stroke-width="1"/>
+          <line x1="270" y1="0" x2="270" y2="130" stroke="#D9D5C9" stroke-width="1"/>
+          <path d="M 10 65 L 48 65 L 62 28 L 78 102 L 94 42 L 110 86 L 128 65 L 175 65 L 192 20 L 210 110 L 228 36 L 246 78 L 260 65 L 350 65"
+                fill="none" stroke="#181916" stroke-width="2.2" stroke-linejoin="miter"/>
+          <circle cx="192" cy="20" r="4.5" fill="#F04B24"/>
+          <circle cx="62" cy="28" r="3.5" fill="#35594B"/>
+        </svg>
+        <div class="hero-waveform-caption">
+          <span>FIG 00 · 节点波形示意图形</span>
+          <span>非实时节点遥测数据</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 01. 三席合作推荐专栏 -->
+<section class="section-band">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">01 · SPONSORED TOP 3 · 热门合作推荐</p>
+        <h2 class="section-title">2026 重点推荐机场三席（极连云 / 光年梯 / 大佬云）</h2>
+      </div>
+      <a href="/policy/affiliate/" class="mono" style="font-size:0.84rem;">查看合作推广披露规则 →</a>
+    </div>
+
+    <div class="notice-banner">
+      <strong>推荐透明说明：</strong>第 01 极连云、第 02 光年梯、第 03 大佬云为固定顺位的<strong>合作推荐机场席位</strong>（外链带 <code class="mono">rel="sponsored nofollow noopener"</code>）。三家注册入口均已完成 HTTPS 加密与无跳转风险核验；具体套餐价格、支持协议与解锁状态尚待实测采集，当前统一留白为“待核验”。
+    </div>
+
+    <div class="grid-12">
+      {% set topThree = providers | sliceArray(0, 3) %}
+      {% for p in topThree %}
+      <article class="col-span-4 seat-card {% if loop.first %}seat-card--top{% endif %}">
+        <div>
+          <div class="seat-card__header mb-1">
+            <div class="provider-identity">
+              {% if p.logo %}
+              <img
+                src="{{ p.logo.localPath }}"
+                alt="{{ p.name }} 机场Logo"
+                width="{{ p.logo.width }}"
+                height="{{ p.logo.height }}"
+                class="provider-logo"
+              >
+              {% else %}
+              <span class="provider-monogram" aria-hidden="true">{{ p.name | initials }}</span>
+              {% endif %}
+              <div>
+                <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">合作第 {{ p.displayOrder | padOrder }} 席 · {{ p.dossierCode }}</p>
+                <h3 class="serif-heading" style="font-size:1.3rem;">{{ p.name }}</h3>
+              </div>
+            </div>
+            <span class="badge badge--sponsored">合作推荐</span>
+          </div>
+
+          <dl class="spec-dl">
+            <dt>官网链接状态</dt>
+            <dd>{% if p.publishLink %}HTTPS安全可用 ({{ p.probeHttpStatus }}){% else %}人工核验中{% endif %}</dd>
+            <dt>核验注册域名</dt>
+            <dd>{{ p.probeHost }}</dd>
+            <dt>月付价格 / 流量</dt>
+            <dd>待核验 (null)</dd>
+            <dt>节点协议 / 专线</dt>
+            <dd>待核验 (null)</dd>
+            <dt>ChatGPT / 流媒体</dt>
+            <dd>待核验 (null)</dd>
+          </dl>
+        </div>
+
+        <div class="flex-wrap-gap">
+          <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看机场介绍与避坑</a>
+          {% if p.publishLink %}
+          <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary" data-magnetic>直达官网注册 ↗</a>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 02. 机场选购决策器 -->
+<section class="section-band">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">02 · AIRPORT SELECTOR · 快速选机场</p>
+        <h2 class="section-title">不知道买哪家机场？先选用途和设备看建议</h2>
+      </div>
+      <a href="/select/budget/" class="mono" style="font-size:0.84rem;">便宜机场与按量计费攻略 →</a>
+    </div>
+
+    <div class="grid-12" data-decision-widget>
+      <div class="col-span-5 editorial-box">
+        <div style="display:grid;gap:0.85rem;">
+          <div class="field-group">
+            <label for="home-dec-usecase">你买机场主要是为了什么？</label>
+            <select id="home-dec-usecase" data-dec-usecase>
+              <option value="browse">日常 Google 查资料 / 学术文献</option>
+              <option value="ai">稳定用 ChatGPT / Claude / Gemini</option>
+              <option value="media">看 YouTube 4K / Netflix / Disney+ / TikTok</option>
+              <option value="dev">写代码用 GitHub / 终端 / 海外云服务</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="home-dec-budget">你的预算与购买习惯？</label>
+            <select id="home-dec-budget" data-dec-budget>
+              <option value="monthly">先买一个月试试（防跑路最稳妥）</option>
+              <option value="trial">找便宜小额试用（先测自家宽带速度）</option>
+              <option value="backup">买个按量不限时流量包当备用梯子</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="home-dec-system">你平时主力用什么设备？</label>
+            <select id="home-dec-system" data-dec-system>
+              <option value="windows">Windows 电脑（Clash / v2rayN）</option>
+              <option value="macos">苹果 Mac 电脑（Clash / Surge）</option>
+              <option value="ios">iPhone / iPad（小火箭 Shadowrocket）</option>
+              <option value="android">安卓手机（v2rayNG / Clash Meta）</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-7" data-dec-output aria-live="polite">
+        <div class="editorial-box editorial-box--tint">
+          <p>选择左侧用途、预算和手机/电脑系统，立即查看适合你的买机场思路与客户端教程入口。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03. 56家机场排行榜与目录数据表 -->
+<section class="section-band" id="directory-table-section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">03 · 56 AIRPORTS DIRECTORY · 全站机场清单</p>
+        <h2 class="section-title">2026 机场排行榜与 56 家机场官网核验大全</h2>
+      </div>
+      <a href="/select/directory/" class="mono" style="font-size:0.84rem;">单独打开56家机场总表 →</a>
+    </div>
+
+    {% include "partials/provider-table.njk" %}
+  </div>
+</section>
+
+<!-- 04. 深度机场测评文章 & 05. 机场算价器 -->
+<section class="section-band">
+  <div class="container grid-12">
+    <div class="col-span-7">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">04 · AIRPORT GUIDES · 必看深度专题</p>
+          <h2 class="section-title">2026 机场选购攻略、专线科普与避坑专题</h2>
+        </div>
+        <a href="/select/" class="mono" style="font-size:0.82rem;">全部攻略 →</a>
+      </div>
+
+      <div style="display:grid;gap:1rem;">
+        {% for post in collections.fieldnotes | sliceArray(0, 9) %}
+        <article class="editorial-box">
+          <div class="flex-wrap-gap mb-1 mono" style="font-size:0.76rem;color:var(--muted-ink);">
+            <span style="color:var(--vermilion-ink);">{{ post.data.code or "攻略" }}</span>
+            <span>·</span>
+            <span>{{ post.data.category or "机场指南" }}</span>
+            <span>·</span>
+            <time datetime="{{ post.data.updatedAt or site.updatedAt }}">{{ post.data.updatedAt or site.updatedAt }}</time>
+          </div>
+          <h3 class="serif-heading mb-1" style="font-size:1.18rem;">
+            <a href="{{ post.url }}" style="text-decoration:none;">{{ post.data.title }}</a>
+          </h3>
+          <p style="font-size:0.9rem;color:var(--muted-ink);">{{ post.data.description }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="col-span-5" data-cost-lab>
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">05 · PRICE CALCULATOR</p>
+          <h2 class="section-title">机场套餐真实算价器</h2>
+        </div>
+        <a href="/lab/cost/" class="mono" style="font-size:0.82rem;">完整计算器 →</a>
+      </div>
+
+      <div class="editorial-box editorial-box--tint">
+        <p class="mb-2" style="font-size:0.88rem;color:var(--muted-ink);">
+          很多便宜机场用“2x/3x 节点倍率”缩小实际流量！输入套餐价、月数、流量和倍率，立刻算出真正的每 GB 单价。
+        </p>
+        <div class="lab-form-grid mb-2">
+          <div class="field-group">
+            <label for="mini-price">套餐总价 (元)</label>
+            <input id="mini-price" type="number" min="0" step="0.1" value="24" data-cost-price>
+          </div>
+          <div class="field-group">
+            <label for="mini-months">购买月数</label>
+            <input id="mini-months" type="number" min="0.1" step="0.5" value="1" data-cost-months>
+          </div>
+          <div class="field-group">
+            <label for="mini-gb">每月流量 (GB)</label>
+            <input id="mini-gb" type="number" min="1" step="10" value="100" data-cost-gb>
+          </div>
+          <div class="field-group">
+            <label for="mini-mult">常用节点倍率</label>
+            <input id="mini-mult" type="number" min="0.1" step="0.5" value="1" data-cost-mult>
+          </div>
+        </div>
+
+        <div class="lab-form-grid">
+          <div class="metric-card">
+            <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">本次实付现金</div>
+            <div class="metric-card__value" data-out-onetime>¥24.00</div>
+          </div>
+          <div class="metric-card">
+            <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">折合每月花费</div>
+            <div class="metric-card__value" data-out-monthly>¥24.00 / 月</div>
+          </div>
+          <div class="metric-card">
+            <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">扣除倍率实得流量</div>
+            <div class="metric-card__value" data-out-effectivegb>100.0 GB / 月</div>
+          </div>
+          <div class="metric-card">
+            <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">每 GB 真实价格</div>
+            <div class="metric-card__value" data-out-pergb>¥0.240 / GB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06. 客户端使用教程 & 07. 线路科普 -->
+<section class="section-band">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-kicker">06 · CLIENT TUTORIALS &amp; 07 · ROUTE BASICS</p>
+        <h2 class="section-title">机场客户端导入教程（Clash / 小火箭 / v2rayN）与专线科普</h2>
+      </div>
+      <a href="/decode/" class="mono" style="font-size:0.84rem;">查看全部客户端教程 →</a>
+    </div>
+
+    <div class="grid-12 mb-2">
+      {% for c in clients | sliceArray(0, 4) %}
+      <article class="col-span-3 editorial-box">
+        <p class="mono" style="font-size:0.74rem;color:var(--vermilion-ink);">{{ c.kernel }}</p>
+        <h3 class="serif-heading mt-1 mb-1" style="font-size:1.12rem;">
+          <a href="/decode/clients/{{ c.slug }}/" style="text-decoration:none;">{{ c.name }} 教程</a>
+        </h3>
+        <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.6rem;">{{ c.summary }}</p>
+        <p class="mono" style="font-size:0.75rem;">{{ c.platforms | join(" · ") }}</p>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="grid-12">
+      {% for nt in networkTopics %}
+      <article class="col-span-4 editorial-box editorial-box--tint">
+        <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ nt.code }}</p>
+        <h3 class="serif-heading mt-1 mb-1" style="font-size:1.12rem;">
+          <a href="/decode/network/{{ nt.slug }}/" style="text-decoration:none;">{{ nt.title }}</a>
+        </h3>
+        <p style="font-size:0.88rem;color:var(--muted-ink);">{{ nt.summary }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 08. 常用海外工具 & 09. 机场常见189问 -->
+<section class="section-band">
+  <div class="container grid-12">
+    <div class="col-span-6">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">08 · USEFUL TOOLS · 常用海外资源</p>
+          <h2 class="section-title">连上梯子后常用的 AI、学术与流媒体入口</h2>
+        </div>
+      </div>
+      <div style="display:grid;gap:0.75rem;">
+        {% for cat in explore.categories %}
+        <a href="/explore/{{ cat.slug }}/" class="editorial-box" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+          <div>
+            <span class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ cat.code }}</span>
+            <h3 class="serif-heading" style="font-size:1.08rem;">{{ cat.title }}</h3>
+            <p style="font-size:0.84rem;color:var(--muted-ink);">{{ cat.subtitle }}</p>
+          </div>
+          <span class="mono" aria-hidden="true">→</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="col-span-6">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">09 · AIRPORT FAQ · 机场 189 问</p>
+          <h2 class="section-title">买机场、用机场常见问题全解答（189 问）</h2>
+        </div>
+        <a href="/clinic/basics/" class="mono" style="font-size:0.82rem;">查看全部 189 问 →</a>
+      </div>
+      <div style="display:grid;gap:0.75rem;">
+        {% for topic in clinic.topics %}
+        <a href="/clinic/{{ topic.slug }}/" class="editorial-box editorial-box--tint" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+          <div>
+            <span class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ topic.code }} · {{ topic.count }} 问</span>
+            <h3 class="serif-heading" style="font-size:1.08rem;">{{ topic.title }}</h3>
+            <p style="font-size:0.84rem;color:var(--muted-ink);">{{ topic.summary }}</p>
+          </div>
+          <span class="mono" aria-hidden="true">→</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

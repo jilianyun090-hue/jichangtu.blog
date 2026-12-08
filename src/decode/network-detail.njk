@@ -1,0 +1,121 @@
+---
+pagination:
+  data: networkTopics
+  size: 1
+  alias: topic
+  addAllPagesToCollections: true
+permalink: "/decode/network/{{ topic.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ topic.title }}"
+  description: "{{ topic.summary }}"
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": {{ topic.title | jsonString | safe }},
+      "description": {{ topic.summary | jsonString | safe }},
+      "dateModified": "{{ topic.updatedAt }}",
+      "inLanguage": "zh-CN",
+      "author": { "@type": "Organization", "name": {{ site.author | jsonString | safe }} }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "name": {{ topic.title | jsonString | safe }},
+      "hasDefinedTerm": [
+        {% for t in topic.terms %}
+        {
+          "@type": "DefinedTerm",
+          "name": {{ t.term | jsonString | safe }},
+          "description": {{ t.def | jsonString | safe }}
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "网络解码", "item": "{{ site.url }}/decode/" },
+        { "@type": "ListItem", "position": 3, "name": {{ topic.title | jsonString | safe }}, "item": "{{ site.url }}/decode/network/{{ topic.slug }}/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+<article class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/decode/">教程与测评</a> / <span>{{ topic.code }}</span>
+  </nav>
+
+  <header class="reading-measure" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
+    <p class="section-kicker">{{ topic.code }} · NETWORK DECODE</p>
+    <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ topic.title }}</h1>
+    <p class="hero-lead">{{ topic.subtitle }}</p>
+  </header>
+
+  <!-- SVG 请求路径拆解图 -->
+  <section class="editorial-box editorial-box--tint mt-3 mb-3">
+    <h2 class="serif-heading mb-1" style="font-size:1.15rem;">一次请求经过代理的物理与逻辑链路</h2>
+    <figure>
+      <svg viewBox="0 0 920 150" width="920" height="150" role="img" aria-label="客户端请求经规则分流、入口节点、跨境传输、出口IP到目标站点的链路图">
+        <title>代理请求数据传输链路图</title>
+        <rect x="0" y="0" width="920" height="150" fill="#F5F2E9" stroke="#181916" stroke-width="1.5"/>
+        <g font-family="sans-serif" font-size="13" font-weight="700" fill="#181916" text-anchor="middle">
+          <rect x="20" y="38" width="140" height="72" fill="#E7DFCA" stroke="#181916" stroke-width="1.5"/>
+          <text x="90" y="68">1. 本地设备/DNS</text>
+          <text x="90" y="90" font-size="11" font-weight="400" fill="#4D4E47">浏览器 / 终端 / TUN</text>
+
+          <line x1="160" y1="74" x2="195" y2="74" stroke="#F04B24" stroke-width="2"/>
+          <rect x="195" y="38" width="150" height="72" fill="#E7DFCA" stroke="#181916" stroke-width="1.5"/>
+          <text x="270" y="68">2. 代理内核分流</text>
+          <text x="270" y="90" font-size="11" font-weight="400" fill="#4D4E47">Mihomo / sing-box</text>
+
+          <line x1="345" y1="74" x2="380" y2="74" stroke="#F04B24" stroke-width="2"/>
+          <rect x="380" y="38" width="155" height="72" fill="#E7DFCA" stroke="#181916" stroke-width="1.5"/>
+          <text x="457" y="68">3. 入口与跨境链路</text>
+          <text x="457" y="90" font-size="11" font-weight="400" fill="#4D4E47">直连 / 中转 / IPLC</text>
+
+          <line x1="535" y1="74" x2="570" y2="74" stroke="#F04B24" stroke-width="2"/>
+          <rect x="570" y="38" width="155" height="72" fill="#E7DFCA" stroke="#181916" stroke-width="1.5"/>
+          <text x="647" y="68">4. 境外落地出口</text>
+          <text x="647" y="90" font-size="11" font-weight="400" fill="#4D4E47">ASN / IP信誉 / 风控</text>
+
+          <line x1="725" y1="74" x2="760" y2="74" stroke="#35594B" stroke-width="2"/>
+          <rect x="760" y="38" width="140" height="72" fill="#35594B" stroke="#181916" stroke-width="1.5"/>
+          <text x="830" y="68" fill="#F5F2E9">5. 目标平台</text>
+          <text x="830" y="90" font-size="11" font-weight="400" fill="#E7DFCA">AI / 影音 / 文档</text>
+        </g>
+      </svg>
+      <figcaption class="mono mt-1" style="font-size:0.78rem;color:var(--muted-ink);">图：步骤 1–2 决定本地是否能接管流量；步骤 3 决定晚高峰抗丢包与延迟；步骤 4 决定目标平台风控拦截率。</figcaption>
+    </figure>
+  </section>
+
+  <div class="grid-12">
+    <section class="col-span-6 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">核心术语与参数定义</h2>
+      <dl style="display:grid;gap:1rem;margin-block-start:0.85rem;">
+        {% for t in topic.terms %}
+        <div style="border-block-end:var(--border-hair);padding-block-end:0.75rem;">
+          <dt style="font-weight:700;margin-block-end:0.25rem;">{{ t.term }}</dt>
+          <dd style="margin:0;font-size:0.92rem;color:var(--muted-ink);">{{ t.def }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </section>
+
+    <section class="col-span-6 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">常见误区与反例</h2>
+      <ul style="display:grid;gap:0.85rem;margin-block-start:0.85rem;">
+        {% for m in topic.misconceptions %}
+        <li style="border-inline-start:3px solid var(--vermilion);padding-inline-start:0.85rem;font-size:0.92rem;">{{ m }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+</article>

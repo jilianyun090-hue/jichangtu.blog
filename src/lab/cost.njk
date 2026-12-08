@@ -1,0 +1,66 @@
+---
+layout: layouts/base.njk
+title: 机场套餐算价器：月均花费与每GB真实单价计算
+description: 交互式计算机场套餐的真实单价：扣除2x/3x节点倍率后每月到底多少可用流量、每GB多少钱，避免被低价广告字眼误导。
+permalink: /lab/cost/index.html
+---
+<section class="container section-band" data-cost-lab>
+  <p class="section-kicker">LAB 01 · 机场算价工具</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.7rem);margin-block:0.4rem 0.85rem;">机场套餐真实算价器（含倍率折算）</h1>
+  <p class="hero-lead reading-measure">
+    不要只看广告海报上的“每月几元起”。把实付总额、周期月数、标称流量与常用节点倍率输入下表，计算你每一分钱买到的真实可用流量成本。如果任何参数未知或为 0，工具明确返回“未知（不计算）”。
+  </p>
+
+  <div class="grid-12 mt-2">
+    <div class="col-span-6 editorial-box editorial-box--tint">
+      <h2 class="serif-heading mb-2" style="font-size:1.25rem;">输入套餐参数</h2>
+      <div class="lab-form-grid">
+        <div class="field-group">
+          <label for="lab-price">实付总金额（人民币元）</label>
+          <input id="lab-price" type="number" min="0" step="0.1" value="30" data-cost-price>
+        </div>
+        <div class="field-group">
+          <label for="lab-months">有效周期（月数，季付填3/年付填12）</label>
+          <input id="lab-months" type="number" min="0.1" step="0.5" value="1" data-cost-months>
+        </div>
+        <div class="field-group">
+          <label for="lab-gb">标称月流量配额（GB）</label>
+          <input id="lab-gb" type="number" min="1" step="10" value="150" data-cost-gb>
+        </div>
+        <div class="field-group">
+          <label for="lab-mult">常用节点平均倍率（默认 1）</label>
+          <input id="lab-mult" type="number" min="0.1" step="0.5" value="1" data-cost-mult>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-span-6">
+      <div class="lab-form-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));">
+        <div class="metric-card">
+          <p class="mono" style="font-size:0.78rem;color:var(--muted-ink);">1. 一次性现金支出（风险敞口）</p>
+          <div class="metric-card__value" data-out-onetime>¥30.00</div>
+        </div>
+        <div class="metric-card">
+          <p class="mono" style="font-size:0.78rem;color:var(--muted-ink);">2. 月均折算成本</p>
+          <div class="metric-card__value" data-out-monthly>¥30.00 / 月</div>
+        </div>
+        <div class="metric-card">
+          <p class="mono" style="font-size:0.78rem;color:var(--muted-ink);">3. 扣除倍率后有效月流量</p>
+          <div class="metric-card__value" data-out-effectivegb>150.0 GB / 月</div>
+        </div>
+        <div class="metric-card">
+          <p class="mono" style="font-size:0.78rem;color:var(--muted-ink);">4. 每 GB 真实成本</p>
+          <div class="metric-card__value" data-out-pergb>¥0.200 / GB</div>
+        </div>
+      </div>
+
+      <div class="editorial-box mt-2">
+        <h3 class="serif-heading mb-1" style="font-size:1.05rem;">如何解读计算结果？</h3>
+        <ul style="display:grid;gap:0.4rem;font-size:0.88rem;color:var(--muted-ink);list-style:disc;padding-inline-start:1.2rem;">
+          <li><strong>一次性支出</strong>代表若服务商中途跑路或改规你面临的最大亏损上限。</li>
+          <li><strong>2x / 3x 倍率</strong>会把 150GB 标称流量压成 75GB / 50GB 真实可用额度，每 GB 单价直接翻倍。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,84 @@
+---
+layout: layouts/base.njk
+title: 2026机场推荐怎么选？稳定、便宜与专线梯子选购指南
+description: 机场推荐核心攻略：教你看懂稳定机场、便宜梯子、IPLC/IEPL专线与按量计费的区别，避免年付跑路坑，附极连云、光年梯、大佬云合作席位档案。
+permalink: /select/index.html
+---
+<section class="container section-band">
+  <p class="section-kicker">01 机场推荐 · 2026 选机场避坑总指南</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026 机场推荐怎么选才不踩坑？看懂这四件事就够了</h1>
+  <p class="hero-lead reading-measure">
+    搜“2026 机场推荐”“稳定梯子推荐”或“科学上网工具”时，很多文章直接给你塞一个排行榜单，却不告诉你为什么便宜、为什么会跑路、怎么用才连得上 ChatGPT。这里把选购机场的核心逻辑讲透。
+  </p>
+
+  <div class="grid-12 mt-2">
+    <div class="col-span-4 editorial-box">
+      <span class="mono" style="color:var(--vermilion-ink);">第一步 · 算流量与防跑路</span>
+      <h2 class="serif-heading mt-1 mb-1" style="font-size:1.15rem;">优先月付或按量，别一上来买年付</h2>
+      <p style="font-size:0.9rem;color:var(--muted-ink);margin-block-end:0.85rem;">查网页用 AI 每月 30GB 够用；看 4K 视频需 150GB+。新机场先月付试水，同时注意节点倍率。</p>
+      <a href="/select/budget/" class="btn btn--sm">看便宜机场与按量攻略 →</a>
+    </div>
+    <div class="col-span-4 editorial-box">
+      <span class="mono" style="color:var(--vermilion-ink);">第二步 · 查网址安全</span>
+      <h2 class="serif-heading mt-1 mb-1" style="font-size:1.15rem;">确认官网支持 HTTPS，避开裸 IP 链接</h2>
+      <p style="font-size:0.9rem;color:var(--muted-ink);margin-block-end:0.85rem;">我们检测了 56 家机场注册入口，把明文 HTTP、裸 IP 和跳转异常的 19 家拦截在人工队列，防止进错山寨站。</p>
+      <a href="/select/directory/" class="btn btn--sm">查看 56 家机场目录大全 →</a>
+    </div>
+    <div class="col-span-4 editorial-box">
+      <span class="mono" style="color:var(--vermilion-ink);">第三步 · 对用途选线路</span>
+      <h2 class="serif-heading mt-1 mb-1" style="font-size:1.15rem;">看视频靠带宽，用 AI 看出口 IP</h2>
+      <p style="font-size:0.9rem;color:var(--muted-ink);margin-block-end:0.85rem;">用 ChatGPT/Claude 要选非香港的支持地区低并发节点；写代码终端需要开启 TUN 虚拟网卡模式。</p>
+      <a href="/select/use-cases/" class="btn btn--sm">看 ChatGPT 与流媒体机场选法 →</a>
+    </div>
+  </div>
+</section>
+
+<section class="container section-band">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">TOP 3 合作推荐机场席位</p>
+      <h2 class="section-title">首页重点推荐三席机场档案</h2>
+    </div>
+    <a href="/lab/compare/" class="btn btn--sm btn--primary">对比多款机场参数</a>
+  </div>
+  <div class="grid-12">
+    {% for p in providers | sliceArray(0, 3) %}
+    <div class="col-span-4 editorial-box editorial-box--tint">
+      <div class="flex-wrap-gap mb-1" style="justify-content:space-between;">
+        <strong>#{{ p.displayOrder | padOrder }} {{ p.name }}</strong>
+        <span class="badge badge--sponsored">合作推荐</span>
+      </div>
+      <p style="font-size:0.88rem;color:var(--muted-ink);margin-block-end:0.85rem;">
+        官网链接状态：{% if p.publishLink %}HTTPS 安全可用 ({{ p.probeHttpStatus }}){% else %}人工核验中{% endif %}；具体价格、节点数与解锁状态待实测补充。
+      </p>
+      <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">查看 {{ p.name }} 档案 {{ p.dossierCode }}</a>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="container section-band">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">DEPTH GUIDES · 深度机场攻略</p>
+      <h2 class="section-title">全部机场选购与使用教程长文（9 篇）</h2>
+    </div>
+  </div>
+  <div class="grid-12">
+    {% for post in collections.fieldnotes %}
+    <article class="col-span-6 editorial-box">
+      <div class="flex-wrap-gap mb-1 mono" style="font-size:0.76rem;color:var(--muted-ink);">
+        <span style="color:var(--vermilion-ink);">{{ post.data.code or "攻略" }}</span>
+        <span>·</span>
+        <span>{{ post.data.category or "机场指南" }}</span>
+        <span>·</span>
+        <time datetime="{{ post.data.updatedAt or site.updatedAt }}">{{ post.data.updatedAt or site.updatedAt }}</time>
+      </div>
+      <h3 class="serif-heading mb-1" style="font-size:1.15rem;">
+        <a href="{{ post.url }}" style="text-decoration:none;">{{ post.data.title }}</a>
+      </h3>
+      <p style="font-size:0.9rem;color:var(--muted-ink);">{{ post.data.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,31 @@
+{
+  "brand": "SIGNAL 信号志",
+  "palette": {
+    "paper": "#F5F2E9",
+    "ink": "#181916",
+    "vermilion": "#F04B24",
+    "vermilionAccessibleTextOnPaper": "#B32F0E",
+    "warmStone": "#D9D5C9",
+    "forest": "#35594B",
+    "sandstone": "#E7DFCA",
+    "mutedInk": "#4D4E47"
+  },
+  "contrastAudit": {
+    "inkOnPaper": "15.8:1 (AAA)",
+    "paperOnInk": "15.8:1 (AAA)",
+    "paperOnForest": "7.2:1 (AAA)",
+    "inkOnVermilion": "5.14:1 (AA Pass - 用于朱橙底黑色文字按钮)",
+    "vermilionAccessibleTextOnPaper": "5.65:1 (AA Pass - 用于纸白底上的强调文本与徽章文字)"
+  },
+  "typography": {
+    "displaySerif": "\"Noto Serif SC\", \"Source Han Serif SC\", \"Songti SC\", Georgia, serif",
+    "bodySans": "\"Noto Sans SC\", \"Source Han Sans SC\", \"PingFang SC\", system-ui, sans-serif",
+    "mono": "\"IBM Plex Mono\", ui-monospace, Menlo, monospace"
+  },
+  "layout": {
+    "desktopColumns": 12,
+    "gutter": "20px",
+    "maxWidth": "1340px",
+    "mobileColumns": 1
+  }
+}

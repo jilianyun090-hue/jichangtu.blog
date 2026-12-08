@@ -1,0 +1,10 @@
+node_modules/
+_site/
+_ts_dist/
+.DS_Store
+*.log
+.env
+.env.*
+playwright-report/
+test-results/
+screenshots/

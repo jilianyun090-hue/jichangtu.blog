@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "kernel": "Mihomo (Clash.Meta)",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "license": "GPL-3.0 开源",
+    "officialSource": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "updatedAt": "2026-12-08",
+    "summary": "当前桌面端活跃维护的 Mihomo 图形客户端，支持系统代理与 TUN 虚拟网卡模式，兼容标准 Clash Meta YAML 配置。",
+    "boundaries": [
+      "必须从官方 GitHub Releases 核对 SHA256 或发布者身份，切勿下载搜索引擎广告中的第三方打包版。",
+      "开启 TUN 模式接管非代理感知应用时需管理员/root 权限，且可能与企业 VPN 或本地虚拟网卡产生路由冲突。",
+      "支持主流 YAML 订阅，但订阅内的分流规则质量取决于服务商或用户自行引入的 Rule Provider。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "YAML (Clash / Mihomo 扩展语法)" },
+      { "item": "TUN 虚拟网卡", "detail": "支持（需系统权限与服务模式）" },
+      { "item": "常见故障点", "detail": "系统代理残留未清理、端口 7897 冲突、DNS fake-ip 缓存滞留" }
+    ]
+  },
+  {
+    "slug": "shadowrocket",
+    "name": "Shadowrocket（小火箭）",
+    "kernel": "闭源商业客户端",
+    "platforms": ["iOS", "iPadOS", "macOS (Apple Silicon)"],
+    "license": "App Store 一次性付费买断（非国区）",
+    "officialSource": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "updatedAt": "2026-12-08",
+    "summary": "iOS 生态普及率最高的多协议代理客户端，兼容 SS、Trojan、VLESS、Hysteria2 等协议与自定义模块规则。",
+    "boundaries": [
+      "中国大陆区 App Store 未上架，需要海外区 Apple ID 购买；切忌登录来历不明的共享 Apple ID 以防设备被锁。",
+      "规则模式（Config）与全局模式（Proxy）切换会直接改变国内流量走向，测速前需确认当前全局路由开关。",
+      "不支持直接运行完整 Mihomo 复杂脚本逻辑，部分机场下发的专有 Clash 扩展字段会被自动忽略。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "INI/Conf 规则文件 + Base64/SIP008 节点订阅" },
+      { "item": "本地接管方式", "detail": "iOS Network Extension (NEPacketTunnelProvider)" },
+      { "item": "常见故障点", "detail": "后台被 iOS 内存回收、本地时间不同步导致 TLS 握手失败、DNS 覆写冲突" }
+    ]
+  },
+  {
+    "slug": "v2rayn",
+    "name": "v2rayN / v2rayNG",
+    "kernel": "Xray-core / sing-box（可切换内核）",
+    "platforms": ["Windows", "Linux", "macOS (v2rayN)", "Android (v2rayNG)"],
+    "license": "GPL-3.0 开源",
+    "officialSource": "https://github.com/2dust/v2rayN",
+    "updatedAt": "2026-12-08",
+    "summary": "老牌开源多内核聚合客户端。Windows 端常配合系统代理或 TUN 模式使用，Android 端对应 v2rayNG。",
+    "boundaries": [
+      "新版 v2rayN 已支持调用 Xray 与 sing-box 双核心，不同核心对 VLESS Reality 与 Hysteria2 参数的兼容度存在差异。",
+      "Windows 桌面软件默认不读取系统 HTTP 代理变量，必须单独配置环境变量或开启 Tun 模式。",
+      "Android 端需在系统电池优化中放行 v2rayNG 后台运行，否则锁屏后 VPN 通道易被系统冻结。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "Base64 URI 订阅 / 自定义路由规则集" },
+      { "item": "常见端口", "detail": "默认本地混合/SOCKS 端口 10808（可自定义）" },
+      { "item": "常见故障点", "detail": "浏览器扩展代理插件冲突、终端未配置 HTTP_PROXY、Android 后台杀进程" }
+    ]
+  },
+  {
+    "slug": "sing-box",
+    "name": "sing-box",
+    "kernel": "sing-box 原生通用内核",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android"],
+    "license": "GPL-3.0 开源",
+    "officialSource": "https://github.com/SagerNet/sing-box",
+    "updatedAt": "2026-12-08",
+    "summary": "新一代统一代理内核平台，原生定义 JSON 配置格式（ruleset / SRS），内存占用克制且协议栈现代化。",
+    "boundaries": [
+      "配置文件采用严格的 JSON Schema，版本升级常存在字段变更，须核对官方迁移文档。",
+      "并非所有机场面板都原生提供 sing-box 格式订阅，部分场景需借助支持多格式的面板转换。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "JSON + 二进制规则集 (.srs)" },
+      { "item": "协议支持", "detail": "Shadowsocks、Trojan、VLESS、Hysteria2、TUIC、WireGuard" },
+      { "item": "常见故障点", "detail": "旧版配置字段弃用导致启动报错、DNS detour 逻辑死循环" }
+    ]
+  },
+  {
+    "slug": "quantumult-x",
+    "name": "Quantumult X（圈 X）",
+    "kernel": "闭源商业客户端",
+    "platforms": ["iOS", "iPadOS", "macOS (Apple Silicon)"],
+    "license": "App Store 一次性付费买断（非国区）",
+    "officialSource": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "updatedAt": "2026-12-08",
+    "summary": "侧重 HTTP/HTTPS 请求重写、分流策略与脚本扩展的 iOS 高级网络工具。",
+    "boundaries": [
+      "部分最新传输协议跟进节奏较克制，购买订阅前须确认机场是否提供圈 X 格式。",
+      "开启 MitM 解密需谨慎，普通浏览不建议运行来历不明的重写脚本。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "Quantumult X 专有段式文本配置" },
+      { "item": "核心强项", "detail": "精细 HTTP 调试、分流策略与重写规则" },
+      { "item": "常见故障点", "detail": "节点格式不兼容被跳过、未关闭实验性 MitM 引起证书告警" }
+    ]
+  },
+  {
+    "slug": "stash",
+    "name": "Stash",
+    "kernel": "Clash 兼容闭源商业引擎",
+    "platforms": ["iOS", "iPadOS", "macOS", "tvOS"],
+    "license": "App Store 付费应用（非国区）",
+    "officialSource": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "updatedAt": "2026-12-08",
+    "summary": "兼容 Clash YAML 语法生态的 Apple 全平台客户端，定位介于 Shadowrocket 与 Surge 之间。",
+    "boundaries": [
+      "允许直接复用大量现成的 Clash YAML 规则集与策略组。",
+      "部分 Mihomo 最新特性可能滞后，导入前需检查配置兼容。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "Clash YAML + Stash 覆写 (Override)" },
+      { "item": "跨端亮点", "detail": "支持 tvOS (Apple TV) 网关与独立运行" },
+      { "item": "常见故障点", "detail": "YAML 覆写规则优先级覆盖异常" }
+    ]
+  },
+  {
+    "slug": "surge",
+    "name": "Surge",
+    "kernel": "闭源商业网络调试引擎",
+    "platforms": ["macOS", "iOS", "iPadOS", "tvOS"],
+    "license": "商业订阅/买断授权（较高定价）",
+    "officialSource": "https://nssurge.com/",
+    "updatedAt": "2026-12-08",
+    "summary": "定位专业网络调试与高稳定网关（Mac Enhanced Mode / Ponte）的高阶工具。",
+    "boundaries": [
+      "授权费用明显高于其他客户端，仅对需要深度抓包与网关调度的用户具备性价比。",
+      "接入机场时需确认该服务商提供规范 Surge 配置。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "Surge Conf INI 格式" },
+      { "item": "独特能力", "detail": "Ponte 私有网状互联、精细流量仪表与 DNS 调试" },
+      { "item": "常见故障点", "detail": "机场订阅不支持新协议导致节点灰显" }
+    ]
+  },
+  {
+    "slug": "hiddify",
+    "name": "Hiddify",
+    "kernel": "基于 sing-box 内核",
+    "platforms": ["Windows", "macOS", "Linux", "iOS", "Android"],
+    "license": "GPL-3.0 开源跨平台",
+    "officialSource": "https://github.com/hiddify/hiddify-app",
+    "updatedAt": "2026-12-08",
+    "summary": "基于 sing-box 封装的跨平台统一界面客户端，简化新手配置流程。",
+    "boundaries": [
+      "界面抽象程度高，适合不想手动修改 JSON 规则集的跨设备用户。",
+      "对自定义复杂多级策略组的精细控制不如桌面端 Clash Verge Rev 或 Surge 灵活。"
+    ],
+    "matrix": [
+      { "item": "规则配置格式", "detail": "通用订阅链接自动解析 + 区域预设分流" },
+      { "item": "跨平台一致性", "detail": "桌面与移动端操作逻辑高度一致" },
+      { "item": "常见故障点", "detail": "部分老旧订阅面板未正确响应 User-Agent 转换" }
+    ]
+  }
+]

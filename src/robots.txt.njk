@@ -1,0 +1,40 @@
+---
+permalink: /robots.txt
+eleventyExcludeFromCollections: true
+---
+{% if site.noindex %}
+# 预览锁定模式（PREVIEW_NOINDEX=true）
+User-agent: *
+Disallow: /
+{% else %}
+User-agent: *
+Allow: /
+Disallow: /pagefind/
+
+# 允许主流搜索引擎与 AI 检索引擎抓取公开页面及 /llms.txt
+User-agent: Bingbot
+Allow: /
+Disallow: /pagefind/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /pagefind/
+
+User-agent: Applebot
+Allow: /
+Disallow: /pagefind/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+{% endif %}
+
+Sitemap: {{ site.url }}/sitemap.xml

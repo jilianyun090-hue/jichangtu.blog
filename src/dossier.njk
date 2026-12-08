@@ -1,0 +1,193 @@
+---
+pagination:
+  data: providers
+  size: 1
+  alias: provider
+  addAllPagesToCollections: true
+permalink: "/dossier/{{ provider.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ provider.name }}怎么样？官网安全核验与购买避坑档案 [{{ provider.dossierCode }}]"
+  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026最新核验档案：公开记录{{ provider.name }}官网注册链接HTTPS安全状态、合作席位披露、未知参数待核验清单及Clash/小火箭使用指南。"
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ (provider.name ~ " 怎么样？官网核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
+      "url": "{{ site.url }}/dossier/{{ provider.slug }}/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}",
+      "about": {
+        "@type": "Brand",
+        "name": {{ provider.name | jsonString | safe }}
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "56家机场排行榜", "item": "{{ site.url }}/select/directory/" },
+        { "@type": "ListItem", "position": 3, "name": {{ provider.name | jsonString | safe }}, "item": "{{ site.url }}/dossier/{{ provider.slug }}/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": {{ (provider.name ~ " 官网注册链接安全吗？") | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ (("截至 2026-12-08，" ~ provider.name ~ " 档案入口 " ~ provider.probeHost ~ " 已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击核验入口访问。") if provider.publishLink else ("截至 2026-12-08，" ~ provider.name ~ " 注册链接因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。")) | jsonString | safe }}
+          }
+        },
+        {
+          "@type": "Question",
+          "name": {{ (provider.name ~ " 有月付价格表和测速跑分吗？") | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ ("目前本站尚未完成 " ~ provider.name ~ " 的真实账号采购与多运营商连续测速，因此价格、流量配额、专线情况及解锁状态在档案中严格留白为“待核验”，不搬运未核实宣传语。") | jsonString | safe }}
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<article class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/select/directory/">56家机场目录</a> / <span>{{ provider.dossierCode }} {{ provider.name }}</span>
+  </nav>
+
+  <header class="grid-12 pb-2" style="padding-block-end:1.5rem;border-block-end:var(--border-ink);align-items:center;">
+    <div class="col-span-8">
+      <div class="provider-identity mb-1">
+        {% if provider.logo %}
+        <img
+          src="{{ provider.logo.localPath }}"
+          alt="{{ provider.name }} 机场Logo"
+          width="{{ provider.logo.width }}"
+          height="{{ provider.logo.height }}"
+          class="provider-logo"
+        >
+        {% else %}
+        <span class="provider-monogram" aria-hidden="true">{{ provider.name | initials }}</span>
+        {% endif %}
+        <div>
+          <p class="section-kicker">{{ provider.dossierCode }} · 收录顺位 #{{ provider.displayOrder | padOrder }}</p>
+          <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.6rem);margin:0;">{{ provider.name }} 怎么样？核验档案与使用指南</h1>
+        </div>
+      </div>
+      <div class="flex-wrap-gap mt-1">
+        {% if provider.placement == 'sponsored' %}
+        <span class="badge badge--sponsored">合作推荐席位（固定前3席披露）</span>
+        {% else %}
+        <span class="badge">56家目录固定顺位收录</span>
+        {% endif %}
+        {% if provider.publishLink %}
+        <span class="badge badge--verified">官网 HTTPS/跳转已核验 (HTTP {{ provider.probeHttpStatus }})</span>
+        {% else %}
+        <span class="badge badge--manual">进入人工复核队列（暂不开放外链）</span>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="col-span-4 editorial-box editorial-box--tint">
+      <h2 class="serif-heading mb-1" style="font-size:1.05rem;">官网注册入口与安全结论</h2>
+      {% if provider.publishLink %}
+      <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
+        入口域名 <code class="mono">{{ provider.probeHost }}</code> 已通过 HTTPS 加密、非裸 IP 及无跨域名异常跳转核验。
+      </p>
+      <a href="{{ provider.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--primary" style="inline-size:100%;">
+        直达 {{ provider.name }} 官网注册 ↗
+      </a>
+      <p class="mono mt-1" style="font-size:0.72rem;color:var(--muted-ink);">注：链接含推广追踪参数（rel="sponsored nofollow noopener"）</p>
+      {% else %}
+      <p style="font-size:0.86rem;color:var(--vermilion-ink);font-weight:700;margin-block-end:0.45rem;">
+        当前暂不对外发布点击链接
+      </p>
+      <p style="font-size:0.84rem;color:var(--muted-ink);">
+        拦截原因：{{ provider.manualQueueReasons | join('；') }}。按机场严选安全规则，须人工完成域名归属与证书复核后方可开放。
+      </p>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="grid-12 mt-3">
+    <!-- 事实清单 -->
+    <section class="col-span-6 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">参数核验与待确认清单</h2>
+      <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
+        未经真实购买测速或官网证实的价格、节点与解锁信息一律保持 <code class="mono">待核验 (null)</code>，不抄袭未证实广告词。
+      </p>
+      <dl class="spec-dl">
+        <dt>档案编号</dt><dd>{{ provider.dossierCode }}</dd>
+        <dt>目录展示顺位</dt><dd>#{{ provider.displayOrder | padOrder }} ({{ "合作推荐席位" if provider.placement == "sponsored" else "目录收录" }})</dd>
+        <dt>入口主机名</dt><dd>{{ provider.probeHost }}</dd>
+        <dt>月付价格 / 套餐档位</dt><dd>待核验 (null)</dd>
+        <dt>月流量 / 节点倍率</dt><dd>待核验 (null)</dd>
+        <dt>支持协议 (SS/Trojan/VLESS)</dt><dd>待核验 (null)</dd>
+        <dt>线路架构 (IPLC/IEPL/中转)</dt><dd>待核验 (null)</dd>
+        <dt>ChatGPT / Netflix 解锁</dt><dd>待核验 (null)</dd>
+        <dt>出口 IP 类型</dt><dd>待核验 (null)</dd>
+        <dt>退款规则</dt><dd>待核验 (null)</dd>
+      </dl>
+    </section>
+
+    <!-- 证据时间线 -->
+    <section class="col-span-6 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">安全探测与核验记录</h2>
+      <ol style="display:grid;gap:0.85rem;margin-block-start:0.85rem;">
+        {% for ev in provider.evidence %}
+        <li style="border-inline-start:3px solid var(--forest);padding-inline-start:0.85rem;">
+          <div class="mono" style="font-size:0.76rem;color:var(--muted-ink);">
+            <time datetime="{{ ev.date }}">{{ ev.date }}</time> · 类别：{{ ev.category }} · 来源：{{ ev.source }}
+          </div>
+          <p style="font-size:0.92rem;margin-block-start:0.2rem;">{{ ev.fact }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <!-- 服务边界与购买指导 -->
+    <section class="col-span-7 editorial-box editorial-box--tint">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">{{ provider.name }} 购买前必读与使用步骤</h2>
+      {% if provider.slug == 'jilianyun' %}
+      <p style="font-size:0.92rem;margin-block-end:0.65rem;">
+        针对网上常搜的<strong>“极连云机场”“极连云加速VPN”“极连云加速器”“极连云IP”“极连云代理”</strong>等说法，先给新手厘清真实使用边界（详情见 <a href="/fieldnotes/jilianyun-boundary-study/">极连云词义与边界专题</a>）：
+      </p>
+      {% else %}
+      <p style="font-size:0.92rem;margin-block-end:0.65rem;">
+        在考虑购买或试用 <strong>{{ provider.name }}</strong>（常被用户搜索为“{{ provider.name }} 机场 / 梯子 / VPN / 加速器”）前，建议按照以下稳妥流程核验：
+      </p>
+      {% endif %}
+      <ol style="display:grid;gap:0.5rem;font-size:0.9rem;list-style:decimal;padding-inline-start:1.25rem;">
+        <li><strong>隔离账密注册</strong>：使用备用邮箱和随机独立密码注册后台，切忌使用常用支付或社交账号密码。</li>
+        <li><strong>优先月付或小流量试水</strong>：未在自家电信/联通/移动宽带晚高峰（20:00–23:00）连测三天前，不要直接下单季付或年付；可用 <a href="/lab/cost/">机场算价器</a> 核对真实每 GB 单价。</li>
+        <li><strong>导入开源/主流客户端</strong>：从面板复制订阅链接后，按设备导入 <a href="/decode/clients/clash-verge-rev/">Clash Verge Rev</a>（电脑）、<a href="/decode/clients/shadowrocket/">Shadowrocket 小火箭</a>（iPhone）或 <a href="/decode/clients/v2rayn/">v2rayN/NG</a>。</li>
+        <li><strong>关注节点倍率与出口地区</strong>：使用 ChatGPT 等 AI 工具请切勿停留在香港节点，优先选新加坡/日本/美国节点；同时留意是否有 2x/3x 高倍率节点消耗流量。</li>
+      </ol>
+    </section>
+
+    <!-- 客户端教程入口 -->
+    <section class="col-span-5 editorial-box">
+      <h2 class="serif-heading mb-1" style="font-size:1.25rem;">客户端导入教程与故障排查</h2>
+      <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.65rem;">
+        购买任意机场订阅后，需配合以下对应设备客户端使用：
+      </p>
+      <ul style="display:grid;gap:0.45rem;font-size:0.88rem;margin-block-end:0.85rem;">
+        <li>→ <a href="/decode/clients/clash-verge-rev/">Windows / Mac：Clash Verge Rev 教程</a></li>
+        <li>→ <a href="/decode/clients/shadowrocket/">iPhone / iPad：Shadowrocket 小火箭教程</a></li>
+        <li>→ <a href="/decode/clients/v2rayn/">Windows / Android：v2rayN &amp; v2rayNG 教程</a></li>
+        <li>→ <a href="/decode/clients/sing-box/">全平台：sing-box 与 Hiddify 客户端教程</a></li>
+      </ul>
+      <a href="/clinic/troubleshooting/" class="btn btn--sm">导入失败 / 节点全红排查 →</a>
+    </section>
+  </div>
+</article>

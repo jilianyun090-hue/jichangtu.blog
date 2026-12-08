@@ -1,0 +1,1517 @@
+{
+  "checkedAt": "2026-12-08T08:58:29.534Z",
+  "summary": {
+    "totalProviders": 56,
+    "eligibleHttpsReachable": 37,
+    "manualQueueCount": 19,
+    "totalLogos": 16,
+    "localizedLogos": 15
+  },
+  "providers": [
+    {
+      "displayOrder": 1,
+      "name": "极连云",
+      "slug": "jilianyun",
+      "placement": "sponsored",
+      "registrationUrl": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn02.jlyvipaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn02.jlyvipaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 2,
+      "name": "光年梯",
+      "slug": "guangnianti",
+      "placement": "sponsored",
+      "registrationUrl": "https://gnt001.gntvipaff.cc/#/?code=j1ufpE44",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "gnt001.gntvipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://gnt001.gntvipaff.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 3,
+      "name": "大佬云",
+      "slug": "dalaoyun",
+      "placement": "sponsored",
+      "registrationUrl": "https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn01.dalaoyunaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn01.dalaoyunaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 4,
+      "name": "二猫云",
+      "slug": "ermaoyun",
+      "placement": "directory",
+      "registrationUrl": "https://august.ermaoaff.com/#/register?code=EDo6hBTI",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "august.ermaoaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://august.ermaoaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 5,
+      "name": "Lumina",
+      "slug": "lumina",
+      "placement": "directory",
+      "registrationUrl": "https://lumina.yakit.de5.net/#/register?code=dCgHyjFi",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "lumina.yakit.de5.net",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://lumina.yakit.de5.net/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 6,
+      "name": "边缘节点",
+      "slug": "bianyuanjiedian",
+      "placement": "directory",
+      "registrationUrl": "https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "zoio.edgenovaaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://zoio.edgenovaaff.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 7,
+      "name": "firefly",
+      "slug": "firefly",
+      "placement": "directory",
+      "registrationUrl": "http://haozevpn.fireflyaff.com/#/?code=t1Xo1DdU",
+      "duplicateHost": true,
+      "probe": {
+        "scheme": "http",
+        "host": "haozevpn.fireflyaff.com",
+        "isHttps": false,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.fireflyaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "非HTTPS链接(HTTP)",
+        "域名重复(haozevpn.fireflyaff.com)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 8,
+      "name": "环球梯",
+      "slug": "huanqiuti",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn01.huanqiutiaff.com/#/?code=2xpedcFa",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn01.huanqiutiaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn01.huanqiutiaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 9,
+      "name": "浪网",
+      "slug": "langwang",
+      "placement": "directory",
+      "registrationUrl": "http://haozevpn.wavenetaff.com/#/?code=DsIhwoFs",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "http",
+        "host": "haozevpn.wavenetaff.com",
+        "isHttps": false,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.wavenetaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "非HTTPS链接(HTTP)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 10,
+      "name": "迅达VPN",
+      "slug": "xundavpn",
+      "placement": "directory",
+      "registrationUrl": "https://rcyt.ascsgg.com/register?code=lfITU4zy",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "rcyt.ascsgg.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://rcyt.ascsgg.com/register?code=lfITU4zy",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 11,
+      "name": "云图",
+      "slug": "yuntu",
+      "placement": "directory",
+      "registrationUrl": "https://super.yuntujc.cc/#/register?code=qPHQtI9a",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "super.yuntujc.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://super.yuntujc.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 12,
+      "name": "鲲鹏加速",
+      "slug": "kunpengjiasu",
+      "placement": "directory",
+      "registrationUrl": "https://kunpengjiasu.com/#/register?code=QAo8sMhc",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "kunpengjiasu.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://kunpengjiasu.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 13,
+      "name": "灯塔机场",
+      "slug": "dengta",
+      "placement": "directory",
+      "registrationUrl": "https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "www.dengta12.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 403,
+        "finalUrl": "https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "HTTP探测异常(403)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 14,
+      "name": "极速云",
+      "slug": "jisuyun",
+      "placement": "directory",
+      "registrationUrl": "https://tg.sintotgch.com/#/register?code=RENHYxqv",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "tg.sintotgch.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": null,
+        "finalUrl": null,
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": "The operation was aborted due to timeout"
+      },
+      "issues": [
+        "HTTP探测异常(The operation was aborted due to timeout)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 15,
+      "name": "云界线",
+      "slug": "yunjiexian",
+      "placement": "directory",
+      "registrationUrl": "https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "yiyige163.yunjiexianaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://yiyige163.yunjiexianaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 16,
+      "name": "可信云",
+      "slug": "kexinyun",
+      "placement": "directory",
+      "registrationUrl": "https://haibing822.kosingaff.com/#/register?code=zcjBlIde",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haibing822.kosingaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haibing822.kosingaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 17,
+      "name": "山海机场",
+      "slug": "shanhai",
+      "placement": "directory",
+      "registrationUrl": "https://shanhai.sbs/#/register?code=qVTbPfWP",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "shanhai.sbs",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://shanhai.sbs/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 18,
+      "name": "青云梯",
+      "slug": "qingyunti",
+      "placement": "directory",
+      "registrationUrl": "https://a09.qytaff02.cc/register?aff=FSYW2vrc",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "a09.qytaff02.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://a09.qytaff02.cc/register?aff=FSYW2vrc",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 19,
+      "name": "跨界云",
+      "slug": "kuajieyun",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn.kuajieaff.com/#/?code=dp4EdOAa",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn.kuajieaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.kuajieaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 20,
+      "name": "闪电鼠",
+      "slug": "shandianshu",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn.shandianshuaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": null,
+        "finalUrl": null,
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": "The operation was aborted due to timeout"
+      },
+      "issues": [
+        "HTTP探测异常(The operation was aborted due to timeout)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 21,
+      "name": "大哥云",
+      "slug": "dageyun",
+      "placement": "directory",
+      "registrationUrl": "https://aff02.dgy02.com/#/register?code=T0q7hXMH",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "aff02.dgy02.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://aff02.dgy02.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 22,
+      "name": "9云",
+      "slug": "jiuyun",
+      "placement": "directory",
+      "registrationUrl": "https://daoyi.jiuyyq.com",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "daoyi.jiuyyq.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://216.236.63.122/",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://216.236.63.122/)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 23,
+      "name": "影子vpn",
+      "slug": "yingzivpn",
+      "placement": "directory",
+      "registrationUrl": "https://www.yingzi03.com/register?code=X7XPN1cS",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "www.yingzi03.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://www.yingzi03.com/register?code=X7XPN1cS",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 24,
+      "name": "花云",
+      "slug": "huayun",
+      "placement": "directory",
+      "registrationUrl": "https://api-flowercloud.com/aff.php?aff=16018",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "api-flowercloud.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 403,
+        "finalUrl": "https://api-flowercloud.com/aff.php?aff=16018",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "HTTP探测异常(403)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 25,
+      "name": "微风网络",
+      "slug": "weifeng",
+      "placement": "directory",
+      "registrationUrl": "https://vip01.breezenetaff.com/#/?code=JxFsshSn",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "vip01.breezenetaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": null,
+        "finalUrl": null,
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": "The operation was aborted due to timeout"
+      },
+      "issues": [
+        "HTTP探测异常(The operation was aborted due to timeout)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 26,
+      "name": "NICE加速",
+      "slug": "nice",
+      "placement": "directory",
+      "registrationUrl": "https://yao.nicecc.cc/#/register?code=7nNS5xdG",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "yao.nicecc.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://yao.nicecc.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 27,
+      "name": "全球云",
+      "slug": "quanqiuyun",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn.gcvipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.gcvipaff.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 28,
+      "name": "飞猫云",
+      "slug": "feimaoyun",
+      "placement": "directory",
+      "registrationUrl": "https://flycat.flycatvipaff.cc/#/?code=1arEKHqh",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "flycat.flycatvipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://sk99.fei9sjf.xyz/",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://sk99.fei9sjf.xyz/)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 29,
+      "name": "神行加速",
+      "slug": "shenxing",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn01.shenxingaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn01.shenxingaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 30,
+      "name": "U1S1",
+      "slug": "u1s1",
+      "placement": "directory",
+      "registrationUrl": "https://haoze.vipaff.cc/#/?code=TV9ROgLG",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haoze.vipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haoze.vipaff.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 31,
+      "name": "龙猫云",
+      "slug": "longmaoyun",
+      "placement": "directory",
+      "registrationUrl": "https://inv05.lmaff01.cc/register?aff=fQgKL9YC",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "inv05.lmaff01.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://inv05.lmaff01.cc/register?aff=fQgKL9YC",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 32,
+      "name": "瞬云",
+      "slug": "shunyun",
+      "placement": "directory",
+      "registrationUrl": "https://ddd.jichang.best/#/register?code=o4I4kToe",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "ddd.jichang.best",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://ddd.jichang.best/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 33,
+      "name": "奈云",
+      "slug": "naiyun",
+      "placement": "directory",
+      "registrationUrl": "https://www.anyaff.cc?path=register&code=A612DB2z",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "www.anyaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 521,
+        "finalUrl": "https://www.anyaff.cc/?path=register&code=A612DB2z",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "HTTP探测异常(521)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 34,
+      "name": "无忧链接",
+      "slug": "wuyou",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn.fireflyaff.com/#/?code=XQ4fNPfi",
+      "duplicateHost": true,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn.fireflyaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.fireflyaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "域名重复(haozevpn.fireflyaff.com)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 35,
+      "name": "榴莲云",
+      "slug": "liulianyun",
+      "placement": "directory",
+      "registrationUrl": "https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haibing01.liulianyunaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haibing01.liulianyunaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 36,
+      "name": "山水云",
+      "slug": "shanshuiyun",
+      "placement": "directory",
+      "registrationUrl": "https://47.86.34.254:5210/#/register?code=jkziWeb8",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "47.86.34.254",
+        "isHttps": true,
+        "isBareIp": true,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://47.86.34.254:5210/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "裸IP地址"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 37,
+      "name": "唯兔云",
+      "slug": "weituyun",
+      "placement": "directory",
+      "registrationUrl": "https://haoze.v2yunvipaff.com/#/?code=trJG2874",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haoze.v2yunvipaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haoze.v2yunvipaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 38,
+      "name": "鲤云",
+      "slug": "liyun",
+      "placement": "directory",
+      "registrationUrl": "https://ly888.liydl.com:8888/#/register?code=NQtRyXxd",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "ly888.liydl.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://ly888.liydl.com:8888/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 39,
+      "name": "lizione",
+      "slug": "lizione",
+      "placement": "directory",
+      "registrationUrl": "https://lizione.vip/#/register?code=Wmf3jYMy",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "lizione.vip",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://lizione.vip/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 40,
+      "name": "隐云",
+      "slug": "yinyun",
+      "placement": "directory",
+      "registrationUrl": "https://wkacc.xyz/?code=711d7afb",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "wkacc.xyz",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://wkacc.xyz/?code=711d7afb",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 41,
+      "name": "速界",
+      "slug": "sujie",
+      "placement": "directory",
+      "registrationUrl": "https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "everett7623.speedworldaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://everett7623.speedworldaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 42,
+      "name": "熊猫",
+      "slug": "xiongmao",
+      "placement": "directory",
+      "registrationUrl": "https://cl888.cailudl.com:9999/#/register?code=kBhb2LlC",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "cl888.cailudl.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://cl888.cailudl.com:9999/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 43,
+      "name": "锦云",
+      "slug": "jinyun",
+      "placement": "directory",
+      "registrationUrl": "https://216.236.63.115/#/register?code=BIGc8qrQ",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "216.236.63.115",
+        "isHttps": true,
+        "isBareIp": true,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://216.236.63.115/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "裸IP地址"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 44,
+      "name": "99吧",
+      "slug": "99ba",
+      "placement": "directory",
+      "registrationUrl": "https://99ba.net/register?code=Uni7IOJh",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "99ba.net",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://99ba.net/register?code=Uni7IOJh",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 45,
+      "name": "哆啦A梦",
+      "slug": "doraemon",
+      "placement": "directory",
+      "registrationUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "store.yyds2-doraemon.site",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 403,
+        "finalUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "HTTP探测异常(403)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 46,
+      "name": "灵猫",
+      "slug": "lingmao",
+      "placement": "directory",
+      "registrationUrl": "https://haozevpn.civetaff.com/#/?code=1pboeliL",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "haozevpn.civetaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://haozevpn.civetaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 47,
+      "name": "飞鸟",
+      "slug": "feiniao",
+      "placement": "directory",
+      "registrationUrl": "https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "fbinv02.fbaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 48,
+      "name": "秒秒云",
+      "slug": "miaomiaoyun",
+      "placement": "directory",
+      "registrationUrl": "https://141.11.77.26/#/register?code=g3bq7bpK",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "141.11.77.26",
+        "isHttps": true,
+        "isBareIp": true,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://141.11.77.26/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "裸IP地址"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 49,
+      "name": "极速cloud",
+      "slug": "jisucloud",
+      "placement": "directory",
+      "registrationUrl": "https://august.jsjc456789.com",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "august.jsjc456789.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://191.101.132.80/",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://191.101.132.80/)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 50,
+      "name": "边界云加速器",
+      "slug": "bianjieyun",
+      "placement": "directory",
+      "registrationUrl": "https://www.bianjiecloud.com/r/6UQDZT",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "www.bianjiecloud.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://www.bianjiecloud.com/register?ref=6UQDZT",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 51,
+      "name": "可达加速器",
+      "slug": "keda",
+      "placement": "directory",
+      "registrationUrl": "https://1.mkd997.com/#/register?code=JgTY5JiT",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "1.mkd997.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://1.mkd997.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 52,
+      "name": "光速云",
+      "slug": "guangsuyun",
+      "placement": "directory",
+      "registrationUrl": "https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "kjlq01.gsyvipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://kjlq01.gsyvipaff.cc/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 53,
+      "name": "Edge-X",
+      "slug": "edge-x",
+      "placement": "directory",
+      "registrationUrl": "https://edge-invite.net/#/register?code=73ienU2h",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "edge-invite.net",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://edgex.52kok.cn/",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://edgex.52kok.cn/)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 54,
+      "name": "寰宇云",
+      "slug": "huanyuyun",
+      "placement": "directory",
+      "registrationUrl": "https://hyy.52kok.cn/#/register?code=K6h5VWw2",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "hyy.52kok.cn",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://hyy.52kok.cn/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 55,
+      "name": "星岛梦",
+      "slug": "xingdaomeng",
+      "placement": "directory",
+      "registrationUrl": "https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "wuyou202001.xdmvipaff.cc",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://xm02.xingdaomengaff.com/",
+        "redirectedToDifferentHost": true,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [
+        "跨域名跳转(https://xm02.xingdaomengaff.com/)"
+      ],
+      "manualQueue": true,
+      "recommendedPublishLink": false
+    },
+    {
+      "displayOrder": 56,
+      "name": "快狸",
+      "slug": "kuaili",
+      "placement": "directory",
+      "registrationUrl": "https://yyo649929.kuailiaff.com/#/register?code=G56QwHto",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "yyo649929.kuailiaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://yyo649929.kuailiaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    }
+  ],
+  "logos": [
+    {
+      "rawName": "瞬云",
+      "slug": "shunyun",
+      "sourceUrl": "https://i.ibb.co/DHLgNf1d/Gemini-Generated-Image-7oufv07oufv07ouf-1.png",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/shunyun.png",
+      "contentType": "image/png",
+      "bytes": 1110735,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "寰宇云",
+      "slug": "huanyuyun",
+      "sourceUrl": "https://i.ibb.co/wrhvStSP/Gemini-Generated-Image-8su9c18su9c18su9-1.png",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/huanyuyun.png",
+      "contentType": "image/png",
+      "bytes": 1186853,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "极连云",
+      "slug": "jilianyun",
+      "sourceUrl": "https://i.ibb.co/5XvXTMxR/photo-2025-12-14-16-40-25.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/jilianyun.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 63820,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "光年梯",
+      "slug": "guangnianti",
+      "sourceUrl": "https://i.ibb.co/Gv8rp8rk/photo-2026-04-15-13-24-38.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/guangnianti.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 68513,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "极速云",
+      "slug": "jisuyun",
+      "sourceUrl": "https://i.ibb.co/qF3fTyK4/jisu-LOGO.png",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/jisuyun.png",
+      "contentType": "image/png",
+      "bytes": 80289,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "全球云",
+      "slug": "quanqiuyun",
+      "sourceUrl": "https://i.ibb.co/4Zzh2Qk6/image.png",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/quanqiuyun.png",
+      "contentType": "image/png",
+      "bytes": 670207,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "光速云",
+      "slug": "guangsuyun",
+      "sourceUrl": "https://i.ibb.co/FkYmVdyN/logo.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/guangsuyun.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40471,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "山海",
+      "slug": "shanhai",
+      "sourceUrl": "https://ibb.co/dsVwTgx2",
+      "isDirectImageUrl": false,
+      "localPath": null,
+      "contentType": "text/html",
+      "bytes": 0,
+      "status": "manual_review",
+      "error": "非图片类型: text/html"
+    },
+    {
+      "rawName": "奈云",
+      "slug": "naiyun",
+      "sourceUrl": "https://i.ibb.co/RTB2cqwW/image.png",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/naiyun.png",
+      "contentType": "image/png",
+      "bytes": 48432,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "隐云",
+      "slug": "yinyun",
+      "sourceUrl": "https://i.ibb.co/FCC7ptp/logo.webp",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/yinyun.webp",
+      "contentType": "image/webp",
+      "bytes": 24872,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "edge-x",
+      "slug": "edge-x",
+      "sourceUrl": "https://i.ibb.co/F4VvFN55/edge.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/edge-x.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 16407,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "lizione",
+      "slug": "lizione",
+      "sourceUrl": "https://i.ibb.co/PGkmP1rg/lizione.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/lizione.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 14073,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "山水云",
+      "slug": "shanshuiyun",
+      "sourceUrl": "https://i.ibb.co/LD8J8vN2/image.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/shanshuiyun.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 62091,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "可达加速器",
+      "slug": "keda",
+      "sourceUrl": "https://i.ibb.co/DBnJmbc/image.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/keda.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 59962,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "迅达vpn",
+      "slug": "xundavpn",
+      "sourceUrl": "https://i.ibb.co/Sw0nyMS8/image.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/xundavpn.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5808,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    },
+    {
+      "rawName": "边界云",
+      "slug": "bianjieyun",
+      "sourceUrl": "https://i.ibb.co/RpffcYng/image.jpg",
+      "isDirectImageUrl": true,
+      "localPath": "/assets/logos/bianjieyun.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 607141,
+      "status": "localized_pending_brand_auth",
+      "error": null
+    }
+  ]
+}

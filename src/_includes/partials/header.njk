@@ -1,0 +1,85 @@
+<header class="site-header">
+  <div class="header-meta-strip">
+    <div class="container header-meta-inner">
+      <span>机场严选 · 2026稳定机场推荐、梯子排行榜与客户端使用教程</span>
+      <span class="mono">{{ site.domain }} · 更新 {{ site.updatedAt }} · {% if site.noindex %}预览锁定(NOINDEX){% else %}正式索引就绪{% endif %}</span>
+    </div>
+  </div>
+  <div class="container header-main">
+    <a class="brand-mark" href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>
+      <span class="brand-mark__dot" aria-hidden="true"></span>
+      <span class="brand-mark__en">{{ site.name }}</span>
+      <span class="brand-mark__zh">2026机场推荐</span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航栏目">
+      <ul class="track-list" role="list">
+        {% for track in navigation.tracks %}
+        <li class="track-item">
+          <button
+            type="button"
+            class="track-trigger"
+            aria-expanded="false"
+            aria-controls="track-panel-{{ track.id }}"
+            data-track-trigger="{{ track.id }}"
+          >
+            <span class="track-code">{{ track.code }}</span>
+            <span class="track-zh">{{ track.zhLabel }}</span>
+          </button>
+          <ul id="track-panel-{{ track.id }}" class="track-panel" hidden>
+            {% for item in track.items %}
+            <li>
+              <a class="track-sublink" href="{{ item.url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>
+                <span class="track-sublink__title">{{ item.label }}</span>
+                <span class="track-sublink__desc">{{ item.desc }}</span>
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
+        </li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn btn--sm" id="open-search-dialog" aria-haspopup="dialog">
+        <span>搜机场</span>
+      </button>
+      <a href="/lab/compare/" class="btn btn--sm btn--primary">对比机场</a>
+      <button
+        type="button"
+        class="nav-toggle-btn"
+        id="mobile-index-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-three-track-index"
+      >
+        菜单
+      </button>
+    </div>
+  </div>
+
+  <!-- 移动端三段折叠索引 -->
+  <div id="mobile-three-track-index" class="mobile-index" hidden>
+    <div class="container">
+      {% for track in navigation.tracks %}
+      <div class="mobile-track-group">
+        <button
+          type="button"
+          class="mobile-track-btn"
+          aria-expanded="false"
+          aria-controls="mobile-group-{{ track.id }}"
+          data-mobile-track-btn
+        >
+          <span><span class="mono" style="color:var(--vermilion-ink);">{{ track.code }}</span> · {{ track.zhLabel }}</span>
+          <span class="mono" aria-hidden="true">+</span>
+        </button>
+        <div id="mobile-group-{{ track.id }}" class="mobile-track-links" hidden>
+          {% for item in track.items %}
+          <a href="{{ item.url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.label }}</a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</header>

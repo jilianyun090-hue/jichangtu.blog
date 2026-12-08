@@ -1,0 +1,104 @@
+---
+layout: layouts/base.njk
+isArticle: true
+ogType: article
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "datePublished": {{ (updatedAt or site.updatedAt) | isoDate | jsonString | safe }},
+      "dateModified": {{ (updatedAt or site.updatedAt) | isoDate | jsonString | safe }},
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Organization",
+        "name": {{ (author or site.author) | jsonString | safe }},
+        "url": "{{ site.url }}/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": {{ site.name | jsonString | safe }},
+        "url": "{{ site.url }}/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{ site.url }}{{ page.url }}"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "选购与调查", "item": "{{ site.url }}/select/" },
+        { "@type": "ListItem", "position": 3, "name": {{ title | jsonString | safe }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    }{% if faqs and faqs.length %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for f in faqs %}
+        {
+          "@type": "Question",
+          "name": {{ f.q | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ f.a | jsonString | safe }}
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }{% endif %}
+  ]
+}
+</script>
+{% endblock %}
+
+<article class="container section-band">
+  <header class="reading-measure mb-2" style="padding-block-end:1.5rem;border-block-end:var(--border-ink);">
+    <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+      <a href="/">机场严选首页</a> / <a href="/select/">机场推荐与评测</a> / <span>{{ code or "专题" }}</span>
+    </nav>
+    <p class="section-kicker">{{ category or "机场选购深度指南" }}</p>
+    <h1 class="hero-headline" style="font-size:clamp(1.7rem,3.4vw,2.6rem);margin-block:0.5rem 0.85rem;">{{ title }}</h1>
+    <p class="hero-lead" style="margin-block-end:1rem;">{{ description }}</p>
+    <div class="flex-wrap-gap mono" style="font-size:0.78rem;color:var(--muted-ink);">
+      <span>作者：{{ author or site.author }}</span>
+      <span>·</span>
+      <span>更新：<time datetime="{{ updatedAt or site.updatedAt }}">{{ updatedAt or site.updatedAt }}</time></span>
+      <span>·</span>
+      <span>核验状态：{{ evidenceStatus or "基于公开机制与结构分析（无虚构测速）" }}</span>
+    </div>
+  </header>
+
+  <div class="grid-12 mt-2">
+    <div class="col-span-8 article-prose reading-measure">
+      {{ content | safe }}
+    </div>
+    <aside class="col-span-4">
+      <div class="editorial-box editorial-box--tint mb-2">
+        <h2 class="serif-heading mb-1" style="font-size:1.05rem;">本文编审档案</h2>
+        <dl class="spec-dl">
+          <dt>目标读者</dt><dd>{{ audience or "中文跨区网络工具选购者" }}</dd>
+          <dt>核心问题</dt><dd>{{ coreQuestion or "如何降低试错与锁定风险" }}</dd>
+          <dt>限制声明</dt><dd>不含未实测跑分</dd>
+        </dl>
+        <p class="mt-2" style="font-size:0.84rem;color:var(--muted-ink);">
+          发现事实偏差或过期信息？请查看 <a href="/policy/corrections/">更正与勘误入口</a>。
+        </p>
+      </div>
+      <div class="editorial-box">
+        <h2 class="serif-heading mb-1" style="font-size:1.05rem;">相关工具与索引</h2>
+        <ul style="display:grid;gap:0.45rem;font-size:0.9rem;">
+          <li><a href="/lab/cost/">→ 套餐真实成本与每GB计算器</a></li>
+          <li><a href="/select/directory/">→ 56家服务商链接安全台账</a></li>
+          <li><a href="/clinic/basics/">→ 问题诊所（189问全量检索）</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</article>

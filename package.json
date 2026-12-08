@@ -1,0 +1,26 @@
+{
+  "name": "signal-editorial-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIGNAL 信号志 — 中文网络消费决策与数字工具媒体（Eleventy 3 + TypeScript + Pagefind）",
+  "type": "module",
+  "scripts": {
+    "validate:data": "node scripts/validate-data.mjs",
+    "build:ts": "tsc -p tsconfig.json",
+    "build:eleventy": "eleventy",
+    "build:search": "pagefind --site _site --output-subdir pagefind",
+    "build": "npm run validate:data && npm run build:ts && npm run build:eleventy && npm run build:search",
+    "dev": "npm run validate:data && npm run build:ts && eleventy --serve --port 8080",
+    "preview": "node scripts/preview-server.mjs",
+    "test": "node tests/run-all.mjs",
+    "audit:secrets": "node scripts/scan-secrets.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "pagefind": "^1.3.0",
+    "playwright": "^1.49.1",
+    "typescript": "^5.7.2"
+  }
+}

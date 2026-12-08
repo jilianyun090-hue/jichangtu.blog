@@ -1,0 +1,66 @@
+---
+pagination:
+  data: explore.categories
+  size: 1
+  alias: category
+  addAllPagesToCollections: true
+permalink: "/explore/{{ category.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ category.title }} — 数字生活资源目录"
+  description: "{{ category.subtitle }} 官方主站入口、地区限制、价格模式、系统兼容与账号权限核验清单。"
+---
+<section class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <span>03 常用海外资源</span> / <span>{{ category.code }}</span>
+  </nav>
+
+  <header class="reading-measure" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
+    <p class="section-kicker">{{ category.code }} · EXPLORE</p>
+    <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ category.title }}</h1>
+    <p class="hero-lead">{{ category.subtitle }}</p>
+  </header>
+
+  <div class="notice-banner">
+    <strong>资源合规声明：</strong>{{ explore.disclaimer }}
+  </div>
+
+  <nav aria-label="数字生活五大分类" class="flex-wrap-gap mb-2">
+    {% for cat in explore.categories %}
+    <a href="/explore/{{ cat.slug }}/" class="btn btn--sm {% if cat.slug == category.slug %}btn--primary{% endif %}" {% if cat.slug == category.slug %}aria-current="page"{% endif %}>
+      {{ cat.code }} {{ cat.title }}
+    </a>
+    {% endfor %}
+  </nav>
+
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="explore-table-cap">
+    <table class="data-table">
+      <caption id="explore-table-cap">{{ category.title }}官方资源核验表（更新于 {{ explore.updatedAt }}）</caption>
+      <thead>
+        <tr>
+          <th scope="col">平台 / 工具名称</th>
+          <th scope="col">地区可用边界</th>
+          <th scope="col">价格模式</th>
+          <th scope="col">支持系统</th>
+          <th scope="col">账号与权限要求</th>
+          <th scope="col">核验日期与官网</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in category.items %}
+        <tr>
+          <th scope="row">{{ item.name }}</th>
+          <td>{{ item.region }}</td>
+          <td>{{ item.pricing }}</td>
+          <td class="mono" style="font-size:0.82rem;">{{ item.platforms }}</td>
+          <td style="font-size:0.86rem;">{{ item.authRequirements }}</td>
+          <td>
+            <div class="mono mb-1" style="font-size:0.75rem;color:var(--muted-ink);">{{ item.updatedAt }}</div>
+            <a href="{{ item.officialUrl }}" target="_blank" rel="nofollow noopener" class="btn btn--sm">官方主页 ↗</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

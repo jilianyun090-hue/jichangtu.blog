@@ -1,0 +1,6 @@
+oldURL,newURL,oldTitle,newTitle,intent,overlap,evidence,decision
+(未提供旧站URL-参考Network Atlas),/,Network Atlas 首页,SIGNAL 信号志｜好的网络连接，不应该靠运气,核心选购与目录总览,结构/设计/顺序完全重制,彻底更换视觉Token与首屏叙事,keep-new-canonical
+(未提供旧站URL-待交叉审计),/select/,梯子/机场聚合页(旧站想定),选购中心：从预算、设备与风险边界出发,选购决策,高意图重叠风险,泛词收束至单一主页面避免门页,consolidate-to-canonical
+(未提供旧站URL-待交叉审计),/select/directory/,机场天梯榜(旧站想定),全量服务目录与核验状态台账,目录检索,品牌列表重叠,保留providers.json顺序，未知字段null,keep-with-verification
+(未提供旧站URL-待交叉审计),/dossier/jilianyun/,极连云测评(旧站想定),极连云品牌档案 [DS-001],品牌档案与搜索词澄清,品牌意图重叠,档案+证据时间线+服务边界澄清,keep-evidence-only
+(未提供旧站URL-待交叉审计),/clinic/basics/,常见问题FAQ(旧站想定),问题诊所（189问全量聚类）,问答长尾覆盖,结构重构,全量保留189问原句锚点,keep-all-186-questions

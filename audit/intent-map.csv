@@ -1,0 +1,278 @@
+sourceType,index,rawText,intent,canonicalUrl,targetTitle,cluster,rawStatus
+keyword,1,机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,2,机场推荐 2026,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,3,2026 机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,4,稳定机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,5,便宜机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,6,专线机场推荐,核心选购,/select/,选购中心（专线与目录总览）,select-hub,unique
+keyword,7,高速机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,8,好用机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,9,靠谱机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,10,老牌机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,11,机场排行榜,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,12,机场天梯榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,13,2026 机场排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,14,2026 机场天梯榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,15,2026 最优质机场排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,16,2026 机场推荐排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,17,机场推荐知乎,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,18,机场推荐 GitHub,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,19,机场推荐 Reddit,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,20,梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,21,2026 梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,22,好用的梯子推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,23,稳定梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,24,便宜梯子推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,25,手机梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,26,电脑梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,27,梯子软件推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,28,梯子工具推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,29,梯子导航,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,30,梯子排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,31,2026 梯子排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,32,翻墙梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,33,科学上网梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,34,魔法上网工具,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,35,科学上网工具,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,36,科学上网软件推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,37,科学上网机场推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,38,Clash 机场推荐,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,39,Clash 订阅机场推荐,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,40,Clash 节点推荐,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,41,Clash 科学上网机场,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,42,Clash Verge 机场推荐,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,43,Clash Meta 机场推荐,客户端适配,/decode/clients/clash-verge-rev/,客户端指南+规则边界,clash,unique
+keyword,44,Shadowrocket 机场推荐,客户端适配,/decode/clients/shadowrocket/,iOS客户端指南与规则,shadowrocket,unique
+keyword,45,Shadowrocket 节点推荐,客户端适配,/decode/clients/shadowrocket/,iOS客户端指南与规则,shadowrocket,unique
+keyword,46,小火箭机场推荐,客户端适配,/decode/clients/shadowrocket/,iOS客户端指南与规则,shadowrocket,unique
+keyword,47,小火箭订阅推荐,客户端适配,/decode/clients/shadowrocket/,iOS客户端指南与规则,shadowrocket,unique
+keyword,48,Quantumult X 机场推荐,客户端适配,/decode/clients/quantumult-x/,Quantumult X 适配边界,quantumult-x,unique
+keyword,49,圈 X 机场推荐,客户端适配,/decode/clients/quantumult-x/,Quantumult X 适配边界,quantumult-x,unique
+keyword,50,Surge 机场推荐,客户端适配,/decode/clients/surge/,Surge 生态与边界,surge,unique
+keyword,51,Stash 机场推荐,客户端适配,/decode/clients/stash/,Stash 与 Clash 配置关系,stash,unique
+keyword,52,v2rayN 机场推荐,客户端适配,/decode/clients/v2rayn/,Windows/Android v2rayN/NG指南,v2rayn,unique
+keyword,53,v2rayNG 机场推荐,客户端适配,/decode/clients/v2rayn/,Windows/Android v2rayN/NG指南,v2rayn,unique
+keyword,54,sing-box 机场推荐,客户端适配,/decode/clients/sing-box/,sing-box 内核说明,sing-box,unique
+keyword,55,Hiddify 机场推荐,客户端适配,/decode/clients/hiddify/,Hiddify 跨平台客户端,hiddify,unique
+keyword,56,便宜机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,duplicate-in-raw
+keyword,57,低价机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,58,高性价比机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,59,按量计费机场,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,60,不限时机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,61,流量包机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,62,月付机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,63,年付机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,64,机场优惠码,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,65,机场折扣码,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,66,机场优惠活动,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,67,机场试用,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,68,免费试用机场,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,69,一元试用机场,价格与试用,/select/offers/,优惠核验规则与试用清单,offers,unique
+keyword,70,便宜稳定机场,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,71,学生党机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,72,小流量机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,73,大流量机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
+keyword,74,专线机场推荐,核心选购,/select/,选购中心（专线与目录总览）,select-hub,duplicate-in-raw
+keyword,75,IEPL 机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,76,IPLC 机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,77,中转机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,78,直连机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,79,BGP 机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,80,CN2 机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,81,原生 IP 机场推荐,IP与出口,/decode/network/ip-reputation/,原生IP/住宅IP与出口信誉,ip,unique
+keyword,82,流媒体解锁机场,应用场景,/select/use-cases/,AI与影音场景网络需求清单,use-cases,unique
+keyword,83,Netflix 机场推荐,应用场景,/select/use-cases/,AI与影音场景网络需求清单,use-cases,unique
+keyword,84,Disney+ 机场推荐,应用场景,/select/use-cases/,AI与影音场景网络需求清单,use-cases,unique
+keyword,85,ChatGPT 机场推荐,应用场景,/select/use-cases/,AI与影音场景网络需求清单,use-cases,unique
+keyword,86,TikTok 机场推荐,应用场景,/select/use-cases/,AI与影音场景网络需求清单,use-cases,unique
+keyword,87,低延迟机场推荐,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+keyword,88,晚高峰稳定机场,线路与传输,/decode/network/routes-and-transit/,IPLC/IEPL/中转/直连技术解析,routes,unique
+question,1,机场是什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,2,机场和 VPN 有什么区别？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,3,机场和梯子是一回事吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,4,为什么很多人把机场叫做梯子？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,5,科学上网工具是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,6,魔法上网工具是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,7,机场推荐应该看哪些因素？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,8,2026 年还有稳定机场推荐吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,9,新手怎么选择机场？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,10,机场适合新手使用吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,11,机场一般怎么使用？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,12,机场订阅链接是什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,13,机场订阅链接怎么导入 Clash？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,14,机场订阅链接怎么导入 Shadowrocket？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,15,机场订阅链接怎么导入 v2rayN？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,16,机场订阅链接怎么导入 Stash？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,17,机场订阅链接怎么导入 Quantumult X？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,18,机场订阅链接怎么导入 sing-box？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,19,Clash 机场推荐怎么选？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,20,Shadowrocket 机场推荐怎么选？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,21,小火箭机场推荐怎么选？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,22,v2rayN 机场推荐怎么选？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,23,安卓手机用什么机场客户端？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,24,iPhone 用什么机场客户端？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,25,Windows 电脑怎么用机场？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,26,Mac 电脑怎么用机场？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,27,机场节点是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,28,机场节点倍率是什么意思？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,29,机场节点延迟怎么看？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,30,机场节点速度怎么看？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,31,机场节点越多越好吗？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,32,机场节点地区怎么选？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,33,香港节点适合什么场景？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,34,台湾节点适合什么场景？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,35,日本节点适合什么场景？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,36,新加坡节点适合什么场景？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,37,美国节点适合什么场景？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,38,机场晚高峰卡顿正常吗？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,39,机场晚高峰卡怎么办？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,40,机场为什么白天快晚上慢？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,41,机场速度慢是什么原因？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,42,机场连不上是什么原因？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,43,机场订阅链接失效怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,44,机场节点全红怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,45,机场显示超时怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,46,Clash 导入订阅失败怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,47,Shadowrocket 导入订阅失败怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,48,v2rayN 连接失败怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,49,机场流量用完了怎么办？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,50,机场流量每月会重置吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,51,机场流量倍率怎么计算？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,52,机场套餐里的 100G 够用吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,53,小流量用户适合买什么机场？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,54,大流量用户适合买什么机场？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,55,按量计费机场适合哪些人？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,56,不限时机场是什么意思？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,57,不限时机场和月付机场哪个好？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,58,月付机场适合哪些用户？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,59,季付机场划算吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,60,年付机场值得买吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,61,机场买月付还是年付？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,62,机场可以长期使用吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,63,便宜机场靠谱吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,64,低价机场有什么风险？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,65,便宜机场推荐看哪些指标？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,66,高性价比机场怎么判断？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,67,稳定机场推荐看什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,68,专线机场是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,69,IPLC 机场是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,70,IEPL 机场是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,71,中转机场是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,72,直连机场是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,73,专线机场和中转机场哪个好？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,74,IPLC 和 IEPL 有什么区别？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,75,直连机场和中转机场有什么区别？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,76,专线机场为什么更贵？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,77,普通用户有必要买专线机场吗？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,78,机场能解锁 Netflix 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,79,机场能解锁 Disney+ 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,80,机场能看 YouTube 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,81,机场能用 TikTok 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,82,机场能用 ChatGPT 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,83,机场能用 Gemini 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,84,机场能用 Claude 吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,85,ChatGPT 机场推荐怎么选？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,86,流媒体解锁机场怎么选？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,87,Netflix 机场推荐看什么？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,88,TikTok 机场推荐看什么？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,89,机场原生 IP 是什么意思？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,90,原生 IP 机场有什么用？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,91,机场住宅 IP 是什么意思？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,92,机场动态 IP 和静态 IP 有什么区别？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,93,机场为什么有些节点不能看流媒体？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,94,机场为什么有些节点不能用 AI 工具？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,95,机场优惠码在哪里找？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,96,机场折扣码怎么用？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,97,机场优惠活动靠谱吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,98,免费试用机场安全吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,99,一元试用机场值得买吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,100,机场试用应该测试什么？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,101,机场购买前要注意什么？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,102,机场跑路是什么意思？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,103,怎么判断机场会不会跑路？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,104,机场官网打不开怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,105,机场客服联系不上怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,106,机场订阅突然不能用了怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,107,机场被封了怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,108,机场换域名怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,109,机场公告在哪里看？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,110,机场备用官网有什么用？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,111,机场导航是什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,112,梯子导航是什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,113,机场排行榜靠谱吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,114,机场天梯榜靠谱吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,115,2026 机场天梯榜怎么排名？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,116,机场推荐榜单应该看哪些维度？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,117,机场评测文章可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,118,机场推荐知乎可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,119,机场推荐 GitHub 可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,120,机场推荐 Reddit 可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,121,机场评测应该看速度还是稳定性？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,122,机场评测应该看价格还是线路？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,123,机场推荐里常见的坑有哪些？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,124,机场新手最容易踩哪些坑？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,125,机场套餐名字怎么看？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,126,机场在线设备数是什么意思？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,127,机场限制设备数量吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,128,机场可以多人共用吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,129,机场共享账号安全吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,130,机场账号被封是什么原因？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,131,机场订阅链接可以分享给别人吗？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,132,机场订阅链接泄露怎么办？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,133,机场是否支持 Clash Verge？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,134,机场是否支持 Clash Meta？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,135,机场是否支持 Mihomo？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,136,机场是否支持 Shadowrocket？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,137,机场是否支持 Quantumult X？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,138,机场是否支持 Surge？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,139,机场是否支持 Stash？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,140,机场是否支持 v2rayN？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,141,机场是否支持 v2rayNG？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,142,机场是否支持 sing-box？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,143,机场是否支持 Hiddify？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,144,机场和代理有什么区别？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,145,机场和节点订阅有什么区别？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,146,机场订阅和代理软件是什么关系？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,147,机场需要自己搭建吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,148,自建节点和买机场哪个好？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,149,机场适合外贸用户吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,150,机场适合留学生吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,151,机场适合程序员吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,152,机场适合跨境电商吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,153,机场适合刷短视频吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,154,机场适合看流媒体吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,155,机场适合打游戏吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,156,游戏加速能用机场吗？,问题诊所:AI工具、流媒体与IP属性,/clinic/streaming-ai/,AI工具、流媒体与IP属性,streaming-ai,unique
+question,157,机场延迟低就一定快吗？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,158,机场速度快就一定稳定吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,159,机场节点丢包是什么意思？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,160,机场测速怎么看才准确？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,161,机场测速软件可信吗？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,162,机场测速结果和实际体验为什么不一样？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,163,机场推荐页面应该怎么对比套餐？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,164,机场品牌页应该看哪些信息？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,165,机场官网入口怎么辨别真假？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,166,机场备用地址怎么保存？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,167,机场购买后如何开始使用？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,168,机场使用过程中需要注意什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,169,机场长期使用怎么降低风险？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,170,机场推荐 2026 应该怎么更新？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,171,机场相关内容为什么需要经常更新？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,172,机场品牌词落地页应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,173,机场替代推荐是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,174,某个机场打不开时可以换什么？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,175,某个机场跑路后怎么处理？,问题诊所:连接故障与断联应急,/clinic/troubleshooting/,连接故障与断联应急,troubleshooting,unique
+question,176,机场导航页应该收录哪些内容？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,177,梯子推荐页应该解决哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,178,科学上网工具推荐页应该写什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,179,魔法上网工具推荐页应该写什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,180,机场优惠码页面应该写哪些问题？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,181,免费试用机场页面应该写哪些问题？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,182,按量计费机场页面应该写哪些问题？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,183,便宜机场推荐页面应该写哪些问题？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
+question,184,稳定机场推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,185,专线机场推荐页面应该写哪些问题？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
+question,186,Clash 机场推荐页面应该写哪些问题？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,187,Shadowrocket 机场推荐页面应该写哪些问题？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
+question,188,2026 梯子推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,189,2026 机场推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique

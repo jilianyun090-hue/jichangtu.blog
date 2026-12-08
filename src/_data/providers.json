@@ -1,0 +1,2237 @@
+[
+  {
+    "displayOrder": 1,
+    "slug": "jilianyun",
+    "name": "极连云",
+    "dossierCode": "DS-001",
+    "placement": "sponsored",
+    "registrationUrl": "https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn02.jlyvipaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/jilianyun.jpg",
+      "sourceUrl": "https://i.ibb.co/5XvXTMxR/photo-2025-12-14-16-40-25.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #01（合作推荐席位）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/jilianyun.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/5XvXTMxR/photo-2025-12-14-16-40-25.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 2,
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "dossierCode": "DS-002",
+    "placement": "sponsored",
+    "registrationUrl": "https://gnt001.gntvipaff.cc/#/?code=j1ufpE44",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "gnt001.gntvipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/guangnianti.jpg",
+      "sourceUrl": "https://i.ibb.co/Gv8rp8rk/photo-2026-04-15-13-24-38.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #02（合作推荐席位）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/guangnianti.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/Gv8rp8rk/photo-2026-04-15-13-24-38.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 3,
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "dossierCode": "DS-003",
+    "placement": "sponsored",
+    "registrationUrl": "https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn01.dalaoyunaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #03（合作推荐席位）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 4,
+    "slug": "ermaoyun",
+    "name": "二猫云",
+    "dossierCode": "DS-004",
+    "placement": "directory",
+    "registrationUrl": "https://august.ermaoaff.com/#/register?code=EDo6hBTI",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "august.ermaoaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #04（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 5,
+    "slug": "lumina",
+    "name": "Lumina",
+    "dossierCode": "DS-005",
+    "placement": "directory",
+    "registrationUrl": "https://lumina.yakit.de5.net/#/register?code=dCgHyjFi",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "lumina.yakit.de5.net",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #05（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 6,
+    "slug": "bianyuanjiedian",
+    "name": "边缘节点",
+    "dossierCode": "DS-006",
+    "placement": "directory",
+    "registrationUrl": "https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "zoio.edgenovaaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #06（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 7,
+    "slug": "firefly",
+    "name": "firefly",
+    "dossierCode": "DS-007",
+    "placement": "directory",
+    "registrationUrl": "http://haozevpn.fireflyaff.com/#/?code=t1Xo1DdU",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "非HTTPS链接(HTTP)",
+      "域名重复(haozevpn.fireflyaff.com)"
+    ],
+    "probeHost": "haozevpn.fireflyaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #07（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：非HTTPS链接(HTTP)；域名重复(haozevpn.fireflyaff.com)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 8,
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "dossierCode": "DS-008",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn01.huanqiutiaff.com/#/?code=2xpedcFa",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn01.huanqiutiaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #08（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 9,
+    "slug": "langwang",
+    "name": "浪网",
+    "dossierCode": "DS-009",
+    "placement": "directory",
+    "registrationUrl": "http://haozevpn.wavenetaff.com/#/?code=DsIhwoFs",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "非HTTPS链接(HTTP)"
+    ],
+    "probeHost": "haozevpn.wavenetaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #09（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：非HTTPS链接(HTTP)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 10,
+    "slug": "xundavpn",
+    "name": "迅达VPN",
+    "dossierCode": "DS-010",
+    "placement": "directory",
+    "registrationUrl": "https://rcyt.ascsgg.com/register?code=lfITU4zy",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "rcyt.ascsgg.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/xundavpn.jpg",
+      "sourceUrl": "https://i.ibb.co/Sw0nyMS8/image.jpg",
+      "width": 166,
+      "height": 166,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #10（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/xundavpn.jpg（166x166px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/Sw0nyMS8/image.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 11,
+    "slug": "yuntu",
+    "name": "云图",
+    "dossierCode": "DS-011",
+    "placement": "directory",
+    "registrationUrl": "https://super.yuntujc.cc/#/register?code=qPHQtI9a",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "super.yuntujc.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #11（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 12,
+    "slug": "kunpengjiasu",
+    "name": "鲲鹏加速",
+    "dossierCode": "DS-012",
+    "placement": "directory",
+    "registrationUrl": "https://kunpengjiasu.com/#/register?code=QAo8sMhc",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "kunpengjiasu.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #12（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 13,
+    "slug": "dengta",
+    "name": "灯塔机场",
+    "dossierCode": "DS-013",
+    "placement": "directory",
+    "registrationUrl": "https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(403)"
+    ],
+    "probeHost": "www.dengta12.com",
+    "probeHttpStatus": 403,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #13（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(403)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 14,
+    "slug": "jisuyun",
+    "name": "极速云",
+    "dossierCode": "DS-014",
+    "placement": "directory",
+    "registrationUrl": "https://tg.sintotgch.com/#/register?code=RENHYxqv",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(The operation was aborted due to timeout)"
+    ],
+    "probeHost": "tg.sintotgch.com",
+    "probeHttpStatus": null,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/jisuyun.png",
+      "sourceUrl": "https://i.ibb.co/qF3fTyK4/jisu-LOGO.png",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #14（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(The operation was aborted due to timeout)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/jisuyun.png（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/qF3fTyK4/jisu-LOGO.png",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 15,
+    "slug": "yunjiexian",
+    "name": "云界线",
+    "dossierCode": "DS-015",
+    "placement": "directory",
+    "registrationUrl": "https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "yiyige163.yunjiexianaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #15（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 16,
+    "slug": "kexinyun",
+    "name": "可信云",
+    "dossierCode": "DS-016",
+    "placement": "directory",
+    "registrationUrl": "https://haibing822.kosingaff.com/#/register?code=zcjBlIde",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haibing822.kosingaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #16（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 17,
+    "slug": "shanhai",
+    "name": "山海机场",
+    "dossierCode": "DS-017",
+    "placement": "directory",
+    "registrationUrl": "https://shanhai.sbs/#/register?code=qVTbPfWP",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "shanhai.sbs",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #17（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 18,
+    "slug": "qingyunti",
+    "name": "青云梯",
+    "dossierCode": "DS-018",
+    "placement": "directory",
+    "registrationUrl": "https://a09.qytaff02.cc/register?aff=FSYW2vrc",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "a09.qytaff02.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #18（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 19,
+    "slug": "kuajieyun",
+    "name": "跨界云",
+    "dossierCode": "DS-019",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn.kuajieaff.com/#/?code=dp4EdOAa",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn.kuajieaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #19（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 20,
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "dossierCode": "DS-020",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(The operation was aborted due to timeout)"
+    ],
+    "probeHost": "haozevpn.shandianshuaff.com",
+    "probeHttpStatus": null,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #20（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(The operation was aborted due to timeout)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 21,
+    "slug": "dageyun",
+    "name": "大哥云",
+    "dossierCode": "DS-021",
+    "placement": "directory",
+    "registrationUrl": "https://aff02.dgy02.com/#/register?code=T0q7hXMH",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "aff02.dgy02.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #21（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 22,
+    "slug": "jiuyun",
+    "name": "9云",
+    "dossierCode": "DS-022",
+    "placement": "directory",
+    "registrationUrl": "https://daoyi.jiuyyq.com",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://216.236.63.122/)"
+    ],
+    "probeHost": "daoyi.jiuyyq.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #22（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://216.236.63.122/)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 23,
+    "slug": "yingzivpn",
+    "name": "影子vpn",
+    "dossierCode": "DS-023",
+    "placement": "directory",
+    "registrationUrl": "https://www.yingzi03.com/register?code=X7XPN1cS",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "www.yingzi03.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #23（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 24,
+    "slug": "huayun",
+    "name": "花云",
+    "dossierCode": "DS-024",
+    "placement": "directory",
+    "registrationUrl": "https://api-flowercloud.com/aff.php?aff=16018",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(403)"
+    ],
+    "probeHost": "api-flowercloud.com",
+    "probeHttpStatus": 403,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #24（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(403)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 25,
+    "slug": "weifeng",
+    "name": "微风网络",
+    "dossierCode": "DS-025",
+    "placement": "directory",
+    "registrationUrl": "https://vip01.breezenetaff.com/#/?code=JxFsshSn",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(The operation was aborted due to timeout)"
+    ],
+    "probeHost": "vip01.breezenetaff.com",
+    "probeHttpStatus": null,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #25（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(The operation was aborted due to timeout)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 26,
+    "slug": "nice",
+    "name": "NICE加速",
+    "dossierCode": "DS-026",
+    "placement": "directory",
+    "registrationUrl": "https://yao.nicecc.cc/#/register?code=7nNS5xdG",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "yao.nicecc.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #26（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 27,
+    "slug": "quanqiuyun",
+    "name": "全球云",
+    "dossierCode": "DS-027",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn.gcvipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/quanqiuyun.png",
+      "sourceUrl": "https://i.ibb.co/4Zzh2Qk6/image.png",
+      "width": 192,
+      "height": 173,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #27（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/quanqiuyun.png（192x173px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/4Zzh2Qk6/image.png",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 28,
+    "slug": "feimaoyun",
+    "name": "飞猫云",
+    "dossierCode": "DS-028",
+    "placement": "directory",
+    "registrationUrl": "https://flycat.flycatvipaff.cc/#/?code=1arEKHqh",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://sk99.fei9sjf.xyz/)"
+    ],
+    "probeHost": "flycat.flycatvipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #28（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://sk99.fei9sjf.xyz/)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 29,
+    "slug": "shenxing",
+    "name": "神行加速",
+    "dossierCode": "DS-029",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn01.shenxingaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #29（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 30,
+    "slug": "u1s1",
+    "name": "U1S1",
+    "dossierCode": "DS-030",
+    "placement": "directory",
+    "registrationUrl": "https://haoze.vipaff.cc/#/?code=TV9ROgLG",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haoze.vipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #30（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 31,
+    "slug": "longmaoyun",
+    "name": "龙猫云",
+    "dossierCode": "DS-031",
+    "placement": "directory",
+    "registrationUrl": "https://inv05.lmaff01.cc/register?aff=fQgKL9YC",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "inv05.lmaff01.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #31（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 32,
+    "slug": "shunyun",
+    "name": "瞬云",
+    "dossierCode": "DS-032",
+    "placement": "directory",
+    "registrationUrl": "https://ddd.jichang.best/#/register?code=o4I4kToe",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "ddd.jichang.best",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/shunyun.png",
+      "sourceUrl": "https://i.ibb.co/DHLgNf1d/Gemini-Generated-Image-7oufv07oufv07ouf-1.png",
+      "width": 180,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #32（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/shunyun.png（180x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/DHLgNf1d/Gemini-Generated-Image-7oufv07oufv07ouf-1.png",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 33,
+    "slug": "naiyun",
+    "name": "奈云",
+    "dossierCode": "DS-033",
+    "placement": "directory",
+    "registrationUrl": "https://www.anyaff.cc?path=register&code=A612DB2z",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(521)"
+    ],
+    "probeHost": "www.anyaff.cc",
+    "probeHttpStatus": 521,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/naiyun.png",
+      "sourceUrl": "https://i.ibb.co/RTB2cqwW/image.png",
+      "width": 188,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #33（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(521)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/naiyun.png（188x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/RTB2cqwW/image.png",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 34,
+    "slug": "wuyou",
+    "name": "无忧链接",
+    "dossierCode": "DS-034",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn.fireflyaff.com/#/?code=XQ4fNPfi",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "域名重复(haozevpn.fireflyaff.com)"
+    ],
+    "probeHost": "haozevpn.fireflyaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #34（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：域名重复(haozevpn.fireflyaff.com)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 35,
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "dossierCode": "DS-035",
+    "placement": "directory",
+    "registrationUrl": "https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haibing01.liulianyunaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #35（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 36,
+    "slug": "shanshuiyun",
+    "name": "山水云",
+    "dossierCode": "DS-036",
+    "placement": "directory",
+    "registrationUrl": "https://47.86.34.254:5210/#/register?code=jkziWeb8",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "裸IP地址"
+    ],
+    "probeHost": "47.86.34.254",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/shanshuiyun.jpg",
+      "sourceUrl": "https://i.ibb.co/LD8J8vN2/image.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #36（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：裸IP地址",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/shanshuiyun.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/LD8J8vN2/image.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 37,
+    "slug": "weituyun",
+    "name": "唯兔云",
+    "dossierCode": "DS-037",
+    "placement": "directory",
+    "registrationUrl": "https://haoze.v2yunvipaff.com/#/?code=trJG2874",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haoze.v2yunvipaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #37（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 38,
+    "slug": "liyun",
+    "name": "鲤云",
+    "dossierCode": "DS-038",
+    "placement": "directory",
+    "registrationUrl": "https://ly888.liydl.com:8888/#/register?code=NQtRyXxd",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "ly888.liydl.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #38（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 39,
+    "slug": "lizione",
+    "name": "lizione",
+    "dossierCode": "DS-039",
+    "placement": "directory",
+    "registrationUrl": "https://lizione.vip/#/register?code=Wmf3jYMy",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "lizione.vip",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/lizione.jpg",
+      "sourceUrl": "https://i.ibb.co/PGkmP1rg/lizione.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #39（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/lizione.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/PGkmP1rg/lizione.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 40,
+    "slug": "yinyun",
+    "name": "隐云",
+    "dossierCode": "DS-040",
+    "placement": "directory",
+    "registrationUrl": "https://wkacc.xyz/?code=711d7afb",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "wkacc.xyz",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/yinyun.webp",
+      "sourceUrl": "https://i.ibb.co/FCC7ptp/logo.webp",
+      "width": 711,
+      "height": 534,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #40（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/yinyun.webp（711x534px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/FCC7ptp/logo.webp",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 41,
+    "slug": "sujie",
+    "name": "速界",
+    "dossierCode": "DS-041",
+    "placement": "directory",
+    "registrationUrl": "https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "everett7623.speedworldaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #41（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 42,
+    "slug": "xiongmao",
+    "name": "熊猫",
+    "dossierCode": "DS-042",
+    "placement": "directory",
+    "registrationUrl": "https://cl888.cailudl.com:9999/#/register?code=kBhb2LlC",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "cl888.cailudl.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #42（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 43,
+    "slug": "jinyun",
+    "name": "锦云",
+    "dossierCode": "DS-043",
+    "placement": "directory",
+    "registrationUrl": "https://216.236.63.115/#/register?code=BIGc8qrQ",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "裸IP地址"
+    ],
+    "probeHost": "216.236.63.115",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #43（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：裸IP地址",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 44,
+    "slug": "99ba",
+    "name": "99吧",
+    "dossierCode": "DS-044",
+    "placement": "directory",
+    "registrationUrl": "https://99ba.net/register?code=Uni7IOJh",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "99ba.net",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #44（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 45,
+    "slug": "doraemon",
+    "name": "哆啦A梦",
+    "dossierCode": "DS-045",
+    "placement": "directory",
+    "registrationUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "HTTP探测异常(403)"
+    ],
+    "probeHost": "store.yyds2-doraemon.site",
+    "probeHttpStatus": 403,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #45（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：HTTP探测异常(403)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 46,
+    "slug": "lingmao",
+    "name": "灵猫",
+    "dossierCode": "DS-046",
+    "placement": "directory",
+    "registrationUrl": "https://haozevpn.civetaff.com/#/?code=1pboeliL",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "haozevpn.civetaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #46（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 47,
+    "slug": "feiniao",
+    "name": "飞鸟",
+    "dossierCode": "DS-047",
+    "placement": "directory",
+    "registrationUrl": "https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl)"
+    ],
+    "probeHost": "fbinv02.fbaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #47（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 48,
+    "slug": "miaomiaoyun",
+    "name": "秒秒云",
+    "dossierCode": "DS-048",
+    "placement": "directory",
+    "registrationUrl": "https://141.11.77.26/#/register?code=g3bq7bpK",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "裸IP地址"
+    ],
+    "probeHost": "141.11.77.26",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #48（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：裸IP地址",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 49,
+    "slug": "jisucloud",
+    "name": "极速cloud",
+    "dossierCode": "DS-049",
+    "placement": "directory",
+    "registrationUrl": "https://august.jsjc456789.com",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://191.101.132.80/)"
+    ],
+    "probeHost": "august.jsjc456789.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #49（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://191.101.132.80/)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 50,
+    "slug": "bianjieyun",
+    "name": "边界云加速器",
+    "dossierCode": "DS-050",
+    "placement": "directory",
+    "registrationUrl": "https://www.bianjiecloud.com/r/6UQDZT",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "www.bianjiecloud.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/bianjieyun.jpg",
+      "sourceUrl": "https://i.ibb.co/RpffcYng/image.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #50（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/bianjieyun.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/RpffcYng/image.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 51,
+    "slug": "keda",
+    "name": "可达加速器",
+    "dossierCode": "DS-051",
+    "placement": "directory",
+    "registrationUrl": "https://1.mkd997.com/#/register?code=JgTY5JiT",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "1.mkd997.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/keda.jpg",
+      "sourceUrl": "https://i.ibb.co/DBnJmbc/image.jpg",
+      "width": 192,
+      "height": 184,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #51（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/keda.jpg（192x184px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/DBnJmbc/image.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 52,
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "dossierCode": "DS-052",
+    "placement": "directory",
+    "registrationUrl": "https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "kjlq01.gsyvipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/guangsuyun.jpg",
+      "sourceUrl": "https://i.ibb.co/FkYmVdyN/logo.jpg",
+      "width": 180,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #52（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/guangsuyun.jpg（180x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/FkYmVdyN/logo.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 53,
+    "slug": "edge-x",
+    "name": "Edge-X",
+    "dossierCode": "DS-053",
+    "placement": "directory",
+    "registrationUrl": "https://edge-invite.net/#/register?code=73ienU2h",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://edgex.52kok.cn/)"
+    ],
+    "probeHost": "edge-invite.net",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/edge-x.jpg",
+      "sourceUrl": "https://i.ibb.co/F4VvFN55/edge.jpg",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #53（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://edgex.52kok.cn/)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/edge-x.jpg（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/F4VvFN55/edge.jpg",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 54,
+    "slug": "huanyuyun",
+    "name": "寰宇云",
+    "dossierCode": "DS-054",
+    "placement": "directory",
+    "registrationUrl": "https://hyy.52kok.cn/#/register?code=K6h5VWw2",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "hyy.52kok.cn",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": {
+      "localPath": "/assets/logos/huanyuyun.png",
+      "sourceUrl": "https://i.ibb.co/wrhvStSP/Gemini-Generated-Image-8su9c18su9c18su9-1.png",
+      "width": 192,
+      "height": 192,
+      "authStatus": "user-provided-pending-brand-auth"
+    },
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #54（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      },
+      {
+        "fact": "品牌图标已从提供地址本地化至 /assets/logos/huanyuyun.png（192x192px），待补充品牌方书面授权",
+        "source": "https://i.ibb.co/wrhvStSP/Gemini-Generated-Image-8su9c18su9c18su9-1.png",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      }
+    ]
+  },
+  {
+    "displayOrder": 55,
+    "slug": "xingdaomeng",
+    "name": "星岛梦",
+    "dossierCode": "DS-055",
+    "placement": "directory",
+    "registrationUrl": "https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj",
+    "verification": "manual_review",
+    "publishLink": false,
+    "manualQueueReasons": [
+      "跨域名跳转(https://xm02.xingdaomengaff.com/)"
+    ],
+    "probeHost": "wuyou202001.xdmvipaff.cc",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #55（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口进入人工核验队列：跨域名跳转(https://xm02.xingdaomengaff.com/)",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  },
+  {
+    "displayOrder": 56,
+    "slug": "kuaili",
+    "name": "快狸",
+    "dossierCode": "DS-056",
+    "placement": "directory",
+    "registrationUrl": "https://yyo649929.kuailiaff.com/#/register?code=G56QwHto",
+    "verification": "link_verified",
+    "publishLink": true,
+    "manualQueueReasons": [],
+    "probeHost": "yyo649929.kuailiaff.com",
+    "probeHttpStatus": 200,
+    "price": null,
+    "protocols": null,
+    "traffic": null,
+    "routes": null,
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "logo": null,
+    "evidence": [
+      {
+        "fact": "服务商展示顺位 #56（目录收录序列）",
+        "source": "编辑部初始清单 providers.json",
+        "date": "2026-12-08",
+        "category": "user-submission"
+      },
+      {
+        "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
+        "source": "机场严选自动化链接安全核验记录",
+        "date": "2026-12-08",
+        "category": "link-probe"
+      }
+    ]
+  }
+]

@@ -30,10 +30,9 @@ async function main() {
       const assetPath = path.join(ROOT, 'src', p.logo.localPath.replace(/^\//, ''));
       await fs.access(assetPath);
     }
-    const url = new URL(p.registrationUrl);
-    const isIp = /^\d{1,3}(?:\.\d{1,3}){3}$/.test(url.hostname);
-    if ((url.protocol !== 'https:' || isIp || p.manualQueueReasons?.length > 0) && p.publishLink) {
-      throw new Error(`Unsafe publishLink=true on ${p.name} (${p.registrationUrl})`);
+    new URL(p.registrationUrl);
+    if ((p.riskStatus === 'defunct' || p.riskStatus === 'high_risk') && p.publishLink) {
+      throw new Error(`Unsafe publishLink=true on high-risk/defunct provider ${p.name} (${p.registrationUrl})`);
     }
   }
 

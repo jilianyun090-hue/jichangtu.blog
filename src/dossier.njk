@@ -42,7 +42,7 @@ eleventyComputed:
           "name": {{ (provider.name ~ " 官网注册链接安全吗？") | jsonString | safe }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ ((provider.riskNotice) if provider.riskStatus != "normal" else (("截至 2026-12-09，" ~ provider.name ~ " 官网注册入口已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击“官网注册”访问。") if provider.publishLink else ("截至 2026-12-09，" ~ provider.name ~ " 注册入口因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。"))) | jsonString | safe }}
+            "text": {{ ((provider.riskNotice) if provider.riskStatus != "normal" else (("截至 2026-12-09，" ~ provider.name ~ " 官网注册入口已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击“官网注册”访问。") if provider.verification == "link_verified" else ("截至 2026-12-09，" ~ provider.name ~ " 注册入口已由站长补充确认并开放跳转（核验备注：" ~ (provider.manualQueueReasons | join("；")) ~ "），访问时请留意浏览器安全提示。"))) | jsonString | safe }}
           }
         },
         {
@@ -122,9 +122,15 @@ eleventyComputed:
     <div class="col-span-4 editorial-box editorial-box--tint">
       <h2 class="serif-heading mb-1" style="font-size:1.05rem;">官网注册入口与安全结论</h2>
       {% if provider.publishLink %}
+      {% if provider.verification == 'link_verified' %}
       <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
         官网注册入口已通过 HTTPS 加密、非裸 IP 及无跨域名异常跳转核验，可点击下方链接跳转。
       </p>
+      {% else %}
+      <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
+        该入口已补充收录并开放访问（核验提示：{{ provider.manualQueueReasons | join('；') }}），下单前请留意浏览器地址栏。
+      </p>
+      {% endif %}
       {% if provider.coupon and provider.coupon.code %}
       <p style="font-size:0.86rem;margin-block-end:0.75rem;">
         下单可用优惠码：<span class="coupon-pill">{{ provider.coupon.code }}</span>{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}

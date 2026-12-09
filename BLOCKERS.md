@@ -25,11 +25,12 @@
      - 15 家提供 `i.ibb.co` 直链的 Logo（瞬云、寰宇云、极连云、光年梯、极速云、全球云、光速云、奈云、隐云、Edge-X、lizione、山水云、可达加速器、迅达VPN、边界云）已下载并本地化至 `src/assets/logos/`（按要求应用，但数据中标注 `logoAuthStatus: "user-provided-pending-brand-auth"`，建议补充品牌方书面/邮件商标使用授权）。
      - `山海` 提供的地址 `https://ibb.co/dsVwTgx2` 为网页展示页而非图片直链，且自动化探测超时未取得直链（详见 `audit/link-verification-report.json`），当前暂用排版文字徽标替代。
 
-5. **人工复核与高危拦截队列（`publishLink: false`）**
-   - 触发规则包括：非 HTTPS (`http://`)、域名重复、裸 IP 地址、跳转至裸 IP、HTTP 探测异常 (403/521/超时)、未确认归属的跨域名跳转、新增待探测条目（`拼好连`），以及用户确认跑路/高危条目（`奈云`、`隐云`）。详细清单见 `audit/link-verification-report.json` 与 `src/_data/providers.json`。
+5. **跑路与高危拦截队列（`publishLink: false`）**
+   - 55 家正常服务商均已按站长确认补充开放「官网注册」超链接（其中 19 家存在 HTTP、裸 IP、跨域名跳转或防护 403 等探测备注的条目，在档案页与证据时间线内保留安全提示）。
+   - 仅已确认跑路的 `奈云` 与同主体高危 `隐云` 保持 `publishLink: false` 拦截外链。详细清单见 `audit/link-verification-report.json` 与 `src/_data/providers.json`。
 
 6. **补充条目与备选推广链接**
-   - `拼好连 (Runway Cloud)` 已纳入主序列（共 57 家），暂处于待自动化链接探测人工队列（`publishLink: false`）。
+   - `拼好连 (Runway Cloud)` 已纳入主序列（共 57 家）并开放「官网注册」超链接，自动化探测备注保留在档案页证据记录中。
    - `极连云` 另外 3 条备选 aff 链接（`vipmjj01`、`ydto01`、`5844993lb01`）以及 2 个跳转域（`airportgo.org/go.php`、`jichang-go.org/go.php`）已转入人工台账核实归属，不擅自插入主表顺序。
    - 账号星球推广后台凭据信息已完全隔离于代码库之外，**严禁**写入任何前端、数据文件或 Git 提交中。
 

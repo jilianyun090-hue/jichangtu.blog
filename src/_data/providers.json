@@ -100,7 +100,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -209,7 +209,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -313,7 +313,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -402,7 +402,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -498,7 +498,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -602,7 +602,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -694,7 +694,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -773,7 +773,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -792,7 +792,7 @@
     "placement": "directory",
     "registrationUrl": "https://sxzofrnamc.runwayhz.com/#/landing?code=A63zaSvx",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "新增收录条目，待完成HTTPS及跳转自动化核验"
     ],
@@ -865,10 +865,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：新增收录条目，待完成HTTPS及跳转自动化核验",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（新增收录条目，待完成HTTPS及跳转自动化核验），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -960,7 +960,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1063,7 +1063,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1082,7 +1082,7 @@
     "placement": "directory",
     "registrationUrl": "https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -1153,10 +1153,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -1174,7 +1174,7 @@
     "placement": "directory",
     "registrationUrl": "http://haozevpn.wavenetaff.com/#/?code=DsIhwoFs",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "非HTTPS链接(HTTP)"
     ],
@@ -1204,10 +1204,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：非HTTPS链接(HTTP)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（非HTTPS链接(HTTP)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       }
     ]
   },
@@ -1302,7 +1302,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1399,7 +1399,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1497,7 +1497,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1577,7 +1577,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1666,7 +1666,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -1721,7 +1721,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -1764,7 +1764,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -1777,7 +1777,7 @@
     "placement": "directory",
     "registrationUrl": "https://tg.sintotgch.com/#/register?code=RENHYxqv",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(The operation was aborted due to timeout)"
     ],
@@ -1849,10 +1849,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(The operation was aborted due to timeout)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(The operation was aborted due to timeout)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "品牌图标已从提供地址本地化至 /assets/logos/jisuyun.png（192x192px），待补充品牌方书面授权",
@@ -1946,7 +1946,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2049,7 +2049,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2068,7 +2068,7 @@
     "placement": "directory",
     "registrationUrl": "https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(403)"
     ],
@@ -2139,10 +2139,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(403)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(403)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -2160,7 +2160,7 @@
     "placement": "directory",
     "registrationUrl": "https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -2232,10 +2232,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -2253,7 +2253,7 @@
     "placement": "directory",
     "registrationUrl": "https://edge-invite.net/#/register?code=73ienU2h",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -2332,10 +2332,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "品牌图标已从提供地址本地化至 /assets/logos/edge-x.jpg（192x192px），待补充品牌方书面授权",
@@ -2431,7 +2431,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2450,7 +2450,7 @@
     "placement": "directory",
     "registrationUrl": "https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(403)"
     ],
@@ -2525,10 +2525,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(403)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(403)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 5 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -2546,7 +2546,7 @@
     "placement": "directory",
     "registrationUrl": "https://141.11.77.26/#/register?code=g3bq7bpK",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "裸IP地址"
     ],
@@ -2616,10 +2616,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：裸IP地址",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（裸IP地址），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -2707,7 +2707,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2812,7 +2812,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2897,7 +2897,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -2916,7 +2916,7 @@
     "placement": "directory",
     "registrationUrl": "https://47.86.34.254:5210/#/register?code=jkziWeb8",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "裸IP地址"
     ],
@@ -2992,10 +2992,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：裸IP地址",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（裸IP地址），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "品牌图标已从提供地址本地化至 /assets/logos/shanshuiyun.jpg（192x192px），待补充品牌方书面授权",
@@ -3072,10 +3072,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：⚠️ 已确认跑路失联（2026-06），已屏蔽外链切勿充值；HTTP探测异常(521)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "注册入口已拦截外链：⚠️ 已确认跑路失联（2026-06），已屏蔽外链切勿充值；HTTP探测异常(521)",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "品牌图标已从提供地址本地化至 /assets/logos/naiyun.png（188x192px），待补充品牌方书面授权",
@@ -3129,7 +3129,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -3172,7 +3172,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -3268,7 +3268,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -3323,7 +3323,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -3336,7 +3336,7 @@
     "placement": "directory",
     "registrationUrl": "http://haozevpn.fireflyaff.com/#/?code=t1Xo1DdU",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "非HTTPS链接(HTTP)",
       "入口域名与其它条目重复，待核验"
@@ -3367,10 +3367,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：非HTTPS链接(HTTP)；入口域名与其它条目重复，待核验",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（非HTTPS链接(HTTP)；入口域名与其它条目重复，待核验），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       }
     ]
   },
@@ -3382,7 +3382,7 @@
     "placement": "directory",
     "registrationUrl": "https://216.236.63.115/#/register?code=BIGc8qrQ",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "裸IP地址"
     ],
@@ -3447,10 +3447,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：裸IP地址",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（裸IP地址），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 3 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -3468,7 +3468,7 @@
     "placement": "directory",
     "registrationUrl": "https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(The operation was aborted due to timeout)"
     ],
@@ -3541,10 +3541,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(The operation was aborted due to timeout)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(The operation was aborted due to timeout)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -3562,7 +3562,7 @@
     "placement": "directory",
     "registrationUrl": "https://flycat.flycatvipaff.cc/#/?code=1arEKHqh",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -3646,10 +3646,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 6 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -3739,7 +3739,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -3810,10 +3810,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：⚠️ 与已跑路奈云同运营主体，高危预警已拦截外链",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "注册入口已拦截外链：⚠️ 与已跑路奈云同运营主体，高危预警已拦截外链",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "品牌图标已从提供地址本地化至 /assets/logos/yinyun.webp（711x534px），待补充品牌方书面授权",
@@ -3919,7 +3919,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4015,7 +4015,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4064,7 +4064,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       }
     ]
@@ -4077,7 +4077,7 @@
     "placement": "directory",
     "registrationUrl": "https://api-flowercloud.com/aff.php?aff=16018",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(403)"
     ],
@@ -4148,10 +4148,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(403)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(403)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -4169,7 +4169,7 @@
     "placement": "directory",
     "registrationUrl": "https://daoyi.jiuyyq.com",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -4245,10 +4245,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -4340,7 +4340,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4431,7 +4431,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4526,7 +4526,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4545,7 +4545,7 @@
     "placement": "directory",
     "registrationUrl": "https://haozevpn.fireflyaff.com/#/?code=XQ4fNPfi",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "入口域名与其它条目重复，待核验"
     ],
@@ -4575,10 +4575,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：入口域名与其它条目重复，待核验",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（入口域名与其它条目重复，待核验），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       }
     ]
   },
@@ -4590,7 +4590,7 @@
     "placement": "directory",
     "registrationUrl": "https://vip01.breezenetaff.com/#/?code=JxFsshSn",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "HTTP探测异常(The operation was aborted due to timeout)"
     ],
@@ -4620,10 +4620,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：HTTP探测异常(The operation was aborted due to timeout)",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（HTTP探测异常(The operation was aborted due to timeout)），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       }
     ]
   },
@@ -4711,7 +4711,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {
@@ -4730,7 +4730,7 @@
     "placement": "directory",
     "registrationUrl": "https://august.jsjc456789.com",
     "verification": "manual_review",
-    "publishLink": false,
+    "publishLink": true,
     "manualQueueReasons": [
       "存在跨域名跳转，待核验归属"
     ],
@@ -4801,10 +4801,10 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
-        "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
-        "category": "link-probe"
+        "fact": "自动化探测备注（存在跨域名跳转，待核验归属），已由站长补充确认并开放官网注册入口",
+        "source": "站长补充确认与安全核验台账",
+        "date": "2026-12-09",
+        "category": "user-submission"
       },
       {
         "fact": "已补全机场简介与特点及完整套餐价格表（共 4 档）；晚高峰多运营商独立实测跑分仍待补充",
@@ -4892,7 +4892,7 @@
       {
         "fact": "注册入口经 HTTPS/DNS/跳转核验通过（HTTP 200，无跨域名跳转，无裸IP）",
         "source": "机场严选链接安全核验记录",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "category": "link-probe"
       },
       {

@@ -106,6 +106,8 @@
               <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看档案</a>
               {% if p.publishLink %}
               <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">官网注册</a>
+              {% else %}
+              <span class="badge badge--manual">切勿充值</span>
               {% endif %}
             </div>
           </td>

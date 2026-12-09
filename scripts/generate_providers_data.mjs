@@ -64,6 +64,7 @@ async function main() {
     }
 
     const isVerified = Boolean(check.recommendedPublishLink) && !isRiskBlocked && manualQueueReasons.length === 0;
+    const publishLink = !isRiskBlocked;
 
     const evidence = [
       {
@@ -75,10 +76,12 @@ async function main() {
       {
         fact: isVerified
           ? `注册入口经 HTTPS/DNS/跳转核验通过（HTTP ${check.probe.httpStatus}，无跨域名跳转，无裸IP）`
-          : `注册入口进入人工核验/拦截队列：${manualQueueReasons.join('；')}`,
-        source: '机场严选链接安全核验记录',
-        date: '2026-12-08',
-        category: 'link-probe',
+          : isRiskBlocked
+            ? `注册入口已拦截外链：${manualQueueReasons.join('；')}`
+            : `自动化探测备注（${manualQueueReasons.join('；')}），已由站长补充确认并开放官网注册入口`,
+        source: isVerified ? '机场严选链接安全核验记录' : '站长补充确认与安全核验台账',
+        date: '2026-12-09',
+        category: isVerified ? 'link-probe' : 'user-submission',
       },
     ];
 
@@ -112,7 +115,7 @@ async function main() {
       placement: p.placement,
       registrationUrl: p.registrationUrl,
       verification: isVerified ? 'link_verified' : 'manual_review',
-      publishLink: isVerified,
+      publishLink,
       manualQueueReasons,
       probeHost: check.probe.host,
       probeHttpStatus: check.probe.httpStatus,

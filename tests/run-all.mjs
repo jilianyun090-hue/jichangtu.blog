@@ -206,7 +206,7 @@ async function runPlaywrightTests(baseUrl) {
     const firstThreeNames = await page.locator('#provider-directory-table tbody tr th a').evaluateAll((els) =>
       els.slice(0, 3).map((e) => e.textContent?.trim())
     );
-    if (JSON.stringify(firstThreeNames) !== JSON.stringify(['极连云', '光年梯', '大佬云'])) {
+    if (JSON.stringify(firstThreeNames) !== JSON.stringify(['极连云', '光年梯', '快狸'])) {
       throw new Error(`Top 3 order mismatch in DOM: ${JSON.stringify(firstThreeNames)}`);
     }
 

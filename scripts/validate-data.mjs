@@ -38,7 +38,7 @@ async function main() {
   const expectedTop3 = [
     { order: 1, name: '极连云', placement: 'sponsored' },
     { order: 2, name: '光年梯', placement: 'sponsored' },
-    { order: 3, name: '大佬云', placement: 'sponsored' },
+    { order: 3, name: '快狸', placement: 'sponsored' },
   ];
   for (const exp of expectedTop3) {
     const actual = providers[exp.order - 1];

@@ -269,7 +269,7 @@ function initDecisionWidget(): void {
         <div class="flex-wrap-gap">
           <a href="/dossier/jilianyun/" class="btn btn--sm">01 极连云档案</a>
           <a href="/dossier/guangnianti/" class="btn btn--sm">02 光年梯档案</a>
-          <a href="/dossier/dalaoyun/" class="btn btn--sm">03 大佬云档案</a>
+          <a href="/dossier/kuaili/" class="btn btn--sm">03 快狸档案</a>
           <a href="/select/directory/" class="btn btn--sm btn--primary">看56家机场排行榜</a>
         </div>
       </div>

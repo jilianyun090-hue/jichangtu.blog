@@ -18,7 +18,7 @@ TOPIC_META = {
 }
 
 def answer_for(q: str) -> str:
-    if "极连云" in q or "光年梯" in q or "大佬云" in q:
+    if "极连云" in q or "光年梯" in q or "大佬云" in q or "快狸" in q:
         return "请前往对应品牌档案页核验已记录的官方入口状态与服务边界；未提供实测证据的参数均标记为待核验。"
     if "区别" in q and "VPN" in q:
         return "商业 VPN 通常以全局加密隧道和自有客户端为主；国内语境常说的“机场”本质是多协议代理节点订阅分发服务，依赖开源/第三方客户端配合规则分流工作。"

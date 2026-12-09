@@ -34,10 +34,10 @@ async function main() {
     }
   }
 
-  const checkByOrder = new Map(report.providers.map((c) => [c.displayOrder, c]));
+  const checkByName = new Map(report.providers.map((c) => [c.name, c]));
 
   const normalized = rawProviders.map((p) => {
-    const check = checkByOrder.get(p.displayOrder);
+    const check = checkByName.get(p.name);
     const logo = logoBySlug.get(check.slug) || null;
     const isVerified = Boolean(check.recommendedPublishLink);
 

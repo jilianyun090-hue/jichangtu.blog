@@ -56,9 +56,32 @@
     },
     {
       "displayOrder": 3,
+      "name": "快狸",
+      "slug": "kuaili",
+      "placement": "sponsored",
+      "registrationUrl": "https://yyo649929.kuailiaff.com/#/register?code=G56QwHto",
+      "duplicateHost": false,
+      "probe": {
+        "scheme": "https",
+        "host": "yyo649929.kuailiaff.com",
+        "isHttps": true,
+        "isBareIp": false,
+        "dnsResolved": true,
+        "httpStatus": 200,
+        "finalUrl": "https://yyo649929.kuailiaff.com/",
+        "redirectedToDifferentHost": false,
+        "pageTitle": null,
+        "error": null
+      },
+      "issues": [],
+      "manualQueue": false,
+      "recommendedPublishLink": true
+    },
+    {
+      "displayOrder": 4,
       "name": "大佬云",
       "slug": "dalaoyun",
-      "placement": "sponsored",
+      "placement": "directory",
       "registrationUrl": "https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY",
       "duplicateHost": false,
       "probe": {
@@ -78,7 +101,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 4,
+      "displayOrder": 5,
       "name": "二猫云",
       "slug": "ermaoyun",
       "placement": "directory",
@@ -101,7 +124,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 5,
+      "displayOrder": 6,
       "name": "Lumina",
       "slug": "lumina",
       "placement": "directory",
@@ -124,7 +147,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 6,
+      "displayOrder": 7,
       "name": "边缘节点",
       "slug": "bianyuanjiedian",
       "placement": "directory",
@@ -147,7 +170,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 7,
+      "displayOrder": 8,
       "name": "firefly",
       "slug": "firefly",
       "placement": "directory",
@@ -173,7 +196,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 8,
+      "displayOrder": 9,
       "name": "环球梯",
       "slug": "huanqiuti",
       "placement": "directory",
@@ -196,7 +219,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 9,
+      "displayOrder": 10,
       "name": "浪网",
       "slug": "langwang",
       "placement": "directory",
@@ -221,7 +244,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 10,
+      "displayOrder": 11,
       "name": "迅达VPN",
       "slug": "xundavpn",
       "placement": "directory",
@@ -244,7 +267,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 11,
+      "displayOrder": 12,
       "name": "云图",
       "slug": "yuntu",
       "placement": "directory",
@@ -267,7 +290,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 12,
+      "displayOrder": 13,
       "name": "鲲鹏加速",
       "slug": "kunpengjiasu",
       "placement": "directory",
@@ -290,7 +313,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 13,
+      "displayOrder": 14,
       "name": "灯塔机场",
       "slug": "dengta",
       "placement": "directory",
@@ -315,7 +338,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 14,
+      "displayOrder": 15,
       "name": "极速云",
       "slug": "jisuyun",
       "placement": "directory",
@@ -340,7 +363,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 15,
+      "displayOrder": 16,
       "name": "云界线",
       "slug": "yunjiexian",
       "placement": "directory",
@@ -363,7 +386,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 16,
+      "displayOrder": 17,
       "name": "可信云",
       "slug": "kexinyun",
       "placement": "directory",
@@ -386,7 +409,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 17,
+      "displayOrder": 18,
       "name": "山海机场",
       "slug": "shanhai",
       "placement": "directory",
@@ -409,7 +432,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 18,
+      "displayOrder": 19,
       "name": "青云梯",
       "slug": "qingyunti",
       "placement": "directory",
@@ -432,7 +455,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 19,
+      "displayOrder": 20,
       "name": "跨界云",
       "slug": "kuajieyun",
       "placement": "directory",
@@ -455,7 +478,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 20,
+      "displayOrder": 21,
       "name": "闪电鼠",
       "slug": "shandianshu",
       "placement": "directory",
@@ -480,7 +503,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 21,
+      "displayOrder": 22,
       "name": "大哥云",
       "slug": "dageyun",
       "placement": "directory",
@@ -503,7 +526,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 22,
+      "displayOrder": 23,
       "name": "9云",
       "slug": "jiuyun",
       "placement": "directory",
@@ -528,7 +551,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 23,
+      "displayOrder": 24,
       "name": "影子vpn",
       "slug": "yingzivpn",
       "placement": "directory",
@@ -551,7 +574,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 24,
+      "displayOrder": 25,
       "name": "花云",
       "slug": "huayun",
       "placement": "directory",
@@ -576,7 +599,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 25,
+      "displayOrder": 26,
       "name": "微风网络",
       "slug": "weifeng",
       "placement": "directory",
@@ -601,7 +624,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 26,
+      "displayOrder": 27,
       "name": "NICE加速",
       "slug": "nice",
       "placement": "directory",
@@ -624,7 +647,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 27,
+      "displayOrder": 28,
       "name": "全球云",
       "slug": "quanqiuyun",
       "placement": "directory",
@@ -647,7 +670,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 28,
+      "displayOrder": 29,
       "name": "飞猫云",
       "slug": "feimaoyun",
       "placement": "directory",
@@ -672,7 +695,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 29,
+      "displayOrder": 30,
       "name": "神行加速",
       "slug": "shenxing",
       "placement": "directory",
@@ -695,7 +718,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 30,
+      "displayOrder": 31,
       "name": "U1S1",
       "slug": "u1s1",
       "placement": "directory",
@@ -718,7 +741,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 31,
+      "displayOrder": 32,
       "name": "龙猫云",
       "slug": "longmaoyun",
       "placement": "directory",
@@ -741,7 +764,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 32,
+      "displayOrder": 33,
       "name": "瞬云",
       "slug": "shunyun",
       "placement": "directory",
@@ -764,7 +787,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 33,
+      "displayOrder": 34,
       "name": "奈云",
       "slug": "naiyun",
       "placement": "directory",
@@ -789,7 +812,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 34,
+      "displayOrder": 35,
       "name": "无忧链接",
       "slug": "wuyou",
       "placement": "directory",
@@ -814,7 +837,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 35,
+      "displayOrder": 36,
       "name": "榴莲云",
       "slug": "liulianyun",
       "placement": "directory",
@@ -837,7 +860,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 36,
+      "displayOrder": 37,
       "name": "山水云",
       "slug": "shanshuiyun",
       "placement": "directory",
@@ -862,7 +885,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 37,
+      "displayOrder": 38,
       "name": "唯兔云",
       "slug": "weituyun",
       "placement": "directory",
@@ -885,7 +908,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 38,
+      "displayOrder": 39,
       "name": "鲤云",
       "slug": "liyun",
       "placement": "directory",
@@ -908,7 +931,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 39,
+      "displayOrder": 40,
       "name": "lizione",
       "slug": "lizione",
       "placement": "directory",
@@ -931,7 +954,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 40,
+      "displayOrder": 41,
       "name": "隐云",
       "slug": "yinyun",
       "placement": "directory",
@@ -954,7 +977,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 41,
+      "displayOrder": 42,
       "name": "速界",
       "slug": "sujie",
       "placement": "directory",
@@ -977,7 +1000,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 42,
+      "displayOrder": 43,
       "name": "熊猫",
       "slug": "xiongmao",
       "placement": "directory",
@@ -1000,7 +1023,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 43,
+      "displayOrder": 44,
       "name": "锦云",
       "slug": "jinyun",
       "placement": "directory",
@@ -1025,7 +1048,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 44,
+      "displayOrder": 45,
       "name": "99吧",
       "slug": "99ba",
       "placement": "directory",
@@ -1048,7 +1071,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 45,
+      "displayOrder": 46,
       "name": "哆啦A梦",
       "slug": "doraemon",
       "placement": "directory",
@@ -1073,7 +1096,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 46,
+      "displayOrder": 47,
       "name": "灵猫",
       "slug": "lingmao",
       "placement": "directory",
@@ -1096,7 +1119,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 47,
+      "displayOrder": 48,
       "name": "飞鸟",
       "slug": "feiniao",
       "placement": "directory",
@@ -1121,7 +1144,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 48,
+      "displayOrder": 49,
       "name": "秒秒云",
       "slug": "miaomiaoyun",
       "placement": "directory",
@@ -1146,7 +1169,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 49,
+      "displayOrder": 50,
       "name": "极速cloud",
       "slug": "jisucloud",
       "placement": "directory",
@@ -1171,7 +1194,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 50,
+      "displayOrder": 51,
       "name": "边界云加速器",
       "slug": "bianjieyun",
       "placement": "directory",
@@ -1194,7 +1217,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 51,
+      "displayOrder": 52,
       "name": "可达加速器",
       "slug": "keda",
       "placement": "directory",
@@ -1217,7 +1240,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 52,
+      "displayOrder": 53,
       "name": "光速云",
       "slug": "guangsuyun",
       "placement": "directory",
@@ -1240,7 +1263,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 53,
+      "displayOrder": 54,
       "name": "Edge-X",
       "slug": "edge-x",
       "placement": "directory",
@@ -1265,7 +1288,7 @@
       "recommendedPublishLink": false
     },
     {
-      "displayOrder": 54,
+      "displayOrder": 55,
       "name": "寰宇云",
       "slug": "huanyuyun",
       "placement": "directory",
@@ -1288,7 +1311,7 @@
       "recommendedPublishLink": true
     },
     {
-      "displayOrder": 55,
+      "displayOrder": 56,
       "name": "星岛梦",
       "slug": "xingdaomeng",
       "placement": "directory",
@@ -1311,29 +1334,6 @@
       ],
       "manualQueue": true,
       "recommendedPublishLink": false
-    },
-    {
-      "displayOrder": 56,
-      "name": "快狸",
-      "slug": "kuaili",
-      "placement": "directory",
-      "registrationUrl": "https://yyo649929.kuailiaff.com/#/register?code=G56QwHto",
-      "duplicateHost": false,
-      "probe": {
-        "scheme": "https",
-        "host": "yyo649929.kuailiaff.com",
-        "isHttps": true,
-        "isBareIp": false,
-        "dnsResolved": true,
-        "httpStatus": 200,
-        "finalUrl": "https://yyo649929.kuailiaff.com/",
-        "redirectedToDifferentHost": false,
-        "pageTitle": null,
-        "error": null
-      },
-      "issues": [],
-      "manualQueue": false,
-      "recommendedPublishLink": true
     }
   ],
   "logos": [

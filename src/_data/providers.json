@@ -1084,7 +1084,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://xm02.xingdaomengaff.com/)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "wuyou202001.xdmvipaff.cc",
     "probeHttpStatus": 200,
@@ -1153,7 +1153,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://xm02.xingdaomengaff.com/)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -2162,7 +2162,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "fbinv02.fbaff.cc",
     "probeHttpStatus": 200,
@@ -2232,7 +2232,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://a03.fbaffb07.cc/auth/register?code=tKfsJoVl)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -2255,7 +2255,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://edgex.52kok.cn/)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "edge-invite.net",
     "probeHttpStatus": 200,
@@ -2332,7 +2332,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://edgex.52kok.cn/)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -3339,7 +3339,7 @@
     "publishLink": false,
     "manualQueueReasons": [
       "非HTTPS链接(HTTP)",
-      "域名重复(haozevpn.fireflyaff.com)"
+      "入口域名与其它条目重复，待核验"
     ],
     "probeHost": "haozevpn.fireflyaff.com",
     "probeHttpStatus": 200,
@@ -3367,7 +3367,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：非HTTPS链接(HTTP)；域名重复(haozevpn.fireflyaff.com)",
+        "fact": "注册入口进入人工核验/拦截队列：非HTTPS链接(HTTP)；入口域名与其它条目重复，待核验",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -3564,7 +3564,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://sk99.fei9sjf.xyz/)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "flycat.flycatvipaff.cc",
     "probeHttpStatus": 200,
@@ -3646,7 +3646,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://sk99.fei9sjf.xyz/)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -4171,7 +4171,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://216.236.63.122/)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "daoyi.jiuyyq.com",
     "probeHttpStatus": 200,
@@ -4245,7 +4245,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://216.236.63.122/)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -4547,7 +4547,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "域名重复(haozevpn.fireflyaff.com)"
+      "入口域名与其它条目重复，待核验"
     ],
     "probeHost": "haozevpn.fireflyaff.com",
     "probeHttpStatus": 200,
@@ -4575,7 +4575,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：域名重复(haozevpn.fireflyaff.com)",
+        "fact": "注册入口进入人工核验/拦截队列：入口域名与其它条目重复，待核验",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"
@@ -4732,7 +4732,7 @@
     "verification": "manual_review",
     "publishLink": false,
     "manualQueueReasons": [
-      "跨域名跳转(https://191.101.132.80/)"
+      "存在跨域名跳转，待核验归属"
     ],
     "probeHost": "august.jsjc456789.com",
     "probeHttpStatus": 200,
@@ -4801,7 +4801,7 @@
         "category": "user-submission"
       },
       {
-        "fact": "注册入口进入人工核验/拦截队列：跨域名跳转(https://191.101.132.80/)",
+        "fact": "注册入口进入人工核验/拦截队列：存在跨域名跳转，待核验归属",
         "source": "机场严选链接安全核验记录",
         "date": "2026-12-08",
         "category": "link-probe"

@@ -50,7 +50,13 @@ async function main() {
     const riskNotice = detail?.riskNotice || null;
     const isRiskBlocked = riskStatus === 'defunct' || riskStatus === 'high_risk';
 
-    const manualQueueReasons = [...(check.issues || [])];
+    const sanitizeIssue = (issue) => {
+      if (issue.startsWith('跨域名跳转(')) return '存在跨域名跳转，待核验归属';
+      if (issue.startsWith('域名重复(')) return '入口域名与其它条目重复，待核验';
+      return issue;
+    };
+
+    const manualQueueReasons = (check.issues || []).map(sanitizeIssue);
     if (riskStatus === 'defunct' && !manualQueueReasons.some((r) => r.includes('跑路'))) {
       manualQueueReasons.unshift('⚠️ 已确认跑路失联（2026-06），已屏蔽外链切勿充值');
     } else if (riskStatus === 'high_risk' && !manualQueueReasons.some((r) => r.includes('高危'))) {

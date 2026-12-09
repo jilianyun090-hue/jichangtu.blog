@@ -56,8 +56,6 @@ permalink: /lab/compare/index.html
         "dossierCode": {{ p.dossierCode | jsonString | safe }},
         "placement": {{ p.placement | jsonString | safe }},
         "publishLink": {{ p.publishLink }},
-        "registrationUrl": {{ p.registrationUrl | jsonString | safe }},
-        "probeHost": {{ p.probeHost | jsonString | safe }},
         "probeHttpStatus": {{ p.probeHttpStatus if p.probeHttpStatus !== null else "null" }},
         "manualQueueReasons": {{ p.manualQueueReasons | jsonString | safe }},
         "priceSummary": {{ (p.price.summary if p.price else null) | jsonString | safe }},

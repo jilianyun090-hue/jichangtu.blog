@@ -1,8 +1,8 @@
 <div class="directory-module" data-directory-root>
   <div class="table-toolbar" role="region" aria-label="目录筛选控件">
     <div style="flex:1 1 220px;">
-      <label for="dir-search" class="visually-hidden">搜索机场名字、别名或注册域名</label>
-      <input id="dir-search" type="search" placeholder="输入机场名称、别名或域名筛选（如 极连云、速界、优惠码）…" data-dir-search style="inline-size:100%;">
+      <label for="dir-search" class="visually-hidden">搜索机场名字或别名</label>
+      <input id="dir-search" type="search" placeholder="输入机场名称或别名筛选（如 极连云、速界、花云）…" data-dir-search style="inline-size:100%;">
     </div>
     <div>
       <label for="dir-status-filter" class="visually-hidden">按核验状态筛选</label>
@@ -26,7 +26,7 @@
   <div tabindex="0" role="region" aria-labelledby="dir-table-caption" class="table-wrapper">
     <table class="data-table" id="provider-directory-table">
       <caption id="dir-table-caption">
-        2026 机场排行榜与 {{ providers.length }} 家机场注册入口安全核验台账（第 1–3 为合作推荐席位，4–8 为优先顺位，其余随机排列；已补全 47 家套餐价格与简介，未提供或未实测条目保持待核验）
+        2026 机场排行榜与 {{ providers.length }} 家机场核验台账（第 1–3 为合作推荐席位，4–8 为优先顺位，其余随机排列；已补全 47 家套餐价格与简介，未提供或未实测条目保持待核验）
       </caption>
       <thead>
         <tr>
@@ -52,7 +52,6 @@
           data-order="{{ p.displayOrder }}"
           data-name="{{ p.name | lower }}"
           data-aliases="{{ p.aliases | join(' ') | lower }}"
-          data-host="{{ p.probeHost | lower }}"
           data-placement="{{ p.placement }}"
           data-verification="{{ p.verification }}"
           data-has-logo="{{ 'true' if p.logo else 'false' }}"
@@ -60,7 +59,7 @@
           data-has-coupon="{{ 'true' if (p.coupon and p.coupon.code) else 'false' }}"
           data-risk="{{ p.riskStatus or 'normal' }}"
         >
-          <td class="mono" data-value="{{ p.displayOrder }}">#{{ p.displayOrder | padOrder }}</td>
+          <td class="mono col-nowrap" data-value="{{ p.displayOrder }}">#{{ p.displayOrder | padOrder }}</td>
           <th scope="row" data-value="{{ p.name }}">
             <div class="provider-identity">
               {% if p.logo %}
@@ -76,12 +75,12 @@
               <span class="provider-monogram provider-monogram--sm" aria-hidden="true">{{ p.name | initials }}</span>
               {% endif %}
               <div>
-                <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;">{{ p.name }}</a>
-                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">{{ p.dossierCode }} · {{ p.probeHost }}</div>
+                <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;white-space:nowrap;">{{ p.name }}</a>
+                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{{ p.dossierCode }}{% if p.aliases and p.aliases.length > 0 %} · {{ p.aliases[0] }}{% endif %}</div>
               </div>
             </div>
           </th>
-          <td data-value="{{ p.placement }}">
+          <td class="col-nowrap" data-value="{{ p.placement }}">
             {% if p.placement == 'sponsored' %}
             <span class="badge badge--sponsored">合作推荐席位</span>
             {% else %}
@@ -114,11 +113,11 @@
               <span class="mono" style="color:var(--muted-ink);">待核验 (null)</span>
             {% endif %}
           </td>
-          <td>
-            <div class="flex-wrap-gap">
+          <td class="col-nowrap">
+            <div class="flex-wrap-gap" style="flex-wrap:nowrap;">
               <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看档案</a>
               {% if p.publishLink %}
-              <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">直达官网注册 ↗</a>
+              <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">官网注册</a>
               {% endif %}
             </div>
           </td>

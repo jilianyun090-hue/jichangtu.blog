@@ -42,7 +42,7 @@ eleventyComputed:
           "name": {{ (provider.name ~ " 官网注册链接安全吗？") | jsonString | safe }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ ((provider.riskNotice) if provider.riskStatus != "normal" else (("截至 2026-12-09，" ~ provider.name ~ " 档案入口 " ~ provider.probeHost ~ " 已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击核验入口访问。") if provider.publishLink else ("截至 2026-12-09，" ~ provider.name ~ " 注册链接因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。"))) | jsonString | safe }}
+            "text": {{ ((provider.riskNotice) if provider.riskStatus != "normal" else (("截至 2026-12-09，" ~ provider.name ~ " 官网注册入口已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击“官网注册”访问。") if provider.publishLink else ("截至 2026-12-09，" ~ provider.name ~ " 注册入口因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。"))) | jsonString | safe }}
           }
         },
         {
@@ -123,7 +123,7 @@ eleventyComputed:
       <h2 class="serif-heading mb-1" style="font-size:1.05rem;">官网注册入口与安全结论</h2>
       {% if provider.publishLink %}
       <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
-        入口域名 <code class="mono">{{ provider.probeHost }}</code> 已通过 HTTPS 加密、非裸 IP 及无跨域名异常跳转核验。
+        官网注册入口已通过 HTTPS 加密、非裸 IP 及无跨域名异常跳转核验，可点击下方链接跳转。
       </p>
       {% if provider.coupon and provider.coupon.code %}
       <p style="font-size:0.86rem;margin-block-end:0.75rem;">
@@ -135,7 +135,7 @@ eleventyComputed:
       </p>
       {% endif %}
       <a href="{{ provider.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--primary" style="inline-size:100%;">
-        直达 {{ provider.name }} 官网注册 ↗
+        官网注册
       </a>
       <p class="mono mt-1" style="font-size:0.72rem;color:var(--muted-ink);">注：链接含推广追踪参数（rel="sponsored nofollow noopener"）</p>
       {% else %}
@@ -198,7 +198,6 @@ eleventyComputed:
       <dl class="spec-dl">
         <dt>档案编号</dt><dd>{{ provider.dossierCode }}</dd>
         <dt>目录展示顺位</dt><dd>#{{ provider.displayOrder | padOrder }} ({{ "合作推荐席位" if provider.placement == "sponsored" else "目录收录" }})</dd>
-        <dt>入口主机名</dt><dd>{{ provider.probeHost }}</dd>
         <dt>套餐起步 / 档位</dt><dd>{{ provider.price.summary if provider.price else "待核验 (null)" }}</dd>
         <dt>优惠码 / 折扣</dt><dd>{% if provider.coupon and provider.coupon.code %}{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}{% elif provider.coupon and provider.coupon.note %}{{ provider.coupon.note }}{% else %}待核验 (null){% endif %}</dd>
         <dt>月流量 / 流量规格</dt><dd>{{ provider.traffic or "待核验 (null)" }}</dd>

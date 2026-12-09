@@ -189,14 +189,13 @@ function initDirectoryTable(): void {
     for (const row of allRows) {
       const name = row.dataset.name || '';
       const aliases = row.dataset.aliases || '';
-      const host = row.dataset.host || '';
       const placement = row.dataset.placement || '';
       const verification = row.dataset.verification || '';
       const hasLogo = row.dataset.hasLogo === 'true';
       const hasPlans = row.dataset.hasPlans === 'true';
       const hasCoupon = row.dataset.hasCoupon === 'true';
 
-      const matchesText = !q || name.includes(q) || aliases.includes(q) || host.includes(q);
+      const matchesText = !q || name.includes(q) || aliases.includes(q);
       let matchesStatus = true;
       if (filterVal === 'sponsored') matchesStatus = placement === 'sponsored';
       else if (filterVal === 'has_plans') matchesStatus = hasPlans;
@@ -353,8 +352,6 @@ function initCompareLab(): void {
     dossierCode: string;
     placement: string;
     publishLink: boolean;
-    registrationUrl: string;
-    probeHost: string;
     probeHttpStatus: number | null;
     manualQueueReasons: string[];
     priceSummary: string | null;
@@ -398,7 +395,6 @@ function initCompareLab(): void {
     const rows: Array<{ label: string; get: (p: CompareProvider) => string }> = [
       { label: '档案编号与顺位', get: (p) => `${esc(p.dossierCode)}（第 ${p.displayOrder} 位）` },
       { label: '席位披露属性', get: (p) => (p.placement === 'sponsored' ? '合作推荐席位' : '目录收录') },
-      { label: '注册域名', get: (p) => esc(p.probeHost) },
       {
         label: '链接安全核验',
         get: (p) =>

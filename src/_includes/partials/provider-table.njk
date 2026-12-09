@@ -5,14 +5,12 @@
       <input id="dir-search" type="search" placeholder="输入机场名称或别名筛选（如 极连云、速界、花云）…" data-dir-search style="inline-size:100%;">
     </div>
     <div>
-      <label for="dir-status-filter" class="visually-hidden">按核验状态筛选</label>
+      <label for="dir-status-filter" class="visually-hidden">按条件筛选</label>
       <select id="dir-status-filter" data-dir-status>
         <option value="all">全部机场 ({{ providers.length }}家)</option>
         <option value="sponsored">合作推荐前三席 (极连云/光年梯/快狸)</option>
         <option value="has_plans">已补全套餐价格表</option>
         <option value="has_coupon">含优惠码折扣</option>
-        <option value="link_verified">官网链接已安全核验 (HTTPS可用)</option>
-        <option value="manual_review">人工复核 / 风险拦截队列</option>
         <option value="has_logo">已展示品牌图标 (Logo)</option>
       </select>
     </div>
@@ -26,7 +24,7 @@
   <div tabindex="0" role="region" aria-labelledby="dir-table-caption" class="table-wrapper">
     <table class="data-table" id="provider-directory-table">
       <caption id="dir-table-caption">
-        2026 机场排行榜与 {{ providers.length }} 家机场核验台账（第 1–3 为合作推荐席位，4–8 为优先顺位，其余随机排列；已补全 47 家套餐价格与简介，未提供或未实测条目保持待核验）
+        2026 机场排行榜与 {{ providers.length }} 家机场目录（第 1–3 为合作推荐席位，4–8 为优先顺位，其余随机排列）
       </caption>
       <thead>
         <tr>
@@ -34,16 +32,11 @@
             <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">顺位</button>
           </th>
           <th scope="col" data-type="string">
-            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">品牌与图标</button>
+            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">机场名称</button>
           </th>
-          <th scope="col" data-type="string">
-            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">席位属性</button>
-          </th>
-          <th scope="col" data-type="string">
-            <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">链接安全状态</button>
-          </th>
-          <th scope="col">套餐价格 / 优惠码 / 线路</th>
-          <th scope="col">档案与核验入口</th>
+          <th scope="col">线路</th>
+          <th scope="col">价格</th>
+          <th scope="col">操作</th>
         </tr>
       </thead>
       <tbody>
@@ -76,41 +69,36 @@
               {% endif %}
               <div>
                 <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;white-space:nowrap;">{{ p.name }}</a>
-                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{{ p.dossierCode }}{% if p.aliases and p.aliases.length > 0 %} · {{ p.aliases[0] }}{% endif %}</div>
+                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{{ p.dossierCode }}{% if p.placement == 'sponsored' %} · 合作推荐{% elif p.riskStatus == 'defunct' %} · ⚠️ 已跑路{% elif p.riskStatus == 'high_risk' %} · ⚠️ 高危预警{% endif %}</div>
               </div>
             </div>
           </th>
-          <td class="col-nowrap" data-value="{{ p.placement }}">
-            {% if p.placement == 'sponsored' %}
-            <span class="badge badge--sponsored">合作推荐席位</span>
+          <td style="font-size:0.84rem;">
+            {% if p.routes %}
+              <div style="color:{% if p.riskStatus != 'normal' %}var(--vermilion-ink);font-weight:700{% else %}var(--ink){% endif %};">
+                {{ p.routes }}
+              </div>
+              {% if p.protocols or p.deviceLimit %}
+              <div style="font-size:0.76rem;color:var(--muted-ink);margin-block-start:0.15rem;">
+                {% if p.protocols %}{{ p.protocols | join(' / ') }}{% endif %}{% if p.protocols and p.deviceLimit %} · {% endif %}{% if p.deviceLimit %}{{ p.deviceLimit }}{% endif %}
+              </div>
+              {% endif %}
             {% else %}
-            <span class="badge">目录收录</span>
+              <span class="mono" style="color:var(--muted-ink);">待核验</span>
             {% endif %}
           </td>
-          <td data-value="{{ p.verification }}">
-            {% if p.riskStatus == 'defunct' %}
-            <span class="badge badge--manual">⚠️ 已跑路 · 禁用外链</span>
-            <div style="font-size:0.74rem;color:var(--vermilion-ink);margin-block-start:0.2rem;">{{ p.manualQueueReasons | join('；') }}</div>
-            {% elif p.riskStatus == 'high_risk' %}
-            <span class="badge badge--manual">⚠️ 高危预警 · 拦截外链</span>
-            <div style="font-size:0.74rem;color:var(--vermilion-ink);margin-block-start:0.2rem;">{{ p.manualQueueReasons | join('；') }}</div>
-            {% elif p.publishLink %}
-            <span class="badge badge--verified">HTTPS已核验 ({{ p.probeHttpStatus }})</span>
-            {% else %}
-            <span class="badge badge--manual">人工队列 · 暂不外链</span>
-            <div style="font-size:0.74rem;color:var(--vermilion-ink);margin-block-start:0.2rem;">{{ p.manualQueueReasons | join('；') }}</div>
-            {% endif %}
-          </td>
-          <td style="font-size:0.82rem;">
+          <td style="font-size:0.84rem;">
             {% if p.price %}
               <div style="font-weight:700;color:{% if p.riskStatus != 'normal' %}var(--vermilion-ink){% else %}var(--ink){% endif %};">
                 {{ p.price.summary }}
               </div>
-              <div style="font-size:0.76rem;color:var(--muted-ink);margin-block-start:0.15rem;">
-                {{ p.routes or "线路待核验" }}{% if p.deviceLimit %} · {{ p.deviceLimit }}{% endif %}{% if p.coupon and p.coupon.code %} · <span class="mono" style="color:var(--vermilion-ink);font-weight:700;">码: {{ p.coupon.code }}</span>{% endif %}
+              {% if p.coupon and p.coupon.code %}
+              <div class="mono" style="font-size:0.76rem;color:var(--vermilion-ink);font-weight:700;margin-block-start:0.15rem;">
+                优惠码：{{ p.coupon.code }}{% if p.coupon.note %}（{{ p.coupon.note }}）{% endif %}
               </div>
+              {% endif %}
             {% else %}
-              <span class="mono" style="color:var(--muted-ink);">待核验 (null)</span>
+              <span class="mono" style="color:var(--muted-ink);">待核验</span>
             {% endif %}
           </td>
           <td class="col-nowrap">

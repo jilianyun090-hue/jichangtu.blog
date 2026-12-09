@@ -188,14 +188,19 @@ function initDirectoryTable(): void {
 
     for (const row of allRows) {
       const name = row.dataset.name || '';
+      const aliases = row.dataset.aliases || '';
       const host = row.dataset.host || '';
       const placement = row.dataset.placement || '';
       const verification = row.dataset.verification || '';
       const hasLogo = row.dataset.hasLogo === 'true';
+      const hasPlans = row.dataset.hasPlans === 'true';
+      const hasCoupon = row.dataset.hasCoupon === 'true';
 
-      const matchesText = !q || name.includes(q) || host.includes(q);
+      const matchesText = !q || name.includes(q) || aliases.includes(q) || host.includes(q);
       let matchesStatus = true;
       if (filterVal === 'sponsored') matchesStatus = placement === 'sponsored';
+      else if (filterVal === 'has_plans') matchesStatus = hasPlans;
+      else if (filterVal === 'has_coupon') matchesStatus = hasCoupon;
       else if (filterVal === 'link_verified') matchesStatus = verification === 'link_verified';
       else if (filterVal === 'manual_review') matchesStatus = verification === 'manual_review';
       else if (filterVal === 'has_logo') matchesStatus = hasLogo;
@@ -241,9 +246,9 @@ function initDecisionWidget(): void {
     };
 
     const budgetAdvice: Record<string, string> = {
-      trial: '当前所有 56 家服务商套餐价格均处于待核验状态：建议优先核对目标官网是否支持单月/小额试用，勿盲目长期买断。',
-      monthly: '月付策略可把服务波动与跑路损失控制在单月周期内；请利用“成本实验室”输入实付金额计算真实每 GB 支出。',
-      backup: '容灾备用方案关键在于与主力使用不同上游线路，建议关注是否提供不过期的按量计费档位（核验状态见各档案）。',
+      trial: '当前目录已补全 47 家机场套餐报价与简介：建议先核对是否支持单月或低价试用（如鲲鹏加速、大哥云等提供试用档），勿盲目长期买断。',
+      monthly: '月付策略可把服务波动与跑路损失控制在单月周期内；请利用“成本实验室”输入实付金额与节点倍率计算真实每 GB 支出。',
+      backup: '容灾备用方案关键在于与主力使用不同上游线路，可在目录中选择提供“不限时流量包”的机场（如极连云、速界、山海、瞬云等）作为防失联备用。',
     };
 
     const useCaseAdvice: Record<string, string> = {
@@ -264,13 +269,13 @@ function initDecisionWidget(): void {
           <li><strong>配套客户端：</strong><a href="${client.url}" style="font-weight:700;">${client.name}</a> — ${client.note}</li>
         </ul>
         <p style="font-size:0.84rem;color:var(--muted-ink);margin-block-end:0.65rem;">
-          提示：全站 56 家机场的套餐价格、节点线路与 AI/流媒体解锁参数均处于待实测核验阶段。建议先查看前三席合作机场档案与 56 家官网核验总表：
+          提示：本站已补全 47 家机场的简介特点、优惠码与完整套餐价格表（共 57 家目录）；下单前建议对比前三席合作机场与前八位重点推荐档案：
         </p>
         <div class="flex-wrap-gap">
           <a href="/dossier/jilianyun/" class="btn btn--sm">01 极连云档案</a>
           <a href="/dossier/guangnianti/" class="btn btn--sm">02 光年梯档案</a>
           <a href="/dossier/kuaili/" class="btn btn--sm">03 快狸档案</a>
-          <a href="/select/directory/" class="btn btn--sm btn--primary">看56家机场排行榜</a>
+          <a href="/select/directory/" class="btn btn--sm btn--primary">看57家机场排行榜</a>
         </div>
       </div>
     `;
@@ -352,6 +357,16 @@ function initCompareLab(): void {
     probeHost: string;
     probeHttpStatus: number | null;
     manualQueueReasons: string[];
+    priceSummary: string | null;
+    couponText: string | null;
+    traffic: string | null;
+    routes: string | null;
+    protocols: string | null;
+    unlockSummary: string | null;
+    ipType: string | null;
+    deviceLimit: string | null;
+    refundPolicy: string | null;
+    riskStatus: string;
     evidenceCount: number;
     hasLogo: boolean;
   }
@@ -368,6 +383,9 @@ function initCompareLab(): void {
   const tbody = root.querySelector<HTMLTableSectionElement>('[data-compare-tbody]');
   const headerCells = Array.from(root.querySelectorAll<HTMLElement>('[data-compare-col]'));
 
+  const esc = (str: string): string =>
+    str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
   const render = () => {
     if (!tbody) return;
     const chosen = selects.map((s) => bySlug.get(s.value) || null);
@@ -378,24 +396,31 @@ function initCompareLab(): void {
     });
 
     const rows: Array<{ label: string; get: (p: CompareProvider) => string }> = [
-      { label: '档案编号与顺位', get: (p) => `${p.dossierCode}（第 ${p.displayOrder} 位）` },
+      { label: '档案编号与顺位', get: (p) => `${esc(p.dossierCode)}（第 ${p.displayOrder} 位）` },
       { label: '席位披露属性', get: (p) => (p.placement === 'sponsored' ? '合作推荐席位' : '目录收录') },
-      { label: '注册域名', get: (p) => p.probeHost },
+      { label: '注册域名', get: (p) => esc(p.probeHost) },
       {
         label: '链接安全核验',
         get: (p) =>
-          p.publishLink
-            ? `HTTPS 已核验 (HTTP ${p.probeHttpStatus})`
-            : `人工核验队列：${p.manualQueueReasons.join('；') || '待审核'}`,
+          p.riskStatus !== 'normal'
+            ? `⚠️ 高危/跑路拦截：${esc(p.manualQueueReasons.join('；'))}`
+            : p.publishLink
+              ? `HTTPS 已核验 (HTTP ${p.probeHttpStatus})`
+              : `人工核验队列：${esc(p.manualQueueReasons.join('；') || '待审核')}`,
       },
-      { label: '已核验价格/套餐', get: () => '待核验 (null)' },
-      { label: '支持协议与线路', get: () => '待核验 (null)' },
-      { label: 'AI / 流媒体解锁', get: () => '待核验 (null)' },
-      { label: '退款政策', get: () => '待核验 (null)' },
+      { label: '起步价格 / 套餐', get: (p) => esc(p.priceSummary || '待核验 (null)') },
+      { label: '优惠码 / 折扣', get: (p) => esc(p.couponText || '待核验 (null)') },
+      { label: '流量规格', get: (p) => esc(p.traffic || '待核验 (null)') },
+      { label: '设备数限制', get: (p) => esc(p.deviceLimit || '待核验 (null)') },
+      { label: '线路架构', get: (p) => esc(p.routes || '待核验 (null)') },
+      { label: '支持协议', get: (p) => esc(p.protocols || '待核验 (null)') },
+      { label: 'AI / 流媒体解锁', get: (p) => esc(p.unlockSummary || '待核验 (null)') },
+      { label: '出口 IP 类型', get: (p) => esc(p.ipType || '待核验 (null)') },
+      { label: '退款政策', get: (p) => esc(p.refundPolicy || '待核验 (null)') },
       { label: '当前证据条目', get: (p) => `${p.evidenceCount} 条记录` },
       {
         label: '详情档案',
-        get: (p) => `<a href="/dossier/${p.slug}/" class="btn btn--sm">查看档案</a>`,
+        get: (p) => `<a href="/dossier/${esc(p.slug)}/" class="btn btn--sm">查看完整套餐与档案</a>`,
       },
     ];
 

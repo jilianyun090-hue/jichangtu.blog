@@ -19,6 +19,7 @@ function getImageSize(filePath) {
 
 async function main() {
   const rawProviders = JSON.parse(await fs.readFile(path.join(ROOT, 'sources', 'providers.raw.json'), 'utf8'));
+  const detailsBySlug = JSON.parse(await fs.readFile(path.join(ROOT, 'sources', 'provider-details.json'), 'utf8'));
   const report = JSON.parse(await fs.readFile(path.join(ROOT, 'audit', 'link-verification-report.json'), 'utf8'));
 
   const logoBySlug = new Map();
@@ -27,8 +28,10 @@ async function main() {
       const absPath = path.join(ROOT, 'src', l.localPath.replace(/^\//, ''));
       const dims = getImageSize(absPath);
       logoBySlug.set(l.slug, {
-        localPath: l.localPath, sourceUrl: l.sourceUrl,
-        width: dims.width, height: dims.height,
+        localPath: l.localPath,
+        sourceUrl: l.sourceUrl,
+        width: dims.width,
+        height: dims.height,
         authStatus: 'user-provided-pending-brand-auth',
       });
     }
@@ -38,21 +41,36 @@ async function main() {
 
   const normalized = rawProviders.map((p) => {
     const check = checkByName.get(p.name);
+    if (!check) {
+      throw new Error(`Missing link verification report entry for provider: ${p.name}`);
+    }
     const logo = logoBySlug.get(check.slug) || null;
-    const isVerified = Boolean(check.recommendedPublishLink);
+    const detail = detailsBySlug[check.slug] || null;
+    const riskStatus = detail?.riskStatus || 'normal';
+    const riskNotice = detail?.riskNotice || null;
+    const isRiskBlocked = riskStatus === 'defunct' || riskStatus === 'high_risk';
+
+    const manualQueueReasons = [...(check.issues || [])];
+    if (riskStatus === 'defunct' && !manualQueueReasons.some((r) => r.includes('跑路'))) {
+      manualQueueReasons.unshift('⚠️ 已确认跑路失联（2026-06），已屏蔽外链切勿充值');
+    } else if (riskStatus === 'high_risk' && !manualQueueReasons.some((r) => r.includes('高危'))) {
+      manualQueueReasons.unshift('⚠️ 与已跑路奈云同运营主体，高危预警已拦截外链');
+    }
+
+    const isVerified = Boolean(check.recommendedPublishLink) && !isRiskBlocked && manualQueueReasons.length === 0;
 
     const evidence = [
       {
         fact: `服务商展示顺位 #${String(p.displayOrder).padStart(2, '0')}（${p.placement === 'sponsored' ? '合作推荐席位' : '目录收录序列'}）`,
-        source: '编辑部初始清单 providers.json',
-        date: '2026-12-08',
+        source: '编辑部清单 providers.raw.json',
+        date: '2026-12-09',
         category: 'user-submission',
       },
       {
         fact: isVerified
           ? `注册入口经 HTTPS/DNS/跳转核验通过（HTTP ${check.probe.httpStatus}，无跨域名跳转，无裸IP）`
-          : `注册入口进入人工核验队列：${check.issues.join('；')}`,
-        source: '机场严选自动化链接安全核验记录',
+          : `注册入口进入人工核验/拦截队列：${manualQueueReasons.join('；')}`,
+        source: '机场严选链接安全核验记录',
         date: '2026-12-08',
         category: 'link-probe',
       },
@@ -67,22 +85,54 @@ async function main() {
       });
     }
 
+    if (detail) {
+      const planCount = detail.price?.plans?.length || 0;
+      const couponText = detail.coupon?.code ? `、优惠码 ${detail.coupon.code}` : '';
+      evidence.push({
+        fact: isRiskBlocked
+          ? riskNotice
+          : `已补全机场简介与特点${couponText}及完整套餐价格表（共 ${planCount} 档）；晚高峰多运营商独立实测跑分仍待补充`,
+        source: isRiskBlocked ? '风险预警与跑路核查公告' : '用户提交机场信息台账',
+        date: '2026-12-09',
+        category: 'user-submission',
+      });
+    }
+
     return {
-      displayOrder: p.displayOrder, slug: check.slug, name: p.name,
+      displayOrder: p.displayOrder,
+      slug: check.slug,
+      name: p.name,
       dossierCode: `DS-${String(p.displayOrder).padStart(3, '0')}`,
-      placement: p.placement, registrationUrl: p.registrationUrl,
+      placement: p.placement,
+      registrationUrl: p.registrationUrl,
       verification: isVerified ? 'link_verified' : 'manual_review',
-      publishLink: isVerified, manualQueueReasons: check.issues,
-      probeHost: check.probe.host, probeHttpStatus: check.probe.httpStatus,
-      price: null, protocols: null, traffic: null, routes: null,
-      clients: null, unlock: null, ipType: null, refundPolicy: null,
-      logo, evidence,
+      publishLink: isVerified,
+      manualQueueReasons,
+      probeHost: check.probe.host,
+      probeHttpStatus: check.probe.httpStatus,
+      summary: detail?.summary || null,
+      coupon: detail?.coupon || null,
+      price: detail?.price || null,
+      protocols: detail?.protocols || null,
+      traffic: detail?.traffic || null,
+      routes: detail?.routes || null,
+      clients: detail?.clients || null,
+      unlock: detail?.unlock || null,
+      ipType: detail?.ipType || null,
+      refundPolicy: detail?.refundPolicy || null,
+      deviceLimit: detail?.deviceLimit || null,
+      aliases: detail?.aliases || [],
+      riskStatus,
+      riskNotice,
+      infoStatus: detail ? 'submitted' : 'pending',
+      logo,
+      evidence,
     };
   });
 
   const outDir = path.join(ROOT, 'src', '_data');
   await fs.mkdir(outDir, { recursive: true });
-  await fs.writeFile(path.join(outDir, 'providers.json'), JSON.stringify(normalized, null, 2), 'utf8');
+  await fs.writeFile(path.join(outDir, 'providers.json'), JSON.stringify(normalized, null, 2) + '\n', 'utf8');
   console.log(`Wrote ${normalized.length} providers to src/_data/providers.json`);
 }
 

@@ -21,8 +21,8 @@ permalink: /select/index.html
     <div class="col-span-4 editorial-box">
       <span class="mono" style="color:var(--vermilion-ink);">第二步 · 查网址安全</span>
       <h2 class="serif-heading mt-1 mb-1" style="font-size:1.15rem;">确认官网支持 HTTPS，避开裸 IP 链接</h2>
-      <p style="font-size:0.9rem;color:var(--muted-ink);margin-block-end:0.85rem;">我们检测了 56 家机场注册入口，把明文 HTTP、裸 IP 和跳转异常的 19 家拦截在人工队列，防止进错山寨站。</p>
-      <a href="/select/directory/" class="btn btn--sm">查看 56 家机场目录大全 →</a>
+      <p style="font-size:0.9rem;color:var(--muted-ink);margin-block-end:0.85rem;">我们检测了 {{ providers.length }} 家机场注册入口，把明文 HTTP、裸 IP、跳转异常及跑路/高危条目拦截在人工队列，防止进错山寨站或踩坑。</p>
+      <a href="/select/directory/" class="btn btn--sm">查看 {{ providers.length }} 家机场目录大全 →</a>
     </div>
     <div class="col-span-4 editorial-box">
       <span class="mono" style="color:var(--vermilion-ink);">第三步 · 对用途选线路</span>
@@ -49,7 +49,7 @@ permalink: /select/index.html
         <span class="badge badge--sponsored">合作推荐</span>
       </div>
       <p style="font-size:0.88rem;color:var(--muted-ink);margin-block-end:0.85rem;">
-        官网链接状态：{% if p.publishLink %}HTTPS 安全可用 ({{ p.probeHttpStatus }}){% else %}人工核验中{% endif %}；具体价格、节点数与解锁状态待实测补充。
+        官网链接：{% if p.publishLink %}HTTPS 安全可用 ({{ p.probeHttpStatus }}){% else %}人工核验中{% endif %}；起步报价：{{ p.price.summary if p.price else "待核验" }}{% if p.coupon and p.coupon.code %}；优惠码：<code class="mono">{{ p.coupon.code }}</code>{% endif %}。
       </p>
       <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">查看 {{ p.name }} 档案 {{ p.dossierCode }}</a>
     </div>

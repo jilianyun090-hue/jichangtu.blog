@@ -8,12 +8,12 @@
       "url": "/select/",
       "items": [
         { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026机场选购四步法与合作席位说明" },
-        { "label": "56家机场排行榜与目录大全", "url": "/select/directory/", "desc": "全量机场序列、官网链接核验与人工队列" },
+        { "label": "57家机场排行榜与目录大全", "url": "/select/directory/", "desc": "全量机场序列、套餐价格与官网链接核验" },
         { "label": "便宜机场与按量计费攻略", "url": "/select/budget/", "desc": "月付、不限时流量包与性价比拆解" },
         { "label": "ChatGPT与流媒体解锁机场", "url": "/select/use-cases/", "desc": "AI工具、Netflix、Disney+与TikTok选法" },
         { "label": "机场优惠码与一元试用指南", "url": "/select/offers/", "desc": "试用测试清单与优惠活动防坑" },
         { "label": "机场套餐真实算价器", "url": "/lab/cost/", "desc": "一键算清月均成本与每 GB 单价" },
-        { "label": "多机场参数并排对比", "url": "/lab/compare/", "desc": "对比56家机场已核验档案信息" }
+        { "label": "多机场参数并排对比", "url": "/lab/compare/", "desc": "对比57家机场套餐、优惠码与核验档案" }
       ]
     },
     {

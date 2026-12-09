@@ -1,14 +1,14 @@
 ---
 layout: layouts/base.njk
-title: 56家机场并排对比工具：合作席位与安全核验对照
-description: 任选3家机场并排对比顺位、合作推荐属性、官网HTTPS安全核验结果与待测参数状态，不编造虚假打分。
+title: 57家机场并排对比工具：套餐价格、优惠码与安全核验对照
+description: 任选3家机场并排对比顺位、套餐价格、优惠码、线路协议、解锁能力与官网HTTPS安全核验结果。
 permalink: /lab/compare/index.html
 ---
 <section class="container section-band" data-compare-lab>
   <p class="section-kicker">LAB 02 · 多机场对比</p>
   <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.7rem);margin-block:0.4rem 0.85rem;">多机场参数并排对比器</h1>
   <p class="hero-lead reading-measure">
-    从全量 56 家台账中任选三席进行并排对照。所有尚缺实际测试的商业参数（价格、协议、线路、解锁与退款政策）严格显示为“待核验 (null)”。
+    从全量 {{ providers.length }} 家台账中任选三席进行并排对照。已补全的套餐价格、优惠码、线路协议、解锁与退款政策实时对比展示；未提交或待补充参数保留为“待核验 (null)”。
   </p>
 
   <div class="lab-form-grid mt-2 mb-2 editorial-box editorial-box--tint">
@@ -60,6 +60,16 @@ permalink: /lab/compare/index.html
         "probeHost": {{ p.probeHost | jsonString | safe }},
         "probeHttpStatus": {{ p.probeHttpStatus if p.probeHttpStatus !== null else "null" }},
         "manualQueueReasons": {{ p.manualQueueReasons | jsonString | safe }},
+        "priceSummary": {{ (p.price.summary if p.price else null) | jsonString | safe }},
+        "couponText": {{ ((p.coupon.code ~ ("（" ~ p.coupon.note ~ "）" if p.coupon.note else "")) if (p.coupon and p.coupon.code) else (p.coupon.note if (p.coupon and p.coupon.note) else null)) | jsonString | safe }},
+        "traffic": {{ p.traffic | jsonString | safe }},
+        "routes": {{ p.routes | jsonString | safe }},
+        "protocols": {{ (p.protocols | join(" / ") if p.protocols else null) | jsonString | safe }},
+        "unlockSummary": {{ (p.unlock.summary if p.unlock else null) | jsonString | safe }},
+        "ipType": {{ p.ipType | jsonString | safe }},
+        "deviceLimit": {{ p.deviceLimit | jsonString | safe }},
+        "refundPolicy": {{ p.refundPolicy | jsonString | safe }},
+        "riskStatus": {{ (p.riskStatus or "normal") | jsonString | safe }},
         "evidenceCount": {{ p.evidence.length }},
         "hasLogo": {{ "true" if p.logo else "false" }}
       }{% if not loop.last %},{% endif %}

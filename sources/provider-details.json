@@ -1,0 +1,1187 @@
+{
+  "yunjiexian": {
+    "summary": "高性价比全专线机场，全节点 1.0 倍率、晚高峰不限速、不限制同时在线设备数量。全线支持 Netflix、Disney+、YouTube 4K/HDR 等主流流媒体与 AI 服务解锁，支持月付/季付/半年/年付多周期订阅，流量按月自动重置。",
+    "coupon": { "code": "yjx888", "note": "首单8折专享折扣" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥19.88起",
+      "entryMonthly": 19.88,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "年付特惠包", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "轻度网络用户，日常网页浏览、社交通讯与轻量办公，晚高峰不降速" },
+        { "name": "性价包", "priceText": "¥19.88/月（用码首单¥15.91）", "traffic": "100GB/月", "notes": "查阅文献、社交通讯、主力翻墙及4K/HDR看剧，全节点x1倍率" },
+        { "name": "基础包", "priceText": "¥24.88/月（用码首单¥19.90）", "traffic": "150GB/月", "notes": "日常重度浏览、外贸办公、多设备主力使用，纯专线流量" },
+        { "name": "进阶包", "priceText": "¥38.88/月（用码首单¥31.10）", "traffic": "300GB/月", "notes": "大流量用户、跨国远程办公、极速下载与高码率串流，全天候带宽冗余" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–300GB/月（1.0倍率）",
+    "routes": "全专线（晚高峰不限速）",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / YouTube 4K/HDR / AI服务", "services": ["Netflix", "Disney+", "YouTube 4K/HDR", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "shenxing": {
+    "summary": "BGP 三网优化专线，采用 VLESS 协议，原生 IP 节点覆盖香港(20)、台湾(10)、日本(10)、新加坡(10)、美国(10+) 等 50+ 节点。全节点 1.0 倍率、不限速、不限制设备连接数，晚高峰稳定不降速，支持季付9折、半年8.5折、年付8折阶梯优惠。",
+    "coupon": { "code": null, "note": "无（自带季付9折/半年8.5折/年付8折阶梯折扣）" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥19.88起",
+      "entryMonthly": 19.88,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "年付特惠版", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "小流量/新手用户，BGP三网优化+VLESS协议，不限设备（不参与7折优惠）" },
+        { "name": "性价比包", "priceText": "¥19.88/月（年付¥190.88折合¥15.90/月）", "traffic": "100GB/月", "notes": "入门首选，覆盖网页浏览、社交通讯与轻度视频，支持季付9折/半年8.5折" },
+        { "name": "基础包", "priceText": "¥24.88/月（年付¥238.88折合¥19.90/月）", "traffic": "150GB/月", "notes": "平衡价格与流量的核心主推，适合高清视频观影、高频社交与日常办公" }
+      ]
+    },
+    "protocols": ["VLESS"],
+    "traffic": "60GB–150GB/月（1.0倍率）",
+    "routes": "BGP 三网优化专线（50+ 节点）",
+    "clients": null,
+    "unlock": null,
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "shandianshu": {
+    "summary": "全 IPLC/IEPL 专线直连，单节点峰值带宽最高 2.5Gbps，原生 IP 线路完美解锁 Netflix、Disney+、ChatGPT、Claude、TikTok 等全平台服务。全节点 1.0 倍率、不限速、不限同时在线设备数量，覆盖港台日韩新美欧等 60+ 节点，7×24 小时真人客服支持。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥19.88起",
+      "entryMonthly": 19.88,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "限时钜惠小包", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "小流量/新手用户，全IPLC专线峰值2.5Gbps，原生IP解锁，不限设备" },
+        { "name": "限时钜惠大包", "priceText": "¥180.00/年（折合¥15/月）", "traffic": "120GB/月", "notes": "AI工作者与海量追剧选手，全节点x1倍率，晚高峰不限速" },
+        { "name": "性价版", "priceText": "¥19.88/月", "traffic": "100GB/月", "notes": "日均低至¥0.66，智能自动调度低延迟节点，全节点解锁ChatGPT/Claude" },
+        { "name": "进阶版", "priceText": "¥24.88/月", "traffic": "150GB/月", "notes": "每天不到¥0.84，IEPL专线直连，适合日常浏览、AI助手与影音娱乐" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–150GB/月（1.0倍率）",
+    "routes": "全 IPLC/IEPL 专线直连（60+ 节点，峰值 2.5Gbps）",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / ChatGPT / Claude / TikTok", "services": ["Netflix", "Disney+", "ChatGPT", "Claude", "TikTok"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "liulianyun": {
+    "summary": "全 IPLC 物理专线架构，单节点峰值最高 2.5Gbps，原生 IP 完美解锁 Netflix、Disney+、ChatGPT 等流媒体与 AI 服务。全节点 1.0 倍率、晚高峰不限速、不限制设备并发数，支持季付9折、半年8.5折、年付8折阶梯优惠。",
+    "coupon": { "code": null, "note": "无（自带季付9折/半年8.5折/年付8折阶梯折扣）" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥24.00起",
+      "entryMonthly": 24,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "金枕小包·年付特惠", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "活动特惠套餐，适合小流量/新手用户，全IPLC专线，不限速不限设备" },
+        { "name": "小榴莲", "priceText": "¥24.00/月（年付¥230.40折合¥19.20/月）", "traffic": "140GB/月", "notes": "日常之选，兼顾日常网页浏览、社交通讯与偶尔观看视频" },
+        { "name": "好榴莲", "priceText": "¥40.00/月（年付¥384.00折合¥32.00/月）", "traffic": "260GB/月", "notes": "进阶之选，适合经常观看视频、学习网课与下载文件" },
+        { "name": "猫山王", "priceText": "¥60.00/月（年付¥576.00折合¥48.00/月）", "traffic": "420GB/月", "notes": "重度之选，高频使用工作娱乐均有余量，大流量主力" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–420GB/月（1.0倍率）",
+    "routes": "全 IPLC 物理专线（峰值 2.5Gbps）",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / ChatGPT", "services": ["Netflix", "Disney+", "ChatGPT"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "huanqiuti": {
+    "summary": "全球优质原生高速节点覆盖，晚高峰大带宽保障，4K/8K 视频秒开不卡顿，完美解锁主流流媒体平台及 AI 常用工具。不限设备并发、不限速、全平台客户端通用，流量每月自动重置，并提供按次流量重置包服务。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥19.00起",
+      "entryMonthly": 19,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "环球学生套餐", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "轻度个人用户，解锁常用流媒体与AI，流量重置包¥15/次" },
+        { "name": "环球轻享", "priceText": "¥19.00/月", "traffic": "110GB/月", "notes": "轻度与日常个人用户，多地区线路智能选择，流量重置包¥18/次" },
+        { "name": "环球畅享", "priceText": "¥29.00/月", "traffic": "200GB/月", "notes": "全球原生高速节点，晚高峰4K/8K秒开，不限设备并发" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–200GB/月（支持流量重置包）",
+    "routes": "全球原生高速节点（晚高峰大带宽保障）",
+    "clients": ["全平台客户端通用"],
+    "unlock": { "summary": "主流流媒体 / AI 常用工具 / 4K/8K视频", "services": ["主流流媒体", "AI工具", "YouTube 4K/8K"] },
+    "ipType": "原生高速节点",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "dalaoyun": {
+    "summary": "全线搭载旗舰级 IPLC/IEPL 专线直连，提供 99.9% 高可用 SLA 保障，单节点峰值最高 2.5Gbps，原生 IP 解锁主流流媒体与 AI 服务。全节点 1.0 倍率扣费、晚高峰绝不限速、不限设备数量，覆盖港台日韩新美等 60+ 优质节点。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥96/年起（折合¥8/月）；月付¥19.99起",
+      "entryMonthly": 19.99,
+      "entryYearly": 96,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "限时福利小包", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "小流量/新手用户，全IPLC专线2.5Gbps，原生IP解锁，不限设备" },
+        { "name": "限时福利大包", "priceText": "¥180.00/年（折合¥15/月）", "traffic": "120GB/月", "notes": "电商与AI工作者专属，全节点x1倍率，晚高峰不限速" },
+        { "name": "财云·福利版", "priceText": "¥19.99/月", "traffic": "100GB/月", "notes": "每天不到¥0.65，旗舰级IEPL专线，99.9%高可用SLA保障" },
+        { "name": "初云·进阶版", "priceText": "¥25.00/月", "traffic": "150GB/月", "notes": "每天不到¥0.80，IEPL专线直连低延迟，适合日常浏览、AI助手与影音" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–150GB/月（1.0倍率）",
+    "routes": "IPLC/IEPL 专线直连（60+ 节点，99.9% SLA）",
+    "clients": null,
+    "unlock": { "summary": "主流流媒体 / AI 服务", "services": ["主流流媒体", "AI服务"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "jilianyun": {
+    "summary": "高性价比 IEPL/IPLC 物理内网专线，支持 Trojan 和 Shadowsocks 协议，全线解锁 Netflix、YouTube、ChatGPT、Gemini 等主流平台。全节点 1.0 倍率、不限速、不限制并发设备数量，7×24 小时多渠道售后。",
+    "coupon": { "code": "JLY888", "note": "长期8折" },
+    "price": {
+      "summary": "¥96/年起；月付¥15.50起；含600GB不限时包",
+      "entryMonthly": 15.5,
+      "entryYearly": 96,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量体验(年付)", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "适合轻度用户，晚高峰不限速" },
+        { "name": "基础套餐", "priceText": "¥15.50/月", "traffic": "100GB/月", "notes": "全IPLC专线，原生IP，不限设备" },
+        { "name": "进阶套餐", "priceText": "¥30.50/月", "traffic": "200GB/月", "notes": "优化带宽调度，AI服务全解锁" },
+        { "name": "旗舰套餐", "priceText": "¥65.50/月", "traffic": "500GB/月", "notes": "高速专线，低延迟极速体验" },
+        { "name": "尊享套餐", "priceText": "¥120.50/月", "traffic": "1000GB/月", "notes": "顶级旗舰，最高2.5Gbps带宽" },
+        { "name": "不限时套餐", "priceText": "¥399.00", "traffic": "600GB", "notes": "一次性流量，永久有效，不限时间" }
+      ]
+    },
+    "protocols": ["Trojan", "Shadowsocks"],
+    "traffic": "60GB–1000GB/月 + 600GB不限时包",
+    "routes": "IEPL/IPLC 物理内网专线",
+    "clients": null,
+    "unlock": { "summary": "Netflix / YouTube / ChatGPT / Gemini", "services": ["Netflix", "YouTube", "ChatGPT", "Gemini"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "guangnianti": {
+    "summary": "资深团队运营的老牌高品质翻墙机场，全线采用 IPLC 专线，经典 SS 协议低延迟，抗封锁能力优异，高峰期满速不降速，不限速、不限客户端数量。",
+    "coupon": { "code": "GNT80", "note": "8折" },
+    "price": {
+      "summary": "¥90/年起；月付¥18.00起；含独享专线",
+      "entryMonthly": 18,
+      "entryYearly": 90,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "入门版(年付)", "priceText": "¥90.00/年（折合¥7.5/月）", "traffic": "50GB/月", "notes": "全IPLC专线，SS协议，不限速不限客户端" },
+        { "name": "入门版", "priceText": "¥18.00/月", "traffic": "110GB/月", "notes": "轻度/入门主力，全节点x1倍率" },
+        { "name": "晋级版", "priceText": "¥34.00/月", "traffic": "220GB/月", "notes": "进阶使用，晚高峰满速不降速" },
+        { "name": "专业版", "priceText": "¥68.00/月", "traffic": "450GB/月", "notes": "主力使用，自有机房与全球节点" },
+        { "name": "至尊版", "priceText": "¥130.00/月", "traffic": "900GB/月", "notes": "重度用户，超大带宽吞吐" },
+        { "name": "独享私人专线", "priceText": "¥680.00/月", "traffic": "500GB/月", "notes": "独立带宽，独立公网IP，企业/极致专属" }
+      ]
+    },
+    "protocols": ["Shadowsocks"],
+    "traffic": "50GB–900GB/月（1.0倍率）",
+    "routes": "全线 IPLC 专线（含独享专线可选）",
+    "clients": null,
+    "unlock": null,
+    "ipType": "独立公网IP（独享版）",
+    "refundPolicy": null,
+    "deviceLimit": "不限客户端",
+    "aliases": []
+  },
+  "feimaoyun": {
+    "summary": "全物理专线 IPLC 架构，最高提供 2.5Gbps 稳定速率，原生 IP 线路轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务，不限制设备连接数量。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥84/年起；月付¥25.00起；含200GB不限时包",
+      "entryMonthly": 25,
+      "entryYearly": 84,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "学生版(年付)", "priceText": "¥84.00/年（折合¥7/月）", "traffic": "50GB/月", "notes": "轻度学习与日常网页浏览，IPLC专线" },
+        { "name": "基础版", "priceText": "¥25.00/月", "traffic": "150GB/月", "notes": "全IPLC专线，原生IP解锁，不限设备数" },
+        { "name": "进阶版", "priceText": "¥45.00/月", "traffic": "300GB/月", "notes": "最高2.5Gbps速率，晚高峰4K秒开" },
+        { "name": "旗舰版", "priceText": "¥85.00/月", "traffic": "600GB/月", "notes": "大流量主力套餐，全平台流媒体/AI解锁" },
+        { "name": "尊享版", "priceText": "¥150.00/月", "traffic": "1200GB/月", "notes": "重度下载与团队多端共享首选" },
+        { "name": "不限时流量包", "priceText": "¥120.00", "traffic": "200GB", "notes": "一次性流量，不限时，用完为止" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "50GB–1200GB/月 + 200GB不限时包",
+    "routes": "全物理专线 IPLC 架构（最高 2.5Gbps）",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / ChatGPT / TikTok", "services": ["Netflix", "Disney+", "ChatGPT", "TikTok"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "yuntu": {
+    "summary": "金融级专线传输，保证 24 小时稳定与高速流畅。原生 IP 完美解锁流媒体与 AI 工具，支持 5 台设备同时在线。",
+    "coupon": { "code": "yt88", "note": "8折" },
+    "price": {
+      "summary": "月付¥20.00起；含300GB不限时包",
+      "entryMonthly": 20,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "入门套餐", "priceText": "¥20.00/月", "traffic": "150GB/月", "notes": "金融级专线传输，支持5台设备" },
+        { "name": "标准套餐", "priceText": "¥35.00/月", "traffic": "300GB/月", "notes": "原生IP解锁Netflix/ChatGPT，支持5台设备" },
+        { "name": "高级套餐", "priceText": "¥65.00/月", "traffic": "600GB/月", "notes": "晚高峰低延迟，适合商务办公与4K流媒体" },
+        { "name": "旗舰套餐", "priceText": "¥120.00/月", "traffic": "1200GB/月", "notes": "超大带宽吞吐，重度用户专属" },
+        { "name": "不限时套餐", "priceText": "¥150.00", "traffic": "300GB", "notes": "永久有效，不限时间，支持5台设备" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "150GB–1200GB/月 + 300GB不限时包",
+    "routes": "金融级专线传输",
+    "clients": null,
+    "unlock": { "summary": "Netflix / ChatGPT 等流媒体与 AI 工具", "services": ["Netflix", "ChatGPT", "流媒体", "AI工具"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "5台设备",
+    "aliases": ["云图机场"]
+  },
+  "kunpengjiasu": {
+    "summary": "主打高性价比专线传输，提供免费/低价试用体验，支持主流流媒体与 AI 平台解锁，配备不限时流量包。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "含¥1/免费试用；月付¥12.00起；含200GB不限时包",
+      "entryMonthly": 12,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "试用体验", "priceText": "¥1.00 / 免费试用", "traffic": "1GB 尝鲜", "notes": "购前测试本地网络连通性" },
+        { "name": "基础版", "priceText": "¥12.00/月", "traffic": "99GB/月", "notes": "专线节点，满足日常网页与社交需求" },
+        { "name": "进阶版", "priceText": "¥22.00/月", "traffic": "200GB/月", "notes": "流媒体与AI解锁，晚高峰流畅" },
+        { "name": "专业版", "priceText": "¥40.00/月", "traffic": "400GB/月", "notes": "高速大带宽，主力日常使用" },
+        { "name": "不限时包", "priceText": "¥99.00", "traffic": "200GB", "notes": "一次性流量，不限时长，备用首选" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "99GB–400GB/月 + 200GB不限时包",
+    "routes": "高性价比专线传输",
+    "clients": null,
+    "unlock": { "summary": "主流流媒体 / AI 平台", "services": ["主流流媒体", "AI平台"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "jisucloud": {
+    "summary": "三网优化精品线路，24 小时稳定高速，完美解锁 Netflix、Disney+、ChatGPT 等平台，新人体验门槛极低。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥8.90起；含150GB不限时包",
+      "entryMonthly": 8.9,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "新人体验套餐", "priceText": "¥8.90/月", "traffic": "100GB/月", "notes": "三网优化线路，性价比入门" },
+        { "name": "标准月付套餐", "priceText": "¥16.90/月", "traffic": "200GB/月", "notes": "全流媒体及AI解锁，晚高峰稳定" },
+        { "name": "旗舰月付套餐", "priceText": "¥32.90/月", "traffic": "500GB/月", "notes": "高速精品节点，4K视频无压力" },
+        { "name": "不限时流量包", "priceText": "¥69.00", "traffic": "150GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 150GB不限时包",
+    "routes": "三网优化精品线路",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / ChatGPT", "services": ["Netflix", "Disney+", "ChatGPT"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "jiuyun": {
+    "summary": "海外中转线路搭配 VLESS 协议，完美解锁 Netflix、YouTube、ChatGPT、Gemini，晚高峰 4K 流畅，低至 ¥6/月起。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥6.00起；含200GB不限时包",
+      "entryMonthly": 6,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "迷你版", "priceText": "¥6.00/月", "traffic": "150GB/月", "notes": "海外中转VLESS协议，极致性价比入门" },
+        { "name": "青春版", "priceText": "¥12.00/月", "traffic": "300GB/月", "notes": "解锁ChatGPT/Netflix，晚高峰4K流畅" },
+        { "name": "旗舰版", "priceText": "¥24.00/月", "traffic": "600GB/月", "notes": "大流量高速通道，主力使用" },
+        { "name": "不限时流量包", "priceText": "¥50.00", "traffic": "200GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": ["VLESS"],
+    "traffic": "150GB–600GB/月 + 200GB不限时包",
+    "routes": "海外中转线路",
+    "clients": null,
+    "unlock": { "summary": "Netflix / YouTube / ChatGPT / Gemini", "services": ["Netflix", "YouTube", "ChatGPT", "Gemini"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["九云机场"]
+  },
+  "kexinyun": {
+    "summary": "IEPL 专线不限速、不限设备数，覆盖 60+ 顶级专线节点，原生 IP 流媒体与 AI 完美解锁。",
+    "coupon": { "code": "kxy80", "note": "8折" },
+    "price": {
+      "summary": "¥96/年起；月付¥16.00起；含200GB不限时包",
+      "entryMonthly": 16,
+      "entryYearly": 96,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付套餐", "priceText": "¥96.00/年（折合¥8/月）", "traffic": "60GB/月", "notes": "IEPL专线，不限速不限设备" },
+        { "name": "基础月付套餐", "priceText": "¥16.00/月", "traffic": "120GB/月", "notes": "60+顶级专线节点，原生IP解锁" },
+        { "name": "进阶月付套餐", "priceText": "¥30.00/月", "traffic": "250GB/月", "notes": "全平台AI与流媒体解锁，不限设备" },
+        { "name": "旗舰月付套餐", "priceText": "¥58.00/月", "traffic": "500GB/月", "notes": "高速低延迟，适合多设备共享" },
+        { "name": "不限时套餐", "priceText": "¥128.00", "traffic": "200GB", "notes": "不限时间，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–500GB/月 + 200GB不限时包",
+    "routes": "IEPL 专线（60+ 顶级节点）",
+    "clients": null,
+    "unlock": { "summary": "全平台 AI 与流媒体", "services": ["AI平台", "主流流媒体"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "sujie": {
+    "summary": "高速大带宽代理线路，提供自研客户端一键配置登录，不限速、不限设备数。",
+    "coupon": { "code": "sujie888", "note": "优惠码" },
+    "price": {
+      "summary": "¥90/年起；月付¥15.00起；含200GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": 90,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥90.00/年（折合¥7.5/月）", "traffic": "50GB/月", "notes": "自研客户端一键登录，不限设备" },
+        { "name": "标准月付版", "priceText": "¥15.00/月", "traffic": "120GB/月", "notes": "高速大带宽，不限速，解锁流媒体" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "260GB/月", "notes": "晚高峰稳定高速，支持全家共享" },
+        { "name": "旗舰月付版", "priceText": "¥55.00/月", "traffic": "600GB/月", "notes": "超大流量与带宽，重度办公娱乐" },
+        { "name": "不限时流量包", "priceText": "¥99.00", "traffic": "200GB", "notes": "永久有效，不限设备数" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "50GB–600GB/月 + 200GB不限时包",
+    "routes": "高速大带宽代理线路",
+    "clients": ["自研客户端一键配置登录"],
+    "unlock": { "summary": "主流流媒体解锁", "services": ["流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "kuaili": {
+    "summary": "专属自研傻瓜式一键客户端，覆盖 60+ 全球优质专线节点，完美解锁流媒体与 AI 服务，不限设备数量。",
+    "coupon": { "code": "kl888", "note": "优惠码" },
+    "price": {
+      "summary": "¥120/年起；月付¥18.00起；含200GB不限时包",
+      "entryMonthly": 18,
+      "entryYearly": 120,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付套餐", "priceText": "¥120.00/年（折合¥10/月）", "traffic": "30GB/月", "notes": "自研傻瓜式客户端，不限设备" },
+        { "name": "入门月付套餐", "priceText": "¥18.00/月", "traffic": "100GB/月", "notes": "60+全球专线节点，解锁ChatGPT/Netflix" },
+        { "name": "标准月付套餐", "priceText": "¥32.00/月", "traffic": "220GB/月", "notes": "高速专线，晚高峰4K流畅" },
+        { "name": "旗舰月付套餐", "priceText": "¥60.00/月", "traffic": "500GB/月", "notes": "大流量不限速，多终端共享" },
+        { "name": "不限时流量包", "priceText": "¥110.00", "traffic": "200GB", "notes": "一次性流量，不限时" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "30GB–500GB/月 + 200GB不限时包",
+    "routes": "60+ 全球优质专线节点",
+    "clients": ["自研傻瓜式一键客户端"],
+    "unlock": { "summary": "ChatGPT / Netflix 等流媒体与 AI 服务", "services": ["ChatGPT", "Netflix", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "bianyuanjiedian": {
+    "summary": "稳定低延迟 BGP 中转加速，提供官方专属自研客户端一键登录，不限设备数量，退款机制健全。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥108/年起；月付¥16.00起；含180GB不限时包",
+      "entryMonthly": 16,
+      "entryYearly": 108,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥108.00/年（折合¥9/月）", "traffic": "45GB/月", "notes": "BGP中转加速，自研客户端一键登录" },
+        { "name": "基础月付版", "priceText": "¥16.00/月", "traffic": "100GB/月", "notes": "不限设备数，低延迟稳定连接" },
+        { "name": "进阶月付版", "priceText": "¥29.00/月", "traffic": "220GB/月", "notes": "流媒体与AI解锁，健全退款保障" },
+        { "name": "旗舰月付版", "priceText": "¥56.00/月", "traffic": "500GB/月", "notes": "高速中转通道，主力办公娱乐" },
+        { "name": "不限时流量包", "priceText": "¥98.00", "traffic": "180GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "45GB–500GB/月 + 180GB不限时包",
+    "routes": "低延迟 BGP 中转加速",
+    "clients": ["官方专属自研客户端一键登录"],
+    "unlock": { "summary": "流媒体与 AI 解锁", "services": ["流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": "退款机制健全",
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "dengta": {
+    "summary": "全平台节点高速覆盖，最高支持 300Mbps 带宽与 6 台设备同时在线，提供 24 小时退款保障。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥199/年起；月付¥22.00起；含250GB不限时包",
+      "entryMonthly": 22,
+      "entryYearly": 199,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "入门年付套餐", "priceText": "¥199.00/年（折合¥16.6/月）", "traffic": "120GB/月", "notes": "最高300Mbps带宽，支持6台设备" },
+        { "name": "标准月付套餐", "priceText": "¥22.00/月", "traffic": "150GB/月", "notes": "全平台节点覆盖，24h退款保障" },
+        { "name": "高级月付套餐", "priceText": "¥39.00/月", "traffic": "300GB/月", "notes": "高速流媒体解锁，支持6台设备在线" },
+        { "name": "1TB独享年付包", "priceText": "¥399.00/年", "traffic": "1000GB/年", "notes": "超大流量年付，重度用户专属" },
+        { "name": "不限时流量包", "priceText": "¥138.00", "traffic": "250GB", "notes": "永久有效，支持6台设备" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "120GB–300GB/月（含1TB年包 / 250GB不限时）",
+    "routes": "全平台节点覆盖（最高 300Mbps）",
+    "clients": null,
+    "unlock": { "summary": "高速流媒体解锁", "services": ["流媒体"] },
+    "ipType": null,
+    "refundPolicy": "24小时退款保障",
+    "deviceLimit": "6台设备",
+    "aliases": []
+  },
+  "guangsuyun": {
+    "summary": "智能动态选路设计（BGP/专线），重点针对香港、日本、新加坡节点优化，大流量配置。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥99/年起；月付¥15.00起；含180GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": 99,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥99.00/年（折合¥8.25/月）", "traffic": "59GB/月", "notes": "智能动态选路，港日新节点优化" },
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "120GB/月", "notes": "BGP+专线混合，大流量高性价比" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "260GB/月", "notes": "晚高峰低延迟，解锁主流AI与流媒体" },
+        { "name": "旗舰月付版", "priceText": "¥52.00/月", "traffic": "600GB/月", "notes": "高速大带宽，有专属TG群售后" },
+        { "name": "不限时套餐", "priceText": "¥88.00", "traffic": "180GB", "notes": "永久有效，备用首选" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "59GB–600GB/月 + 180GB不限时包",
+    "routes": "智能动态选路（BGP/专线混合，港日新优化）",
+    "clients": null,
+    "unlock": { "summary": "主流 AI 与流媒体", "services": ["主流AI", "流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "yingzivpn": {
+    "summary": "高端高速 IEPL 跨境专线，原生解锁 Netflix、Disney+ 及主流 AI 平台，晚高峰稳定性极高。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥18.80起",
+      "entryMonthly": 18.8,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "基础专线版", "priceText": "¥18.80/月", "traffic": "150GB/月", "notes": "高端IEPL跨境专线，原生IP解锁" },
+        { "name": "进阶专线版", "priceText": "¥35.00/月", "traffic": "300GB/月", "notes": "Netflix/Disney+/AI全解锁，极高稳定性" },
+        { "name": "旗舰专线版", "priceText": "¥68.00/月", "traffic": "600GB/月", "notes": "晚高峰满速不降速，主力商务首选" },
+        { "name": "尊享专线版", "priceText": "¥128.00/月", "traffic": "1200GB/月", "notes": "顶级带宽保障，重度4K与团队使用" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "150GB–1200GB/月",
+    "routes": "高端 IEPL 跨境专线",
+    "clients": null,
+    "unlock": { "summary": "Netflix / Disney+ / 主流 AI 平台", "services": ["Netflix", "Disney+", "主流AI"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["影子", "影子VPN"]
+  },
+  "bianjieyun": {
+    "summary": "老牌 IPLC/IEPL 中转网络优化机场，主打新手 3 天内无理由退款保障，不限设备数量。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥148/年起；月付¥22.00起；含200GB不限时包",
+      "entryMonthly": 22,
+      "entryYearly": 148,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付套餐", "priceText": "¥148.00/年（折合¥12.33/月）", "traffic": "50GB/月", "notes": "老牌IPLC/IEPL专线，支持3天无理由退款" },
+        { "name": "标准月付套餐", "priceText": "¥22.00/月", "traffic": "120GB/月", "notes": "不限设备数量，全平台流媒体解锁" },
+        { "name": "进阶月付套餐", "priceText": "¥42.00/月", "traffic": "260GB/月", "notes": "晚高峰稳定高速，配备活跃TG群" },
+        { "name": "旗舰月付套餐", "priceText": "¥78.00/月", "traffic": "550GB/月", "notes": "高速专线通道，适合多设备主力使用" },
+        { "name": "不限时流量包", "priceText": "¥130.00", "traffic": "200GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "50GB–550GB/月 + 200GB不限时包",
+    "routes": "老牌 IPLC/IEPL 中转专线",
+    "clients": null,
+    "unlock": { "summary": "全平台流媒体解锁", "services": ["全平台流媒体"] },
+    "ipType": null,
+    "refundPolicy": "支持新手3天内无理由退款保障",
+    "deviceLimit": "不限设备",
+    "aliases": ["边界云"]
+  },
+  "nice": {
+    "summary": "站长长期自用推荐，采用 IEPL 南北双通道专线出口，专享纯净住宅家宽 IP 与 AI 专属节点，极速稳定极少掉线。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥120/年起；月付¥20.00起；含180GB不限时包",
+      "entryMonthly": 20,
+      "entryYearly": 120,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥120.00/年（折合¥10/月）", "traffic": "40GB/月", "notes": "IEPL南北双通道专线，纯净家宽IP" },
+        { "name": "标准月付版", "priceText": "¥20.00/月", "traffic": "100GB/月", "notes": "专享AI专属节点，防风控极少掉线" },
+        { "name": "进阶月付版", "priceText": "¥38.00/月", "traffic": "220GB/月", "notes": "纯净住宅IP出口，完美解锁TikTok/Claude" },
+        { "name": "旗舰月付版", "priceText": "¥72.00/月", "traffic": "500GB/月", "notes": "站长自用同款高速专线，商务办公首选" },
+        { "name": "不限时套餐", "priceText": "¥128.00", "traffic": "180GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "40GB–500GB/月 + 180GB不限时包",
+    "routes": "IEPL 南北双通道专线出口",
+    "clients": null,
+    "unlock": { "summary": "AI 专属节点 / TikTok / Claude", "services": ["AI专属节点", "TikTok", "Claude"] },
+    "ipType": "纯净住宅家宽 IP",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["Nice加速"]
+  },
+  "lingmao": {
+    "summary": "全企业级 IPLC 专线，配备独享原生住宅 IP 级出口，完美解锁 Netflix 和 ChatGPT。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥85/年起；月付¥15.00起；含180GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": 85,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "特惠年付版", "priceText": "¥85.00/年（折合¥7.08/月）", "traffic": "45GB/月", "notes": "企业级IPLC专线，原生住宅IP出口" },
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "100GB/月", "notes": "完美解锁Netflix与ChatGPT，晚高峰稳定" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "220GB/月", "notes": "住宅级IP防风控，AI重度用户推荐" },
+        { "name": "旗舰月付版", "priceText": "¥55.00/月", "traffic": "500GB/月", "notes": "企业级大带宽，高速低延迟" },
+        { "name": "不限时流量包", "priceText": "¥99.00", "traffic": "180GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "45GB–500GB/月 + 180GB不限时包",
+    "routes": "企业级 IPLC 专线",
+    "clients": null,
+    "unlock": { "summary": "Netflix / ChatGPT", "services": ["Netflix", "ChatGPT"] },
+    "ipType": "独享原生住宅 IP",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["灵猫网络"]
+  },
+  "xingdaomeng": {
+    "summary": "多线 BGP 中转大带宽设计，解锁 Netflix、ChatGPT、Disney+ 原生区域视频。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥16.00起；含200GB不限时包",
+      "entryMonthly": 16,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "基础月付版", "priceText": "¥16.00/月", "traffic": "100GB/月", "notes": "多线BGP中转大带宽，解锁原生流媒体" },
+        { "name": "进阶月付版", "priceText": "¥30.00/月", "traffic": "220GB/月", "notes": "Netflix/Disney+/ChatGPT全解锁" },
+        { "name": "旗舰月付版", "priceText": "¥58.00/月", "traffic": "500GB/月", "notes": "晚高峰高速流畅，配备专属TG群" },
+        { "name": "不限时流量包", "priceText": "¥110.00", "traffic": "200GB", "notes": "永久有效，不限时间" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 200GB不限时包",
+    "routes": "多线 BGP 中转大带宽",
+    "clients": null,
+    "unlock": { "summary": "Netflix / ChatGPT / Disney+", "services": ["Netflix", "ChatGPT", "Disney+"] },
+    "ipType": "原生区域解锁",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "quanqiuyun": {
+    "summary": "IEPL 国际专线外贸办公专用，采用大内网隔离防泄密架构，支持多台设备同时在线。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥20.00起；含250GB不限时包",
+      "entryMonthly": 20,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "外贸基础版", "priceText": "¥20.00/月", "traffic": "120GB/月", "notes": "IEPL国际专线，大内网隔离防泄密" },
+        { "name": "商务进阶版", "priceText": "¥38.00/月", "traffic": "260GB/月", "notes": "外贸办公专用，支持多设备同时在线" },
+        { "name": "企业旗舰版", "priceText": "¥75.00/月", "traffic": "600GB/月", "notes": "高并发稳定传输，跨境电商与团队首选" },
+        { "name": "不限时流量包", "priceText": "¥140.00", "traffic": "250GB", "notes": "永久有效，备用防失联" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "120GB–600GB/月 + 250GB不限时包",
+    "routes": "IEPL 国际专线（外贸大内网隔离）",
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "支持多设备同时在线",
+    "aliases": []
+  },
+  "shunyun": {
+    "summary": "采用 Anycast 智能多入口专线负载架构，晚高峰无卡顿，全节点无倍率、无虚标流量。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥99/年起；月付¥15.00起；含180GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": 99,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥99.00/年（折合¥8.25/月）", "traffic": "59GB/月", "notes": "Anycast智能多入口专线，无倍率无虚标" },
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "120GB/月", "notes": "晚高峰无卡顿，流媒体极速秒开" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "260GB/月", "notes": "负载均衡高可用，解锁ChatGPT/Netflix" },
+        { "name": "旗舰月付版", "priceText": "¥55.00/月", "traffic": "600GB/月", "notes": "超大带宽，重度4K影音与下载" },
+        { "name": "不限时流量包", "priceText": "¥89.00", "traffic": "180GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "59GB–600GB/月（无倍率）+ 180GB不限时包",
+    "routes": "Anycast 智能多入口专线负载架构",
+    "clients": null,
+    "unlock": { "summary": "ChatGPT / Netflix / 流媒体", "services": ["ChatGPT", "Netflix", "流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["瞬云机场"]
+  },
+  "huanyuyun": {
+    "summary": "IEPL 国际全专线，精选原生住宅 IP 级出口，对 ChatGPT、Claude 解锁极佳，有效降低封号与滑块验证几率。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥89/年起；月付¥15.00起；含200GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": 89,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "特惠年付版", "priceText": "¥89.00/年（折合¥7.4/月）", "traffic": "60GB/月", "notes": "IEPL国际全专线，原生住宅IP出口" },
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "120GB/月", "notes": "Claude/ChatGPT深度优化，降低滑块率" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "250GB/月", "notes": "晚高峰稳定高速，全平台流媒体解锁" },
+        { "name": "旗舰月付版", "priceText": "¥55.00/月", "traffic": "550GB/月", "notes": "顶级专线带宽，AI开发与办公主力" },
+        { "name": "不限时套餐", "priceText": "¥99.00", "traffic": "200GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–550GB/月 + 200GB不限时包",
+    "routes": "IEPL 国际全专线",
+    "clients": null,
+    "unlock": { "summary": "ChatGPT / Claude（低滑块率）及全平台流媒体", "services": ["ChatGPT", "Claude", "全平台流媒体"] },
+    "ipType": "原生住宅 IP",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "lumina": {
+    "summary": "Hysteria2 直连与 AnyTLS 中转混合架构，不限设备并发数量，提供 1000Mbps 大带宽，抗干扰能力强。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥10.00起（200GB–800GB/月）",
+      "entryMonthly": 10,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "入门版", "priceText": "¥10.00/月", "traffic": "200GB/月", "notes": "Hysteria2+AnyTLS混合架构，不限设备数" },
+        { "name": "标准版", "priceText": "¥18.00/月", "traffic": "400GB/月", "notes": "1000Mbps大带宽，晚高峰高速吞吐" },
+        { "name": "旗舰版", "priceText": "¥35.00/月", "traffic": "800GB/月", "notes": "超大流量池，适合多设备及大文件下载" }
+      ]
+    },
+    "protocols": ["Hysteria2", "AnyTLS"],
+    "traffic": "200GB–800GB/月",
+    "routes": "Hysteria2 直连 + AnyTLS 中转混合（1000Mbps）",
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "pinhaolian": {
+    "summary": "拼团共享高性价比代表，IEPL/BGP 混合专线，不限客户端连接数，提供 200M/400M 甚至不限速带宽。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥9.90起；含150GB不限时包",
+      "entryMonthly": 9.9,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "拼团入门版", "priceText": "¥9.90/月", "traffic": "100GB/月", "notes": "IEPL/BGP专线，200M带宽，不限设备数" },
+        { "name": "拼团标准版", "priceText": "¥18.90/月", "traffic": "250GB/月", "notes": "400M高速带宽，晚高峰4K秒开" },
+        { "name": "拼团旗舰版", "priceText": "¥35.90/月", "traffic": "500GB/月", "notes": "不限速全速通道，支持流媒体与AI解锁" },
+        { "name": "不限时流量包", "priceText": "¥79.00", "traffic": "150GB", "notes": "永久有效，不限客户端连接" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 150GB不限时包",
+    "routes": "IEPL/BGP 混合专线",
+    "clients": null,
+    "unlock": { "summary": "流媒体与 AI 解锁", "services": ["流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限客户端",
+    "aliases": ["拼好连", "Runway Cloud"]
+  },
+  "99ba": {
+    "summary": "经典 SS 协议加密通道，支持多达 99 台设备同时在线，支持 ChatGPT 等 AI 及各种流媒体解锁。",
+    "coupon": { "code": "2026-99", "note": "优惠码" },
+    "price": {
+      "summary": "¥90/年起；月付¥14.90起；含200GB不限时包",
+      "entryMonthly": 14.9,
+      "entryYearly": 90,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥90.00/年（折合¥7.5/月）", "traffic": "66GB/月", "notes": "SS加密通道，支持99台设备同时在线" },
+        { "name": "基础月付版", "priceText": "¥14.90/月", "traffic": "150GB/月", "notes": "解锁ChatGPT及主流流媒体，多端共享" },
+        { "name": "进阶月付版", "priceText": "¥26.90/月", "traffic": "320GB/月", "notes": "高速稳定通道，适合合租与团队使用" },
+        { "name": "不限时流量包", "priceText": "¥88.00", "traffic": "200GB", "notes": "永久有效，支持99台设备" }
+      ]
+    },
+    "protocols": ["Shadowsocks"],
+    "traffic": "66GB–320GB/月 + 200GB不限时包",
+    "routes": "经典 SS 协议加密通道",
+    "clients": null,
+    "unlock": { "summary": "ChatGPT 等 AI 及各种流媒体", "services": ["ChatGPT", "主流流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "99台设备",
+    "aliases": []
+  },
+  "jinyun": {
+    "summary": "全节点支持高性价比中转/专线，月付低至 ¥6 提供 50GB 流量，支持多端配置一键导入。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥6.00起",
+      "entryMonthly": 6,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "体验入门版", "priceText": "¥6.00/月", "traffic": "50GB/月", "notes": "极致低价入门，中转/专线节点全覆盖" },
+        { "name": "标准月付版", "priceText": "¥12.00/月", "traffic": "150GB/月", "notes": "多端一键导入，解锁主流流媒体" },
+        { "name": "高级月付版", "priceText": "¥22.00/月", "traffic": "350GB/月", "notes": "大流量高性价比，专属TG群技术支持" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "50GB–350GB/月",
+    "routes": "全节点中转 / 专线",
+    "clients": ["多端配置一键导入"],
+    "unlock": { "summary": "主流流媒体解锁", "services": ["主流流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "jisuyun": {
+    "summary": "大流量用户的福音，IEPL/BGP 多线融合，入门年付套餐即享每月 800GB 超大带宽流量。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥99/年起（800GB/月）；月付¥15.00起；含500GB不限时",
+      "entryMonthly": 15,
+      "entryYearly": 99,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "超值年付版", "priceText": "¥99.00/年（折合¥8.25/月）", "traffic": "800GB/月", "notes": "IEPL/BGP融合，大流量性价比之王" },
+        { "name": "标准月付版", "priceText": "¥15.00/月", "traffic": "500GB/月", "notes": "晚高峰高速稳定，适合4K视频与下载" },
+        { "name": "旗舰月付版", "priceText": "¥28.00/月", "traffic": "1000GB/月", "notes": "1TB超大月流量，重度用户专属" },
+        { "name": "不限时流量包", "priceText": "¥99.00", "traffic": "500GB", "notes": "一次性大流量包，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "500GB–1000GB/月 + 500GB不限时包",
+    "routes": "IEPL/BGP 多线融合",
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["极速云机场"]
+  },
+  "shanshuiyun": {
+    "summary": "IEPL 专线架构，专门对电信、联通、移动三网路由进行精细化优化，晚高峰低丢包率表现优秀。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥14.99起；含180GB不限时包",
+      "entryMonthly": 14.99,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "基础月付版", "priceText": "¥14.99/月", "traffic": "100GB/月", "notes": "IEPL专线，三网路由精细化优化" },
+        { "name": "进阶月付版", "priceText": "¥28.99/月", "traffic": "220GB/月", "notes": "晚高峰极低丢包，流媒体与AI全解锁" },
+        { "name": "旗舰月付版", "priceText": "¥55.99/月", "traffic": "500GB/月", "notes": "高速低延迟，配备活跃TG群售后" },
+        { "name": "不限时流量包", "priceText": "¥99.00", "traffic": "180GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 180GB不限时包",
+    "routes": "IEPL 专线（三网路由精细化优化）",
+    "clients": null,
+    "unlock": { "summary": "流媒体与 AI 全解锁", "services": ["流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "miaomiaoyun": {
+    "summary": "BGP 多线智能中转，完全不限制同时在线设备数，非常适合家庭或宿舍多人分享使用。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥14.00起；含200GB不限时包",
+      "entryMonthly": 14,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "入门月付版", "priceText": "¥14.00/月", "traffic": "128GB/月", "notes": "BGP多线智能中转，完全不限设备数" },
+        { "name": "进阶月付版", "priceText": "¥26.00/月", "traffic": "280GB/月", "notes": "家庭合租首选，流媒体与AI全解锁" },
+        { "name": "旗舰月付版", "priceText": "¥49.00/月", "traffic": "600GB/月", "notes": "大带宽不限速，多端同时在线流畅" },
+        { "name": "不限时流量包", "priceText": "¥95.00", "traffic": "200GB", "notes": "永久有效，不限设备数" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "128GB–600GB/月 + 200GB不限时包",
+    "routes": "BGP 多线智能中转",
+    "clients": null,
+    "unlock": { "summary": "流媒体与 AI 全解锁", "services": ["流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": "不限设备",
+    "aliases": []
+  },
+  "xundavpn": {
+    "summary": "主打海外音视频流媒体解锁，BGP 中转与专线结合，原生 IP 节点极多，晚高峰 YouTube 自动秒开 4K。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥15.00起",
+      "entryMonthly": 15,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "150GB/月", "notes": "BGP中转/专线，原生IP节点极多" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "320GB/月", "notes": "晚高峰YouTube秒开4K，流媒体深度解锁" },
+        { "name": "旗舰月付版", "priceText": "¥52.00/月", "traffic": "680GB/月", "notes": "超大流量池，重度影音追剧必备" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "150GB–680GB/月",
+    "routes": "BGP 中转与专线结合",
+    "clients": null,
+    "unlock": { "summary": "海外音视频流媒体 / YouTube 4K", "services": ["YouTube 4K", "海外流媒体"] },
+    "ipType": "原生 IP（节点多）",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "edge-x": {
+    "summary": "企业级 IPLC/IEPL 高端专线，全流媒体及 ChatGPT 等 AI 工具解锁支持，无套路全速运行。",
+    "coupon": { "code": "xk808", "note": "8折" },
+    "price": {
+      "summary": "月付¥16.80起；含200GB不限时包",
+      "entryMonthly": 16.8,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "基础专线版", "priceText": "¥16.80/月", "traffic": "100GB/月", "notes": "企业级IEPL/IPLC专线，无套路超速运行" },
+        { "name": "进阶专线版", "priceText": "¥32.00/月", "traffic": "220GB/月", "notes": "全流媒体及ChatGPT解锁，晚高峰稳定" },
+        { "name": "旗舰专线版", "priceText": "¥62.00/月", "traffic": "500GB/月", "notes": "高速低延迟，商务与AI高频用户首选" },
+        { "name": "不限时流量包", "priceText": "¥118.00", "traffic": "200GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 200GB不限时包",
+    "routes": "企业级 IPLC/IEPL 高端专线",
+    "clients": null,
+    "unlock": { "summary": "全流媒体 / ChatGPT 等 AI 工具", "services": ["全流媒体", "ChatGPT", "AI工具"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["Edge-X机场"]
+  },
+  "keda": {
+    "summary": "极简轻量级直连与中转优化，适合查资料、学术检索与网页浏览的轻度科学上网用户。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥10.00起",
+      "entryMonthly": 10,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "轻量入门版", "priceText": "¥10.00/月", "traffic": "100GB/月", "notes": "极简轻量中转/专线，适合查资料与网页检索" },
+        { "name": "标准月付版", "priceText": "¥18.00/月", "traffic": "220GB/月", "notes": "稳定低延迟，支持常见AI与流媒体" },
+        { "name": "进阶月付版", "priceText": "¥32.00/月", "traffic": "450GB/月", "notes": "大流量日常主力，连接稳定" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–450GB/月",
+    "routes": "轻量直连与中转优化",
+    "clients": null,
+    "unlock": { "summary": "常见 AI 与流媒体", "services": ["常见AI", "流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "naiyun": {
+    "summary": "【跑路公告】已于 2026 年 6 月确诊彻底跑路失联，节点全灭，请绝对不要充值购买！",
+    "coupon": { "code": null, "note": "无（已跑路，切勿充值）" },
+    "price": {
+      "summary": "⚠️ 已跑路失联（历史¥10.60/月）",
+      "entryMonthly": null,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "历史入门套餐", "priceText": "¥10.60/月（历史价格）", "traffic": "168GB/月", "notes": "⚠️ 已确认跑路失联，切勿购买" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "⚠️ 已跑路（历史168GB/月）",
+    "routes": "⚠️ 节点全灭（已跑路失联）",
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": [],
+    "riskStatus": "defunct",
+    "riskNotice": "【跑路公告】奈云已于 2026 年 6 月确诊彻底跑路失联，节点全灭，网站仅供存档警示，请绝对不要尝试充值购买！"
+  },
+  "yinyun": {
+    "summary": "【高危预警】与已跑路的奈云为同一运营主体，官网及支付通道严重异常，请注意避雷！",
+    "coupon": { "code": null, "note": "无（高危预警，切勿充值）" },
+    "price": {
+      "summary": "⚠️ 高危避雷（历史¥25.00/月）",
+      "entryMonthly": null,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "历史基础套餐", "priceText": "¥25.00/月（历史价格）", "traffic": "150GB/月", "notes": "⚠️ 与奈云同主体，高危预警，请避雷" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "⚠️ 高危避雷（历史150GB/月）",
+    "routes": "⚠️ 高危预警（官网及支付通道异常）",
+    "clients": null,
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": [],
+    "riskStatus": "high_risk",
+    "riskNotice": "【高危预警】隐云与已跑路的奈云为同一运营主体，官网及支付通道严重异常，本站已拦截外链入口，请切勿充值！"
+  },
+  "shanhai": {
+    "summary": "极低预算翻墙首选，全专线架构，月付低至 ¥6 提供 45GB 流量，并配备按量付费（不限时间）套餐。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥6.00起；含¥45/100GB不限时包",
+      "entryMonthly": 6,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "迷你入门版", "priceText": "¥6.00/月", "traffic": "45GB/月", "notes": "专线线路，极致低预算入门与备用" },
+        { "name": "标准月付版", "priceText": "¥12.00/月", "traffic": "120GB/月", "notes": "晚高峰流畅，解锁主流AI与视频平台" },
+        { "name": "旗舰月付版", "priceText": "¥24.00/月", "traffic": "300GB/月", "notes": "大流量高性价比，专属TG群支持" },
+        { "name": "不限时流量包", "priceText": "¥45.00", "traffic": "100GB", "notes": "按量付费永久有效，备用防失联良药" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "45GB–300GB/月 + 100GB不限时包",
+    "routes": "全专线架构",
+    "clients": null,
+    "unlock": { "summary": "主流 AI 与视频平台", "services": ["主流AI", "视频平台"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["山海"]
+  },
+  "lizione": {
+    "summary": "纯正 BGP 专线直达，针对流媒体解锁线路进行专门配置，多端配置傻瓜式一键导入。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥10.00起",
+      "entryMonthly": 10,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "入门月付版", "priceText": "¥10.00/月", "traffic": "100GB/月", "notes": "纯正BGP专线直达，多端傻瓜式导入" },
+        { "name": "标准月付版", "priceText": "¥19.00/月", "traffic": "220GB/月", "notes": "流媒体针对性解锁配置，晚高峰稳定" },
+        { "name": "旗舰月付版", "priceText": "¥36.00/月", "traffic": "480GB/月", "notes": "高速大带宽，适合4K流媒体与AI使用" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–480GB/月",
+    "routes": "纯正 BGP 专线直达",
+    "clients": ["多端配置傻瓜式一键导入"],
+    "unlock": { "summary": "流媒体专门配置解锁 / AI 使用", "services": ["流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["LiZione"]
+  },
+  "doraemon": {
+    "summary": "IEPL 内网专线设计，特别针对海外游戏联机代理进行低延迟优化，同时兼顾流媒体与 AI 解锁。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥10.00起；含200GB不限时包",
+      "entryMonthly": 10,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量入门版", "priceText": "¥10.00/月", "traffic": "100GB/月", "notes": "IEPL内网专线，游戏低延迟优化" },
+        { "name": "标准月付版", "priceText": "¥19.00/月", "traffic": "220GB/月", "notes": "联机加速+流媒体全解锁，晚高峰稳健" },
+        { "name": "旗舰月付版", "priceText": "¥36.00/月", "traffic": "500GB/月", "notes": "高速专线通道，游戏玩家与主力首选" },
+        { "name": "不限时流量包", "priceText": "¥88.00", "traffic": "200GB", "notes": "一次性流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 200GB不限时包",
+    "routes": "IEPL 内网专线（海外游戏低延迟优化）",
+    "clients": null,
+    "unlock": { "summary": "流媒体全解锁 / AI / 海外游戏联机", "services": ["流媒体", "AI", "海外游戏联机"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "dageyun": {
+    "summary": "老牌 IEPL/IPLC 专线机场，提供免费/低价试用体验及傻瓜化自研定制客户端，免去任何 Clash 复杂配置。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "含免费/低价试用；月付¥19.90起",
+      "entryMonthly": 19.9,
+      "entryYearly": null,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "试用体验包", "priceText": "免费/低价试用", "traffic": "限量体验", "notes": "新用户购前体验定制客户端与线路" },
+        { "name": "基础月付版", "priceText": "¥19.90/月", "traffic": "100GB/月", "notes": "老牌IEPL/IPLC专线，自研傻瓜客户端" },
+        { "name": "进阶月付版", "priceText": "¥35.00/月", "traffic": "220GB/月", "notes": "免去复杂配置一键连接，晚高峰满速" },
+        { "name": "旗舰月付版", "priceText": "¥68.00/月", "traffic": "500GB/月", "notes": "高速稳定专线，配备专属TG社群售后" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月（含试用包）",
+    "routes": "老牌 IEPL/IPLC 专线",
+    "clients": ["傻瓜化自研定制客户端"],
+    "unlock": null,
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "longmaoyun": {
+    "summary": "高速 IEPL 物理专线，提供大额一次性流量包和超值年付，支持多终端同步完美运行。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥15.00起；含300GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "150GB/月", "notes": "高速IEPL物理专线，多终端同步运行" },
+        { "name": "进阶月付版", "priceText": "¥30.00/月", "traffic": "320GB/月", "notes": "全平台流媒体与AI解锁，晚高峰流畅" },
+        { "name": "旗舰月付版", "priceText": "¥58.00/月", "traffic": "700GB/月", "notes": "大流量高速通道，主力办公与4K影音" },
+        { "name": "大额不限时包", "priceText": "¥128.00", "traffic": "300GB", "notes": "一次性大额流量，永久有效" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "150GB–700GB/月 + 300GB不限时包",
+    "routes": "高速 IEPL 物理专线",
+    "clients": null,
+    "unlock": { "summary": "全平台流媒体与 AI 解锁", "services": ["全平台流媒体", "AI服务"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "feiniao": {
+    "summary": "IEPL 物理全专线过境，具备大带宽突发吞吐能力，晚高峰 4K 播放无缝平滑。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥15.00起；含180GB不限时包",
+      "entryMonthly": 15,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "基础月付版", "priceText": "¥15.00/月", "traffic": "100GB/月", "notes": "IEPL物理全专线过境，大带宽突发吞吐" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "220GB/月", "notes": "晚高峰4K播放无缝平滑，解锁主流AI" },
+        { "name": "旗舰月付版", "priceText": "¥55.00/月", "traffic": "500GB/月", "notes": "顶级专线稳定性，配备专属TG群" },
+        { "name": "不限时流量包", "priceText": "¥99.00", "traffic": "180GB", "notes": "永久有效，不过期" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "100GB–500GB/月 + 180GB不限时包",
+    "routes": "IEPL 物理全专线过境",
+    "clients": null,
+    "unlock": { "summary": "主流 AI / 4K 流畅播放", "services": ["主流AI", "4K流媒体"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["飞鸟机场"]
+  },
+  "qingyunti": {
+    "summary": "轻度低价 IPLC 专线与直连优化，傻瓜式快速配置一键导入，最划算包月仅 ¥8，学生科研必备。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "月付¥8.00起；含150GB不限时包",
+      "entryMonthly": 8,
+      "entryYearly": null,
+      "hasPayAsYouGo": true,
+      "plans": [
+        { "name": "轻量入门版", "priceText": "¥8.00/月", "traffic": "60GB/月", "notes": "IPLC专线/直连优化，学生科研必备" },
+        { "name": "标准月付版", "priceText": "¥15.00/月", "traffic": "150GB/月", "notes": "傻瓜式快速配置一键导入，稳定流畅" },
+        { "name": "进阶月付版", "priceText": "¥28.00/月", "traffic": "320GB/月", "notes": "解锁ChatGPT/Netflix，晚高峰低延迟" },
+        { "name": "不限时流量包", "priceText": "¥68.00", "traffic": "150GB", "notes": "永久有效，备用首选" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "60GB–320GB/月 + 150GB不限时包",
+    "routes": "IPLC 专线与直连优化",
+    "clients": ["傻瓜式快速配置一键导入"],
+    "unlock": { "summary": "ChatGPT / Netflix", "services": ["ChatGPT", "Netflix"] },
+    "ipType": null,
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": []
+  },
+  "huayun": {
+    "summary": "行业旗舰金牌 IEPL 专线，顶级线路质量与售后口碑，专为高标准商业办公、外贸企业设计。",
+    "coupon": { "code": null, "note": "无" },
+    "price": {
+      "summary": "¥128/年起；月付¥39.00起",
+      "entryMonthly": 39,
+      "entryYearly": 128,
+      "hasPayAsYouGo": false,
+      "plans": [
+        { "name": "轻量年付版", "priceText": "¥128.00/年（折合¥10.6/月）", "traffic": "20GB/月", "notes": "行业旗舰金牌IEPL专线，轻度备用与办公" },
+        { "name": "基础月付版", "priceText": "¥39.00/月", "traffic": "150GB/月", "notes": "顶级线路质量，高标准商业办公首选" },
+        { "name": "进阶月付版", "priceText": "¥69.00/月", "traffic": "300GB/月", "notes": "晚高峰零丢包，全平台原生IP解锁" },
+        { "name": "旗舰月付版", "priceText": "¥129.00/月", "traffic": "600GB/月", "notes": "旗舰级带宽保障，外贸团队与重度用户" }
+      ]
+    },
+    "protocols": null,
+    "traffic": "20GB–600GB/月",
+    "routes": "旗舰金牌 IEPL 专线",
+    "clients": null,
+    "unlock": { "summary": "全平台原生 IP 解锁", "services": ["全平台原生IP解锁"] },
+    "ipType": "原生 IP",
+    "refundPolicy": null,
+    "deviceLimit": null,
+    "aliases": ["FlowerCloud"]
+  }
+}

@@ -28,7 +28,7 @@ const SLUG_MAP = {
   '飞鸟': 'feiniao', '秒秒云': 'miaomiaoyun', '极速cloud': 'jisucloud',
   '边界云加速器': 'bianjieyun', '边界云': 'bianjieyun', '可达加速器': 'keda',
   '光速云': 'guangsuyun', 'Edge-X': 'edge-x', 'edge-x': 'edge-x', '寰宇云': 'huanyuyun',
-  '星岛梦': 'xingdaomeng', '快狸': 'kuaili',
+  '星岛梦': 'xingdaomeng', '快狸': 'kuaili', '拼好连 (Runway Cloud)': 'pinhaolian', '拼好连': 'pinhaolian',
 };
 
 async function probeUrl(url) {

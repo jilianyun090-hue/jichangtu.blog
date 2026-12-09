@@ -38,6 +38,19 @@
     "unlock": { "type": ["object", "null"] },
     "ipType": { "type": ["string", "null"] },
     "refundPolicy": { "type": ["string", "null"] },
+    "summary": { "type": ["string", "null"] },
+    "coupon": {
+      "type": ["object", "null"],
+      "properties": {
+        "code": { "type": ["string", "null"] },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "deviceLimit": { "type": ["string", "null"] },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "riskStatus": { "type": "string", "enum": ["normal", "defunct", "high_risk"] },
+    "riskNotice": { "type": ["string", "null"] },
+    "infoStatus": { "type": "string", "enum": ["submitted", "pending"] },
     "logo": {
       "type": ["object", "null"],
       "required": ["localPath", "sourceUrl", "authStatus"],

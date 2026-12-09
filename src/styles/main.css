@@ -189,6 +189,9 @@
   .table-toolbar input[type="search"], .table-toolbar select { min-block-size: 38px; max-inline-size: 100%; padding: 0.35rem 0.65rem; border: 1px solid var(--ink); background: var(--paper); }
   .table-wrapper { overflow: auto; max-inline-size: 100%; border: 1.5px solid var(--ink); background: var(--paper); container-type: inline-size; }
   .data-table { inline-size: 100%; min-inline-size: 740px; border-collapse: separate; border-spacing: 0; font-size: 0.9rem; }
+  .data-table--compact { min-inline-size: 520px; font-size: 0.88rem; }
+  .risk-banner { border: 2px solid var(--vermilion-ink); border-inline-start-width: 6px; background: var(--sandstone); padding: 1rem 1.15rem; margin-block: 1rem; color: var(--ink); }
+  .coupon-pill { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.2rem 0.55rem; border: 1.5px dashed var(--vermilion-ink); background: var(--paper); font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; color: var(--vermilion-ink); }
   .data-table caption { text-align: start; padding: 0.75rem 1rem; font-weight: 700; background: var(--sandstone); border-block-end: var(--border-ink); }
   .data-table thead th { position: sticky; inset-block-start: 0; z-index: 2; background: var(--sandstone); text-align: start; font-weight: 700; border-block-end: var(--border-ink); padding: 0.65rem 0.75rem; white-space: nowrap; }
   .data-table thead th:has(> button) { padding: 0; }

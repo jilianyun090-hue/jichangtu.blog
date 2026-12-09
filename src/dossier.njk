@@ -7,8 +7,8 @@ pagination:
 permalink: "/dossier/{{ provider.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ provider.name }}怎么样？官网安全核验与购买避坑档案 [{{ provider.dossierCode }}]"
-  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026最新核验档案：公开记录{{ provider.name }}官网注册链接HTTPS安全状态、合作席位披露、未知参数待核验清单及Clash/小火箭使用指南。"
+  title: "{{ provider.name }}怎么样？套餐价格、优惠码与安全核验档案 [{{ provider.dossierCode }}]"
+  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}简介特点、优惠码、完整套餐价格表与Clash/小火箭使用指南。"
 ---
 {% block extraHead %}
 <script type="application/ld+json">
@@ -17,7 +17,7 @@ eleventyComputed:
   "@graph": [
     {
       "@type": "WebPage",
-      "name": {{ (provider.name ~ " 怎么样？官网核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
+      "name": {{ (provider.name ~ " 怎么样？套餐价格与安全核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
       "url": "{{ site.url }}/dossier/{{ provider.slug }}/",
       "inLanguage": "zh-CN",
       "dateModified": "{{ site.updatedAt }}",
@@ -30,7 +30,7 @@ eleventyComputed:
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
-        { "@type": "ListItem", "position": 2, "name": "56家机场排行榜", "item": "{{ site.url }}/select/directory/" },
+        { "@type": "ListItem", "position": 2, "name": "全量机场排行榜", "item": "{{ site.url }}/select/directory/" },
         { "@type": "ListItem", "position": 3, "name": {{ provider.name | jsonString | safe }}, "item": "{{ site.url }}/dossier/{{ provider.slug }}/" }
       ]
     },
@@ -42,15 +42,15 @@ eleventyComputed:
           "name": {{ (provider.name ~ " 官网注册链接安全吗？") | jsonString | safe }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ (("截至 2026-12-08，" ~ provider.name ~ " 档案入口 " ~ provider.probeHost ~ " 已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击核验入口访问。") if provider.publishLink else ("截至 2026-12-08，" ~ provider.name ~ " 注册链接因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。")) | jsonString | safe }}
+            "text": {{ ((provider.riskNotice) if provider.riskStatus != "normal" else (("截至 2026-12-09，" ~ provider.name ~ " 档案入口 " ~ provider.probeHost ~ " 已通过 HTTPS 加密、非裸 IP 与无跨域名跳转核验（HTTP " ~ provider.probeHttpStatus ~ "），可从本页点击核验入口访问。") if provider.publishLink else ("截至 2026-12-09，" ~ provider.name ~ " 注册链接因存在安全或归属待确认项（" ~ (provider.manualQueueReasons | join("；")) ~ "），当前已进入人工复核队列，暂不开放直接外链。"))) | jsonString | safe }}
           }
         },
         {
           "@type": "Question",
-          "name": {{ (provider.name ~ " 有月付价格表和测速跑分吗？") | jsonString | safe }},
+          "name": {{ (provider.name ~ " 有月付价格表和优惠码吗？") | jsonString | safe }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ ("目前本站尚未完成 " ~ provider.name ~ " 的真实账号采购与多运营商连续测速，因此价格、流量配额、专线情况及解锁状态在档案中严格留白为“待核验”，不搬运未核实宣传语。") | jsonString | safe }}
+            "text": {{ ((provider.name ~ " 当前已收录套餐报价：" ~ provider.price.summary ~ "。" ~ (("优惠码：" ~ provider.coupon.code ~ "（" ~ provider.coupon.note ~ "）。") if (provider.coupon and provider.coupon.code) else "目前无额外优惠码。") ~ "具体晚高峰多运营商独立实测跑分仍待后续采购验证。") if provider.price else ("目前本站尚未完成 " ~ provider.name ~ " 的套餐采集与多运营商连续测速，价格、流量配额、专线情况及解锁状态在档案中保持“待核验”。")) | jsonString | safe }}
           }
         }
       ]
@@ -62,8 +62,17 @@ eleventyComputed:
 
 <article class="container section-band">
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
-    <a href="/">机场严选首页</a> / <a href="/select/directory/">56家机场目录</a> / <span>{{ provider.dossierCode }} {{ provider.name }}</span>
+    <a href="/">机场严选首页</a> / <a href="/select/directory/">{{ providers.length }}家机场目录</a> / <span>{{ provider.dossierCode }} {{ provider.name }}</span>
   </nav>
+
+  {% if provider.riskStatus != 'normal' and provider.riskNotice %}
+  <div class="risk-banner" role="alert">
+    <p class="mono" style="font-size:0.82rem;font-weight:700;color:var(--vermilion-ink);margin-block-end:0.35rem;">
+      {% if provider.riskStatus == 'defunct' %}⚠️ 跑路失联预警 · 切勿购买{% else %}⚠️ 高危风险预警 · 请注意避雷{% endif %}
+    </p>
+    <p style="font-size:0.98rem;font-weight:700;">{{ provider.riskNotice }}</p>
+  </div>
+  {% endif %}
 
   <header class="grid-12 pb-2" style="padding-block-end:1.5rem;border-block-end:var(--border-ink);align-items:center;">
     <div class="col-span-8">
@@ -80,22 +89,34 @@ eleventyComputed:
         <span class="provider-monogram" aria-hidden="true">{{ provider.name | initials }}</span>
         {% endif %}
         <div>
-          <p class="section-kicker">{{ provider.dossierCode }} · 收录顺位 #{{ provider.displayOrder | padOrder }}</p>
-          <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.6rem);margin:0;">{{ provider.name }} 怎么样？核验档案与使用指南</h1>
+          <p class="section-kicker">{{ provider.dossierCode }} · 收录顺位 #{{ provider.displayOrder | padOrder }}{% if provider.aliases and provider.aliases.length > 0 %} · 别名：{{ provider.aliases | join(' / ') }}{% endif %}</p>
+          <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.6rem);margin:0;">{{ provider.name }} 怎么样？套餐价格与核验档案</h1>
         </div>
       </div>
       <div class="flex-wrap-gap mt-1">
         {% if provider.placement == 'sponsored' %}
         <span class="badge badge--sponsored">合作推荐席位（固定前3席披露）</span>
         {% else %}
-        <span class="badge">56家目录固定顺位收录</span>
+        <span class="badge">{{ providers.length }}家目录固定顺位收录</span>
         {% endif %}
-        {% if provider.publishLink %}
+        {% if provider.riskStatus == 'defunct' %}
+        <span class="badge badge--manual">⚠️ 已确认跑路失联 · 禁止外链</span>
+        {% elif provider.riskStatus == 'high_risk' %}
+        <span class="badge badge--manual">⚠️ 高危预警 · 已拦截外链</span>
+        {% elif provider.publishLink %}
         <span class="badge badge--verified">官网 HTTPS/跳转已核验 (HTTP {{ provider.probeHttpStatus }})</span>
         {% else %}
         <span class="badge badge--manual">进入人工复核队列（暂不开放外链）</span>
         {% endif %}
+        {% if provider.coupon and provider.coupon.code %}
+        <span class="coupon-pill">优惠码：{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}</span>
+        {% endif %}
       </div>
+      {% if provider.summary %}
+      <p class="mt-2" style="font-size:0.96rem;color:var(--ink);max-inline-size:66ch;">
+        <strong>简介与特点：</strong>{{ provider.summary }}
+      </p>
+      {% endif %}
     </div>
 
     <div class="col-span-4 editorial-box editorial-box--tint">
@@ -104,39 +125,89 @@ eleventyComputed:
       <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
         入口域名 <code class="mono">{{ provider.probeHost }}</code> 已通过 HTTPS 加密、非裸 IP 及无跨域名异常跳转核验。
       </p>
+      {% if provider.coupon and provider.coupon.code %}
+      <p style="font-size:0.86rem;margin-block-end:0.75rem;">
+        下单可用优惠码：<span class="coupon-pill">{{ provider.coupon.code }}</span>{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}
+      </p>
+      {% elif provider.coupon and provider.coupon.note and provider.coupon.note != '无' %}
+      <p style="font-size:0.84rem;color:var(--muted-ink);margin-block-end:0.75rem;">
+        折扣说明：{{ provider.coupon.note }}
+      </p>
+      {% endif %}
       <a href="{{ provider.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--primary" style="inline-size:100%;">
         直达 {{ provider.name }} 官网注册 ↗
       </a>
       <p class="mono mt-1" style="font-size:0.72rem;color:var(--muted-ink);">注：链接含推广追踪参数（rel="sponsored nofollow noopener"）</p>
       {% else %}
       <p style="font-size:0.86rem;color:var(--vermilion-ink);font-weight:700;margin-block-end:0.45rem;">
-        当前暂不对外发布点击链接
+        {% if provider.riskStatus != 'normal' %}⚠️ 已拦截：高风险/跑路条目不开放外链{% else %}当前暂不对外发布点击链接{% endif %}
       </p>
       <p style="font-size:0.84rem;color:var(--muted-ink);">
-        拦截原因：{{ provider.manualQueueReasons | join('；') }}。按机场严选安全规则，须人工完成域名归属与证书复核后方可开放。
+        拦截原因：{{ provider.manualQueueReasons | join('；') }}。{% if provider.riskStatus == 'normal' %}按机场严选安全规则，须人工完成域名归属与证书复核后方可开放。{% else %}本档案仅作历史存档与防坑警示，切勿充值。{% endif %}
       </p>
       {% endif %}
     </div>
   </header>
+
+  {% if provider.price and provider.price.plans and provider.price.plans.length > 0 %}
+  <section class="mt-3" aria-labelledby="plans-heading">
+    <div class="section-head" style="margin-block-end:1rem;">
+      <div>
+        <p class="section-kicker">PLANS &amp; PRICING · 套餐详情</p>
+        <h2 id="plans-heading" class="serif-heading" style="font-size:1.3rem;">{{ provider.name }}{% if provider.riskStatus != 'normal' %} 历史收录价格参考{% else %} 完整套餐价格表{% endif %}</h2>
+      </div>
+      {% if provider.coupon and provider.coupon.code %}
+      <span class="coupon-pill">优惠码：{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}</span>
+      {% endif %}
+    </div>
+    <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="plans-heading">
+      <table class="data-table data-table--compact">
+        <thead>
+          <tr>
+            <th scope="col">套餐名称</th>
+            <th scope="col">{% if provider.riskStatus != 'normal' %}历史价格{% else %}价格{% endif %}</th>
+            <th scope="col">流量</th>
+            <th scope="col">{% if provider.riskStatus != 'normal' %}状态提示{% else %}特性与适用人群{% endif %}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for plan in provider.price.plans %}
+          <tr>
+            <th scope="row">{{ plan.name }}</th>
+            <td class="mono">{{ plan.priceText }}</td>
+            <td class="mono">{{ plan.traffic }}</td>
+            <td>{{ plan.notes }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="mono mt-1" style="font-size:0.78rem;color:var(--muted-ink);">
+      提示：套餐价格与流量配额整理自最新补全台账（2026-12-09），下单前请结合官网实时结算页面及 <a href="/lab/cost/">机场算价器</a> 核对每 GB 成本。
+    </p>
+  </section>
+  {% endif %}
 
   <div class="grid-12 mt-3">
     <!-- 事实清单 -->
     <section class="col-span-6 editorial-box">
       <h2 class="serif-heading mb-1" style="font-size:1.25rem;">参数核验与待确认清单</h2>
       <p style="font-size:0.86rem;color:var(--muted-ink);margin-block-end:0.75rem;">
-        未经真实购买测速或官网证实的价格、节点与解锁信息一律保持 <code class="mono">待核验 (null)</code>，不抄袭未证实广告词。
+        已补全的简介、套餐与优惠码如实展示；尚未提交或未实测的参数保持 <code class="mono">待核验 (null)</code>，不凭空编造。
       </p>
       <dl class="spec-dl">
         <dt>档案编号</dt><dd>{{ provider.dossierCode }}</dd>
         <dt>目录展示顺位</dt><dd>#{{ provider.displayOrder | padOrder }} ({{ "合作推荐席位" if provider.placement == "sponsored" else "目录收录" }})</dd>
         <dt>入口主机名</dt><dd>{{ provider.probeHost }}</dd>
-        <dt>月付价格 / 套餐档位</dt><dd>待核验 (null)</dd>
-        <dt>月流量 / 节点倍率</dt><dd>待核验 (null)</dd>
-        <dt>支持协议 (SS/Trojan/VLESS)</dt><dd>待核验 (null)</dd>
-        <dt>线路架构 (IPLC/IEPL/中转)</dt><dd>待核验 (null)</dd>
-        <dt>ChatGPT / Netflix 解锁</dt><dd>待核验 (null)</dd>
-        <dt>出口 IP 类型</dt><dd>待核验 (null)</dd>
-        <dt>退款规则</dt><dd>待核验 (null)</dd>
+        <dt>套餐起步 / 档位</dt><dd>{{ provider.price.summary if provider.price else "待核验 (null)" }}</dd>
+        <dt>优惠码 / 折扣</dt><dd>{% if provider.coupon and provider.coupon.code %}{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}{% elif provider.coupon and provider.coupon.note %}{{ provider.coupon.note }}{% else %}待核验 (null){% endif %}</dd>
+        <dt>月流量 / 流量规格</dt><dd>{{ provider.traffic or "待核验 (null)" }}</dd>
+        <dt>同时在线设备数</dt><dd>{{ provider.deviceLimit or "待核验 (null)" }}</dd>
+        <dt>支持协议 (SS/Trojan/VLESS)</dt><dd>{{ (provider.protocols | join(" / ")) if provider.protocols else "待核验 (null)" }}</dd>
+        <dt>线路架构 (IPLC/IEPL/中转)</dt><dd>{{ provider.routes or "待核验 (null)" }}</dd>
+        <dt>ChatGPT / 流媒体解锁</dt><dd>{{ provider.unlock.summary if provider.unlock else "待核验 (null)" }}</dd>
+        <dt>出口 IP 类型</dt><dd>{{ provider.ipType or "待核验 (null)" }}</dd>
+        <dt>退款规则</dt><dd>{{ provider.refundPolicy or "待核验 (null)" }}</dd>
       </dl>
     </section>
 

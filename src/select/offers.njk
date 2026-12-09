@@ -1,15 +1,43 @@
 ---
 layout: layouts/base.njk
-title: 机场优惠码、免费试用与一元试用机场防坑指南
-description: 机场折扣码、一元试用与免费试用怎么测试才不被坑？附付款前晚高峰5项实测清单。
+title: 机场优惠码汇总、免费试用与一元试用机场防坑指南
+description: 汇总极连云、光年梯、快狸、速界、云界线、云图、可信云、99吧、Edge-X 等可用机场优惠码与试用套餐，附付款前晚高峰5项实测清单。
 permalink: /select/offers/index.html
 ---
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · 优惠码与低价试用</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">机场优惠码、免费试用与一元试用防坑指南</h1>
+  <p class="section-kicker">01 机场推荐 · 优惠码汇总与低价试用</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">机场优惠码汇总与免费/一元试用防坑指南</h1>
   <p class="hero-lead reading-measure">
-    目前本站尚未从各服务商后台核实实时有效的限时折扣码，<strong>不搬运失效优惠码或虚构“免费送半年”噱头</strong>。但当你拿到任何机场的优惠码或一元试用资格时，按下表测试 15 分钟就能避开绝大多数雷区。
+    下方汇总当前目录中<strong>已提交优惠码</strong>的机场（下单前请在官网结算页核实是“首单折扣”还是“循环折扣”）；当你拿到任何机场优惠码或试用资格时，配合下方的晚高峰 5 项测试清单可避开绝大多数雷区。
   </p>
+
+  <div class="table-wrapper mt-2 mb-3" tabindex="0" role="region" aria-labelledby="coupon-list-cap">
+    <table class="data-table data-table--compact">
+      <caption id="coupon-list-cap">已收录优惠码机场汇总表（按目录顺位排列）</caption>
+      <thead>
+        <tr>
+          <th scope="col">顺位与品牌</th>
+          <th scope="col">优惠码</th>
+          <th scope="col">折扣说明</th>
+          <th scope="col">起步报价</th>
+          <th scope="col">档案详情</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in providers %}
+        {% if p.coupon and p.coupon.code %}
+        <tr>
+          <th scope="row">#{{ p.displayOrder | padOrder }} {{ p.name }}</th>
+          <td><span class="coupon-pill">{{ p.coupon.code }}</span></td>
+          <td>{{ p.coupon.note or "结账时输入" }}</td>
+          <td class="mono">{{ p.price.summary if p.price else "待核验" }}</td>
+          <td><a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看套餐与档案</a></td>
+        </tr>
+        {% endif %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
 
   <div class="table-wrapper mt-2" tabindex="0" role="region" aria-labelledby="trial-checklist-cap">
     <table class="data-table">
@@ -35,7 +63,7 @@ permalink: /select/offers/index.html
         <tr>
           <th scope="row">看清优惠码续费规则</th>
           <td>核对折扣是“循环永久折扣”还是“仅首月折扣”</td>
-          <td>很多“五折优惠码”第二个月续费就会恢复原价</td>
+          <td>很多“八折优惠码”第二个月续费就会恢复原价</td>
         </tr>
         <tr>
           <th scope="row">检查节点倍率与设备数</th>

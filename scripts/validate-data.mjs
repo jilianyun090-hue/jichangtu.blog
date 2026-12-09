@@ -12,12 +12,14 @@ async function main() {
   const providers = JSON.parse(await fs.readFile(path.join(ROOT, 'src', '_data', 'providers.json'), 'utf8'));
   const clinic = JSON.parse(await fs.readFile(path.join(ROOT, 'src', '_data', 'clinic.json'), 'utf8'));
 
+  const rawProviders = JSON.parse(await fs.readFile(path.join(ROOT, 'sources', 'providers.raw.json'), 'utf8'));
+
   const ajv = new Ajv2020({ allErrors: true });
   addFormats(ajv);
   const validate = ajv.compile(schema);
 
-  if (!Array.isArray(providers) || providers.length !== 56) {
-    throw new Error(`Expected 56 providers, got ${providers?.length}`);
+  if (!Array.isArray(providers) || providers.length !== rawProviders.length || providers.length !== 57) {
+    throw new Error(`Expected 57 providers matching raw source, got ${providers?.length}`);
   }
 
   for (const p of providers) {
@@ -35,15 +37,20 @@ async function main() {
     }
   }
 
-  const expectedTop3 = [
+  const expectedTop8 = [
     { order: 1, name: '极连云', placement: 'sponsored' },
     { order: 2, name: '光年梯', placement: 'sponsored' },
     { order: 3, name: '快狸', placement: 'sponsored' },
+    { order: 4, name: '大佬云', placement: 'directory' },
+    { order: 5, name: '速界', placement: 'directory' },
+    { order: 6, name: '瞬云', placement: 'directory' },
+    { order: 7, name: '环球梯', placement: 'directory' },
+    { order: 8, name: '神行加速', placement: 'directory' },
   ];
-  for (const exp of expectedTop3) {
+  for (const exp of expectedTop8) {
     const actual = providers[exp.order - 1];
     if (actual.displayOrder !== exp.order || actual.name !== exp.name || actual.placement !== exp.placement) {
-      throw new Error(`Top 3 mismatch at #${exp.order}: got ${JSON.stringify(actual)}`);
+      throw new Error(`Top 8 mismatch at #${exp.order}: got ${JSON.stringify(actual)}`);
     }
   }
 

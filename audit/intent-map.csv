@@ -1,35 +1,35 @@
 sourceType,index,rawText,intent,canonicalUrl,targetTitle,cluster,rawStatus
-keyword,1,机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
-keyword,2,机场推荐 2026,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
-keyword,3,2026 机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
-keyword,4,稳定机场推荐,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
+keyword,1,机场推荐,核心选购,/,机场严选首页（2026-2027机场推荐与排行榜）,home,unique
+keyword,2,机场推荐 2026-2027,核心选购,/,机场严选首页（2026-2027机场推荐与排行榜）,home,unique
+keyword,3,2026-2027 机场推荐,核心选购,/,机场严选首页（2026-2027机场推荐与排行榜）,home,unique
+keyword,4,稳定机场推荐,核心选购,/,机场严选首页（2026-2027机场推荐与排行榜）,home,unique
 keyword,5,便宜机场推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
 keyword,6,专线机场推荐,核心选购,/select/,选购中心（专线与目录总览）,select-hub,unique
-keyword,7,高速机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,8,好用机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,9,靠谱机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,10,老牌机场推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,11,机场排行榜,核心选购,/,SIGNAL 信号志首页（2026网络消费决策中心）,home,unique
-keyword,12,机场天梯榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,13,2026 机场排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,14,2026 机场天梯榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,15,2026 最优质机场排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,16,2026 机场推荐排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,17,机场推荐知乎,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,18,机场推荐 GitHub,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,19,机场推荐 Reddit,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,7,高速机场推荐,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,8,好用机场推荐,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,9,靠谱机场推荐,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,10,老牌机场推荐,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,11,机场排行榜,核心选购,/,机场严选首页（2026-2027机场推荐与排行榜）,home,unique
+keyword,12,机场天梯榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,13,2026-2027 机场排行榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,14,2026-2027 机场天梯榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,15,2026-2027 最优质机场排行榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,16,2026-2027 机场推荐排行榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,17,机场推荐知乎,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,18,机场推荐 GitHub,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,19,机场推荐 Reddit,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
 keyword,20,梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
-keyword,21,2026 梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
-keyword,22,好用的梯子推荐,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,21,2026-2027 梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
+keyword,22,好用的梯子推荐,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
 keyword,23,稳定梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,24,便宜梯子推荐,预算与计费,/select/budget/,预算分级与成本折算模型,budget,unique
 keyword,25,手机梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,26,电脑梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,27,梯子软件推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,28,梯子工具推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
-keyword,29,梯子导航,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,30,梯子排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
-keyword,31,2026 梯子排行榜,目录检索,/select/directory/,56家核验状态全量目录表,directory,unique
+keyword,29,梯子导航,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,30,梯子排行榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
+keyword,31,2026-2027 梯子排行榜,目录检索,/select/directory/,57家机场排行榜与安全核验总表,directory,unique
 keyword,32,翻墙梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,33,科学上网梯子推荐,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
 keyword,34,魔法上网工具,选购中心,/select/,选购中心（工具分类与筛选决策）,select,unique
@@ -94,7 +94,7 @@ question,4,为什么很多人把机场叫做梯子？,问题诊所:基础概念�
 question,5,科学上网工具是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,6,魔法上网工具是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,7,机场推荐应该看哪些因素？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
-question,8,2026 年还有稳定机场推荐吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,8,2026-2027 年还有稳定机场推荐吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,9,新手怎么选择机场？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,10,机场适合新手使用吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,11,机场一般怎么使用？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
@@ -201,7 +201,7 @@ question,111,机场导航是什么？,问题诊所:基础概念与榜单辨伪,/
 question,112,梯子导航是什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,113,机场排行榜靠谱吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,114,机场天梯榜靠谱吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
-question,115,2026 机场天梯榜怎么排名？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,115,2026-2027 机场天梯榜怎么排名？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,116,机场推荐榜单应该看哪些维度？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,117,机场评测文章可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,118,机场推荐知乎可信吗？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
@@ -256,7 +256,7 @@ question,166,机场备用地址怎么保存？,问题诊所:连接故障与断�
 question,167,机场购买后如何开始使用？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
 question,168,机场使用过程中需要注意什么？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,169,机场长期使用怎么降低风险？,问题诊所:套餐计费与流量风险,/clinic/billing-risk/,套餐计费与流量风险,billing-risk,unique
-question,170,机场推荐 2026 应该怎么更新？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,170,机场推荐 2026-2027 应该怎么更新？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,171,机场相关内容为什么需要经常更新？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,172,机场品牌词落地页应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
 question,173,机场替代推荐是什么意思？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
@@ -274,5 +274,5 @@ question,184,稳定机场推荐页面应该写哪些问题？,问题诊所:基�
 question,185,专线机场推荐页面应该写哪些问题？,问题诊所:线路架构、节点与速度诊断,/clinic/routes-speed/,线路架构、节点与速度诊断,routes-speed,unique
 question,186,Clash 机场推荐页面应该写哪些问题？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
 question,187,Shadowrocket 机场推荐页面应该写哪些问题？,问题诊所:客户端选型与配置,/clinic/clients/,客户端选型与配置,clients,unique
-question,188,2026 梯子推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
-question,189,2026 机场推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,188,2026-2027 梯子推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique
+question,189,2026-2027 机场推荐页面应该写哪些问题？,问题诊所:基础概念与榜单辨伪,/clinic/basics/,基础概念与榜单辨伪,basics,unique

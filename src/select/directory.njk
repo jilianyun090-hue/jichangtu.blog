@@ -1,12 +1,69 @@
 ---
 layout: layouts/base.njk
-title: 2026机场排行榜与57家机场大全目录（含套餐价格与安全核验）
-description: 汇总57家常用梯子与科学上网机场目录：前3席极连云、光年梯、快狸为合作推荐席位，4-8位固定为大佬云、速界、瞬云、环球梯、神行加速，标注套餐价格、优惠码、HTTPS安全状态与跑路预警。
+title: 机场排行榜 2026-2027：57家机场排名、套餐价格对比与官网安全核验总表 (12月更新)
+description: 2026-2027机场排行榜完整收录名单（57家）：第1-3合作主推位（极连云、光年梯、快狸）与4-8优先顺位明确标注，一张表看清47家月付入门价、年付价格、优惠码、IEPL/IPLC专线与HTTPS安全核验及跑路预警。
 permalink: /select/directory/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/select/directory/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-lead", "#dir-table-caption"]
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "2026-2027 中文机场服务商安全核验与套餐价格台账（57家）",
+      "description": "汇总57家机场的固定收录顺位、HTTPS官网核验状态、47家完整月付/年付套餐价格、优惠码、线路协议与跑路风险预警。",
+      "url": "{{ site.url }}/select/directory/",
+      "creator": { "@type": "Organization", "name": {{ site.name | jsonString | safe }} },
+      "dateModified": "{{ site.updatedAt }}",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "ItemList",
+      "name": "2026-2027 机场排行榜优先顺位前八席",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {% for p in providers | sliceArray(0, 8) %}
+        {
+          "@type": "ListItem",
+          "position": {{ p.displayOrder }},
+          "name": {{ p.name | jsonString | safe }},
+          "url": "{{ site.url }}/dossier/{{ p.slug }}/"
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场推荐指南", "item": "{{ site.url }}/select/" },
+        { "@type": "ListItem", "position": 3, "name": "57家机场排行榜目录", "item": "{{ site.url }}/select/directory/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · {{ providers.length }} 家机场大全与安全核验榜</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026 机场排行榜与 {{ providers.length }} 家机场官网目录</h1>
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/select/">01 机场推荐</a> / <span>57家机场排行榜总表</span>
+  </nav>
+  <p class="section-kicker">01 机场推荐 · {{ providers.length }} 家机场大全与安全核验榜 (12月更新)</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 机场排行榜与 {{ providers.length }} 家机场价格对比总表</h1>
   <p class="hero-lead reading-measure">
     本表第 01–03 位为合作推荐席位（极连云、光年梯、快狸），第 04–08 位为优先展示序列（大佬云、速界、瞬云、环球梯、神行加速），其余条目随机排序。目前已补全 47 家套餐价格、优惠码与简介特点，55 家正常服务商均已开放“官网注册”超链接；已确认跑路的「奈云」与高危「隐云」已拦截外链并标注警示。
   </p>

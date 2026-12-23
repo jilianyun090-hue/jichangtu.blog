@@ -1,12 +1,61 @@
 ---
 layout: layouts/base.njk
-title: 便宜机场推荐与按量计费攻略：月付、不限时流量包怎么买划算
-description: 便宜机场、低价学生党机场、按量计费与不限时流量包对比攻略：教你看穿节点倍率坑，用算价器算出真正的每 GB 成本。
+title: 便宜机场推荐 2026-2027：月付、按量不限时与高性价比梯子价格对比
+description: 2026-2027便宜机场、低价学生党机场、按量计费与不限时流量包对比攻略：教你看穿2x/3x节点倍率坑，用算价器算出真正的每 GB 单价成本。
 permalink: /select/budget/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/select/budget/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场推荐指南", "item": "{{ site.url }}/select/" },
+        { "@type": "ListItem", "position": 3, "name": "便宜机场与按量计费", "item": "{{ site.url }}/select/budget/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "便宜机场推荐买月付、按量不限时还是年付？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "首次试用新机场优先买月付或小额试用套餐以控制止损；轻度查资料或作为主力备用梯子适合买按量不限时流量包；在连续稳定使用数月前不建议盲目年付。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么低价机场套餐看起来便宜实际很贵？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "部分低价机场会在主力香港/日本/新加坡节点设置 2x 或 3x 流量倍率，使标称 200GB 套餐实际可用流量缩水一半甚至三分之二，购买前应按倍率折算每 GB 真实单价。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · 便宜机场与套餐计费</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">便宜机场推荐怎么选？月付、按量不限时还是年付？</h1>
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/select/">01 机场推荐</a> / <span>便宜机场与套餐计费</span>
+  </nav>
+  <p class="section-kicker">01 机场推荐 · 2026-2027 便宜机场与套餐计费</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 便宜机场推荐怎么选？月付、按量不限时还是年付？</h1>
   <p class="hero-lead reading-measure">
     搜“便宜机场推荐”“学生党机场”或“按量计费机场”时，最容易掉进“9块9包200G，结果主力节点全算3倍流量”的套路。选对计费方式比单纯找低价更省钱。
   </p>

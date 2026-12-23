@@ -1,14 +1,65 @@
 ---
 layout: layouts/base.njk
-title: 2026机场推荐怎么选？稳定、便宜与专线梯子选购指南
-description: 机场推荐核心攻略：教你看懂稳定机场、便宜梯子、IPLC/IEPL专线与按量计费的区别，避免年付跑路坑，附极连云、光年梯、快狸合作席位档案。
+title: 机场推荐 2026-2027 怎么选？稳定、便宜与 IEPL/IPLC 专线梯子选购清单
+description: 2026-2027好用梯子推荐与选机场四步法：从月付防跑路预算、HTTPS官网安全核验、IEPL/IPLC专线差异到ChatGPT/流媒体解锁，附极连云、光年梯、快狸合作推荐席位档案。
 permalink: /select/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "2026-2027 年如何挑选稳定靠谱的机场梯子（四步避坑法）",
+      "description": {{ description | jsonString | safe }},
+      "inLanguage": "zh-CN",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "算流量与设止损：优先月付或按量不限时",
+          "text": "查网页与 AI 工具每月 10–30GB 够用；看 4K 视频需 150GB+。首次购买新机场优先选月付或按量包，并核对节点倍率。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "核验官网入口 HTTPS 安全，避开仿冒与跑路站点",
+          "text": "核对官网 HTTPS 加密状态与无异常跳转，避开明文 HTTP、裸 IP 链接及已预警跑路品牌。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "按用途选线路与地区节点",
+          "text": "用 ChatGPT/Claude 选非香港节点（日/新/美）；看 4K 流媒体选低倍率高带宽中转或 IEPL 专线；终端开发需开启 TUN 模式。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "建立主力 + 备用双通道容灾",
+          "text": "70% 预算月付主力机场 + 30% 预算不同上游的按量不限时备用机场，遇故障 10 秒无缝切换。"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "2026-2027 机场选购指南", "item": "{{ site.url }}/select/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · 2026 选机场避坑总指南</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026 机场推荐怎么选才不踩坑？看懂这四件事就够了</h1>
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <span>01 机场推荐与选购指南</span>
+  </nav>
+  <p class="section-kicker">01 机场推荐 · 2026-2027 选机场避坑总指南</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 机场推荐怎么选才不踩坑？看懂这四件事就够了</h1>
   <p class="hero-lead reading-measure">
-    搜“2026 机场推荐”“稳定梯子推荐”或“科学上网工具”时，很多文章直接给你塞一个排行榜单，却不告诉你为什么便宜、为什么会跑路、怎么用才连得上 ChatGPT。这里把选购机场的核心逻辑讲透。
+    搜“2026-2027 机场推荐”“稳定梯子推荐”或“科学上网工具”时，很多文章直接给你塞一个排行榜单，却不告诉你为什么便宜、为什么会跑路、怎么用才连得上 ChatGPT。这里把选购机场的核心逻辑讲透。
   </p>
 
   <div class="grid-12 mt-2">

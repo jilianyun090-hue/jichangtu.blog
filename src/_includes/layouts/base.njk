@@ -20,18 +20,25 @@
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="{{ site.url }}/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }} — {{ site.tagline }}">
   {% if isArticle %}
   <meta property="article:published_time" content="{{ (updatedAt or site.updatedAt) | isoDate }}">
   <meta property="article:modified_time" content="{{ (updatedAt or site.updatedAt) | isoDate }}">
   <meta property="article:author" content="{{ author or site.author }}">
   {% endif %}
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ fullTitle }}">
   <meta name="twitter:description" content="{{ description or site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}/assets/og-cover.png">
 
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ site.url }}/sitemap.xml">
   <link rel="alternate" type="application/rss+xml" title="{{ site.name }} RSS" href="{{ site.url }}/feed.xml">
   <link rel="alternate" type="text/plain" title="{{ site.name }} LLMs Index" href="{{ site.url }}/llms.txt">
+  <link rel="alternate" type="text/plain" title="{{ site.name }} LLMs Full Corpus" href="{{ site.url }}/llms-full.txt">
   <link rel="stylesheet" href="/styles/main.css">
   {% if usePagefind %}
   <link rel="stylesheet" href="/pagefind/pagefind-ui.css">

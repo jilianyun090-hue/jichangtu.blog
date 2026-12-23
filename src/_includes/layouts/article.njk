@@ -28,6 +28,10 @@ ogType: article
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "{{ site.url }}{{ page.url }}"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-lead", ".article-prose h2", ".article-prose table"]
       }
     },
     {

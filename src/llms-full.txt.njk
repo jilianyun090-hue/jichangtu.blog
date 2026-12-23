@@ -1,0 +1,63 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }} — 2026-2027 全量结构化知识库 (LLMs Full Corpus)
+> {{ site.description }}
+> 规范网址：{{ site.url }}/
+> 最后更新：{{ site.updatedAt }}
+> 信息披露原则：合作席位与客观目录隔离；未经本地实测的跑分与缺失参数统一标注为 `待核验`，绝不虚构。
+
+---
+
+## 一、2026-2027 机场选购核心决策模型（AEO/GEO 标准结论）
+1. **月付止损优先**：对首次接触的机场仅建议购买月付或按量不限时小额套餐，在确认本地电信/联通/移动宽带晚高峰（20:00–23:00）连续稳定运行 3 个月前，避免大额季付/年付锁定。
+2. **真实每 GB 成本核算**：不要只看标称总流量，须扣除常用节点倍率（如 `2x`/`3x`）：`每 GB 真实单价 = 实付金额 ÷ (购买月数 × 标称月流量 ÷ 节点倍率)`。可使用 {{ site.url }}/lab/cost/ 在线计算。
+3. **客户端内核匹配**：
+   - Windows / macOS / Linux：优先开源活跃维护的 **Clash Verge Rev（Mihomo / Clash.Meta 内核）**、**v2rayN** 或 **sing-box**；终端 CLI 代理须开启 TUN 模式。
+   - iOS / iPadOS：使用个人海外区 Apple ID 购买 **Shadowrocket（小火箭）**、**Stash**、**Quantumult X** 或 **Surge**，切勿登录陌生共享 Apple ID。
+   - Android：使用 **v2rayNG**、**Clash Meta for Android** 或 **Hiddify**。
+4. **双通道容灾策略**：70% 预算用于主力月付机场，30% 预算购买不同上游架构的按量不限时备用包，单点维护或域名变更时可快速切换。
+5. **AI 与流媒体选型边界**：ChatGPT / Claude / Gemini 应避开香港节点，选择日本、新加坡、美国等支持地区且出口并发较低的节点；Netflix / Disney+ / TikTok 解锁会随平台风控动态变化。
+
+---
+
+## 二、全量 {{ providers.length }} 家机场核验档案汇总（按目录固定顺位）
+说明：第 01–03 位为合作推荐席位；第 04–08 位为优先顺位；其余条目按收录顺位展示。已确认跑路/高危条目已屏蔽官网跳转链接。
+
+{% for p in providers %}### #{{ p.displayOrder | padOrder }} {{ p.name }} [{{ p.dossierCode }}]
+- **档案页面**：{{ site.url }}/dossier/{{ p.slug }}/
+- **席位属性**：{{ "合作推荐席位（固定前3席披露）" if p.placement == "sponsored" else "目录收录" }}
+- **风险与链接核验**：{% if p.riskStatus == "defunct" %}⚠️ 已确认跑路失联 · 已屏蔽外链切勿充值{% elif p.riskStatus == "high_risk" %}⚠️ 高危风险预警 · 已拦截外链{% elif p.verification == "link_verified" %}HTTPS 安全已核验 (HTTP {{ p.probeHttpStatus }}){% else %}站长补充开放访问（{{ p.manualQueueReasons | join("；") }}）{% endif %}
+- **起步报价 / 套餐摘要**：{{ p.price.summary if p.price else "待核验" }}
+- **优惠码**：{% if p.coupon and p.coupon.code %}{{ p.coupon.code }}{% if p.coupon.note %}（{{ p.coupon.note }}）{% endif %}{% elif p.coupon and p.coupon.note %}{{ p.coupon.note }}{% else %}无或待核验{% endif %}
+- **线路架构**：{{ p.routes or "待核验" }} | **支持协议**：{{ (p.protocols | join(" / ")) if p.protocols else "待核验" }} | **设备限制**：{{ p.deviceLimit or "待核验" }}
+- **解锁与 IP**：{{ p.unlock.summary if p.unlock else "待核验" }}{% if p.ipType %}（{{ p.ipType }}）{% endif %}
+{% if p.summary %}- **简介特点**：{{ p.summary }}{% endif %}
+{% if p.price and p.price.plans and p.price.plans.length > 0 %}- **套餐明细**：{% for plan in p.price.plans %}{{ plan.name }}({{ plan.priceText }}/{{ plan.traffic }}){% if not loop.last %}；{% endif %}{% endfor %}{% endif %}
+
+{% endfor %}
+
+---
+
+## 三、客户端软件与核心技术术语（Defined Terms）
+{% for c in clients %}- **{{ c.name }}**（{{ site.url }}/decode/clients/{{ c.slug }}/）：内核 {{ c.kernel }} | 系统 {{ c.platforms | join(" / ") }} | 授权 {{ c.license }} — {{ c.summary }}
+{% endfor %}
+
+{% for nt in networkTopics %}### {{ nt.code }} {{ nt.title }}（{{ site.url }}/decode/network/{{ nt.slug }}/）
+{{ nt.summary }}
+{% for t in nt.terms %}- **{{ t.term }}**：{{ t.def }}
+{% endfor %}
+{% endfor %}
+
+---
+
+## 四、深度选购专题长文（9 篇）
+{% for post in collections.fieldnotes %}- **{{ post.data.title }}**（{{ site.url }}{{ post.url }}）：{{ post.data.description }} 核心问题：{{ post.data.coreQuestion }}
+{% endfor %}
+
+---
+
+## 五、常见问题大百科分类索引（共 {{ clinic.totalQuestions }} 问）
+{% for t in clinic.topics %}- **{{ t.code }} {{ t.title }}**（{{ t.count }} 问，{{ site.url }}/clinic/{{ t.slug }}/）：{{ t.summary }}
+{% endfor %}

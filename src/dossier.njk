@@ -7,8 +7,8 @@ pagination:
 permalink: "/dossier/{{ provider.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ provider.name }}怎么样？套餐价格、优惠码与安全核验档案 [{{ provider.dossierCode }}]"
-  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}简介特点、优惠码、完整套餐价格表与Clash/小火箭使用指南。"
+  title: "{{ provider.name }}怎么样？2026-2027套餐价格、优惠码与官网安全核验 [{{ provider.dossierCode }}]"
+  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026-2027最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}月付/年付套餐价格对比、优惠码、线路协议与Clash/小火箭使用指南。"
 ---
 {% block extraHead %}
 <script type="application/ld+json">
@@ -17,10 +17,14 @@ eleventyComputed:
   "@graph": [
     {
       "@type": "WebPage",
-      "name": {{ (provider.name ~ " 怎么样？套餐价格与安全核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
+      "name": {{ (provider.name ~ " 怎么样？2026-2027 套餐价格与安全核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
       "url": "{{ site.url }}/dossier/{{ provider.slug }}/",
       "inLanguage": "zh-CN",
       "dateModified": "{{ site.updatedAt }}",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-headline", ".aeo-summary"]
+      },
       "about": {
         "@type": "Brand",
         "name": {{ provider.name | jsonString | safe }}
@@ -30,7 +34,7 @@ eleventyComputed:
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
-        { "@type": "ListItem", "position": 2, "name": "全量机场排行榜", "item": "{{ site.url }}/select/directory/" },
+        { "@type": "ListItem", "position": 2, "name": "2026-2027 机场排行榜", "item": "{{ site.url }}/select/directory/" },
         { "@type": "ListItem", "position": 3, "name": {{ provider.name | jsonString | safe }}, "item": "{{ site.url }}/dossier/{{ provider.slug }}/" }
       ]
     },
@@ -51,6 +55,14 @@ eleventyComputed:
           "acceptedAnswer": {
             "@type": "Answer",
             "text": {{ ((provider.name ~ " 当前已收录套餐报价：" ~ provider.price.summary ~ "。" ~ (("优惠码：" ~ provider.coupon.code ~ "（" ~ provider.coupon.note ~ "）。") if (provider.coupon and provider.coupon.code) else "目前无额外优惠码。") ~ "具体晚高峰多运营商独立实测跑分仍待后续采购验证。") if provider.price else ("目前本站尚未完成 " ~ provider.name ~ " 的套餐采集与多运营商连续测速，价格、流量配额、专线情况及解锁状态在档案中保持“待核验”。")) | jsonString | safe }}
+          }
+        },
+        {
+          "@type": "Question",
+          "name": {{ (provider.name ~ " 支持哪些线路协议与客户端？") | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ (("已收录线路架构：" ~ (provider.routes or "待核验") ~ "；支持协议：" ~ ((provider.protocols | join(" / ")) if provider.protocols else "待核验") ~ "；设备数限制：" ~ (provider.deviceLimit or "待核验") ~ "。建议搭配 Clash Verge Rev、Shadowrocket 小火箭或 v2rayN/NG 导入订阅。") ) | jsonString | safe }}
           }
         }
       ]
@@ -113,7 +125,7 @@ eleventyComputed:
         {% endif %}
       </div>
       {% if provider.summary %}
-      <p class="mt-2" style="font-size:0.96rem;color:var(--ink);max-inline-size:66ch;">
+      <p class="mt-2 aeo-summary" style="font-size:0.96rem;color:var(--ink);max-inline-size:66ch;">
         <strong>简介与特点：</strong>{{ provider.summary }}
       </p>
       {% endif %}

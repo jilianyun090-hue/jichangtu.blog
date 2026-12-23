@@ -1,9 +1,33 @@
 ---
 layout: layouts/base.njk
-title: 关于机场严选（2026机场推荐与梯子导航）
-description: 认识机场严选的建站初衷、核验规则以及内容透明原则。
+title: 关于机场严选（2026-2027机场推荐与梯子排行榜导航）
+description: 认识机场严选的建站初衷、核验规则以及合作席位与客观目录隔离的透明原则。
 permalink: /about/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/about/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "关于机场严选", "item": "{{ site.url }}/about/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band reading-measure">
   <p class="section-kicker">ABOUT · 关于机场严选</p>
   <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.85rem;">让买机场不再靠猜和踩坑</h1>

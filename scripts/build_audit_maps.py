@@ -38,10 +38,10 @@ def map_keyword(kw: str):
         return ("IP与出口", "/decode/network/ip-reputation/", "原生IP/住宅IP与出口信誉", "ip")
     if any(x in k for x in ["chatgpt", "netflix", "disney", "tiktok", "流媒体"]):
         return ("应用场景", "/select/use-cases/", "AI与影音场景网络需求清单", "use-cases")
-    if kw in ("机场推荐", "机场推荐 2026", "2026 机场推荐", "稳定机场推荐", "机场排行榜"):
-        return ("核心选购", "/", "SIGNAL 信号志首页（2026网络消费决策中心）", "home")
+    if kw in ("机场推荐", "机场推荐 2026-2027", "2026-2027 机场推荐", "稳定机场推荐", "机场排行榜"):
+        return ("核心选购", "/", "机场严选首页（2026-2027机场推荐与排行榜）", "home")
     if any(x in k for x in ["排行榜", "天梯榜", "目录", "导航", "知乎", "github", "reddit", "老牌", "靠谱", "高速", "好用"]):
-        return ("目录检索", "/select/directory/", "56家核验状态全量目录表", "directory")
+        return ("目录检索", "/select/directory/", "57家机场排行榜与安全核验总表", "directory")
     if any(x in k for x in ["梯子", "翻墙", "科学上网", "魔法上网"]):
         return ("选购中心", "/select/", "选购中心（工具分类与筛选决策）", "select")
     return ("选购中心", "/select/", "选购中心总览", "select")

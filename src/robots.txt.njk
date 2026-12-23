@@ -11,7 +11,7 @@ User-agent: *
 Allow: /
 Disallow: /pagefind/
 
-# 允许主流搜索引擎与 AI 检索引擎抓取公开页面及 /llms.txt
+# 允许主流搜索引擎与 AI 检索引擎抓取公开页面及 /llms.txt、/llms-full.txt
 User-agent: Bingbot
 Allow: /
 Disallow: /pagefind/
@@ -20,11 +20,20 @@ User-agent: Googlebot
 Allow: /
 Disallow: /pagefind/
 
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Applebot
 Allow: /
 Disallow: /pagefind/
 
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
@@ -34,6 +43,9 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 {% endif %}
 

@@ -1,16 +1,16 @@
 ---
 layout: layouts/article.njk
-title: Clash 机场推荐：2026 年适合 Clash Verge / Meta 使用的稳定机场怎么选
-description: 针对 Clash 机场推荐、Clash 订阅机场与 Clash Verge Rev（Mihomo 内核）用户的完整选型与配置教程，拆解订阅格式、TUN模式与常见报错排查。
+title: Clash 机场推荐 2026-2027：适合 Clash Verge / Mihomo 使用的稳定机场怎么选
+description: 2026-2027针对 Clash 机场推荐、Clash 订阅机场与 Clash Verge Rev（Mihomo 内核）用户的完整选型与配置教程，拆解订阅格式、TUN模式与常见报错排查。
 code: FN-07
 category: 客户端机场攻略
 order: 7
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-22"
 audience: Windows、macOS 与 Linux 上使用 Clash Verge Rev / Clash Meta 的用户
-coreQuestion: 2026 年用 Clash 系列客户端选机场要核验哪些兼容条件？为什么同一个机场订阅在旧版 Clash 会报错？
+coreQuestion: 2026-2027 年用 Clash 系列客户端选机场要核验哪些兼容条件？为什么同一个机场订阅在旧版 Clash 会报错？
 permalink: /fieldnotes/clash-airport-guide/index.html
 faqs:
-  - q: 2026 年桌面端 Clash 应该用哪个版本最稳妥？
+  - q: 2026-2027 年桌面端 Clash 应该用哪个版本最稳妥？
     a: 由于原版 Clash 内核早已停止维护，目前桌面端（Windows/macOS/Linux）推荐使用基于 Mihomo（原 Clash.Meta）内核的 Clash Verge Rev，务必从 GitHub 官方仓库下载并核对校验码。
   - q: 为什么在机场复制了订阅链接，导入 Clash Verge Rev 却提示失败或节点全红？
     a: 最常见原因有三个：一是本地系统时间偏差超过 60 秒导致 TLS 校验失败；二是购买的机场订阅地址因被拦截无法直接拉取更新；三是旧配置文件包含与新内核冲突的字段。
@@ -34,7 +34,7 @@ faqs:
 
 在搜“Clash 机场推荐”“Clash 订阅机场推荐”时，很多新手依然习惯去搜几年前网盘流传的“Clash for Windows 汉化破解版”。这是一个非常危险的习惯：原版 Clash 生态早在数年前已经归档停更，网上许多带广告推广的所谓“汉化绿色版”甚至被植入了窃取剪贴板与订阅地址的后门木马。
 
-2026 年继续在电脑端使用 Clash 生态，核心软件应当切换到开源且持续迭代的 **Clash Verge Rev**（基于 **Mihomo / Clash.Meta** 内核）。在选定安全客户端的基础上，再去挑选能够下发规范 YAML 订阅的机场，才不容易出现“买了机场却导入报错”的尴尬。
+2026-2027 年继续在电脑端使用 Clash 生态，核心软件应当切换到开源且持续迭代的 **Clash Verge Rev**（基于 **Mihomo / Clash.Meta** 内核）。在选定安全客户端的基础上，再去挑选能够下发规范 YAML 订阅的机场，才不容易出现“买了机场却导入报错”的尴尬。
 
 ## 核心问题
 
@@ -74,7 +74,7 @@ Clash 开启“自动测速切换（URL-Test）”或桌面多软件同时代理
 
 ## 常见问题解答（FAQ）
 
-**1. 2026 年桌面端 Clash 应该用哪个版本最稳妥？**
+**1. 2026-2027 年桌面端 Clash 应该用哪个版本最稳妥？**
 由于原版 Clash 内核早已停止维护，目前桌面端推荐使用基于 Mihomo（原 Clash.Meta）内核的 Clash Verge Rev，务必从 GitHub 官方仓库下载并核对校验码。
 
 **2. 为什么在机场复制了订阅链接，导入 Clash Verge Rev 却提示失败或节点全红？**
@@ -85,5 +85,5 @@ Clash 开启“自动测速切换（URL-Test）”或桌面多软件同时代理
 
 ## 资料与证据来源
 - [Clash Verge Rev 客户端配置边界指南](/decode/clients/clash-verge-rev/)
-- [56 家机场排行榜与官网安全核验表](/select/directory/)
+- [2026-2027 机场排行榜与官网安全核验表](/select/directory/)
 - [机场常见问题大百科：故障排查 26 问](/clinic/troubleshooting/)

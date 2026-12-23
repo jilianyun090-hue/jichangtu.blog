@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
-title: v2rayN 与安卓 v2rayNG 机场推荐：Windows 和手机用户怎么挑稳定机场
-description: 针对 v2rayN 机场推荐、v2rayNG 机场推荐与 sing-box / Hiddify 用户的选型指南，解析系统代理端口、手机防杀后台以及订阅链接导入失败排查。
+title: v2rayN 与安卓 v2rayNG 机场推荐 2026-2027：Windows 和手机用户怎么挑稳定机场
+description: 2026-2027针对 v2rayN 机场推荐、v2rayNG 机场推荐与 sing-box / Hiddify 用户的选型指南，解析系统代理端口、手机防杀后台以及订阅链接导入失败排查。
 code: FN-09
 category: 客户端机场攻略
 order: 9
@@ -79,5 +79,5 @@ Windows 和安卓用户搭配 **v2rayN / v2rayNG** 是一套极其轻量高效�
 
 ## 资料与证据来源
 - [v2rayN 与 v2rayNG 官方下载与配置边界](/decode/clients/v2rayn/)
-- [2026 机场排行榜与官网安全核验目录](/select/directory/)
+- [2026-2027 机场排行榜与官网安全核验目录](/select/directory/)
 - [机场常见问题大百科：连接故障与断联应急 26 问](/clinic/troubleshooting/)

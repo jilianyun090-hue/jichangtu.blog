@@ -7,7 +7,7 @@
       "zhLabel": "机场推荐",
       "url": "/select/",
       "items": [
-        { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026机场选购四步法与合作席位说明" },
+        { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026-2027机场选购四步法与合作席位说明" },
         { "label": "57家机场排行榜与目录大全", "url": "/select/directory/", "desc": "全量机场序列、套餐价格与官网链接核验" },
         { "label": "便宜机场与按量计费攻略", "url": "/select/budget/", "desc": "月付、不限时流量包与性价比拆解" },
         { "label": "ChatGPT与流媒体解锁机场", "url": "/select/use-cases/", "desc": "AI工具、Netflix、Disney+与TikTok选法" },

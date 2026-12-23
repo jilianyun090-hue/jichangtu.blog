@@ -6,11 +6,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('padOrder', (num) => String(num).padStart(2, '0'));
   eleventyConfig.addFilter('initials', (str) => String(str || '').slice(0, 2));
   eleventyConfig.addFilter('isoDate', (dateStr) => {
-    if (!dateStr) return '2026-12-08';
+    if (!dateStr) return '2026-12-22';
     return new Date(dateStr).toISOString().split('T')[0];
   });
   eleventyConfig.addFilter('rfc822Date', (dateStr) => {
-    return new Date(dateStr || '2026-12-08T00:00:00Z').toUTCString();
+    return new Date(dateStr || '2026-12-22T00:00:00Z').toUTCString();
   });
   eleventyConfig.addFilter('jsonString', (val) => JSON.stringify(val));
   eleventyConfig.addFilter('sliceArray', (arr, start, end) => (Array.isArray(arr) ? arr.slice(start, end) : []));

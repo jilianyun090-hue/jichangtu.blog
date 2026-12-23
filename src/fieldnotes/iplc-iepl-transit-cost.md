@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
-title: 专线机场推荐必看：IPLC、IEPL 专线和中转线路有什么区别？
-description: 客观对比 IPLC、IEPL 专线机场、BGP 中转机场与直连机场的物理传输区别、晚高峰稳定度与成本差异，普通人到底需不需要买专线？
+title: 专线机场推荐 2026-2027：IPLC、IEPL 专线和中转线路有什么区别？
+description: 2026-2027客观对比 IPLC、IEPL 专线机场、BGP 中转机场与直连机场的物理传输区别、晚高峰稳定度与成本差异，普通人到底需不需要买专线？
 code: FN-05
 category: 技术与消费解码
 order: 5

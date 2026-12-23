@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
-title: Shadowrocket 小火箭机场推荐：iPhone 苹果手机选订阅与分流教程
-description: 面向 Shadowrocket 机场推荐与小火箭用户：详解外区 Apple ID 避坑、规则/全局模式区别、ChatGPT与流媒体分流配置以及订阅导入报错处理。
+title: Shadowrocket 小火箭机场推荐 2026-2027：iPhone 苹果手机选订阅与分流教程
+description: 2026-2027面向 Shadowrocket 机场推荐与小火箭用户：详解外区 Apple ID 避坑、规则/全局模式区别、ChatGPT与流媒体分流配置以及订阅导入报错处理。
 code: FN-08
 category: 客户端机场攻略
 order: 8
@@ -81,5 +81,5 @@ iOS 对后台网络扩展内存限制严格，若加载过于庞大的第三方�
 
 ## 资料与证据来源
 - [Shadowrocket 小火箭客户端使用边界手册](/decode/clients/shadowrocket/)
-- [2026 机场排行榜与 56 家官网安全核验](/select/directory/)
+- [2026-2027 机场排行榜与官网安全核验](/select/directory/)
 - [机场常见问题大百科：客户端配置 22 问](/clinic/clients/)

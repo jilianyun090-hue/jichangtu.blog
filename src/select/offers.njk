@@ -1,12 +1,40 @@
 ---
 layout: layouts/base.njk
-title: 机场优惠码汇总、免费试用与一元试用机场防坑指南
-description: 汇总极连云、光年梯、快狸、速界、云界线、云图、可信云、99吧、Edge-X 等可用机场优惠码与试用套餐，附付款前晚高峰5项实测清单。
+title: 机场优惠码汇总 2026-2027：免费试用、一元试用与折扣码防坑清单
+description: 2026-2027汇总极连云、光年梯、快狸、速界、云界线、云图、可信云、99吧、Edge-X 等可用机场优惠码与试用套餐，附付款前晚高峰5项实测清单。
 permalink: /select/offers/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/select/offers/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场推荐指南", "item": "{{ site.url }}/select/" },
+        { "@type": "ListItem", "position": 3, "name": "机场优惠码与试用指南", "item": "{{ site.url }}/select/offers/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · 优惠码汇总与低价试用</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">机场优惠码汇总与免费/一元试用防坑指南</h1>
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/select/">01 机场推荐</a> / <span>优惠码与试用指南</span>
+  </nav>
+  <p class="section-kicker">01 机场推荐 · 2026-2027 优惠码汇总与低价试用</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 机场优惠码汇总与免费/一元试用防坑指南</h1>
   <p class="hero-lead reading-measure">
     下方汇总当前目录中<strong>已提交优惠码</strong>的机场（下单前请在官网结算页核实是“首单折扣”还是“循环折扣”）；当你拿到任何机场优惠码或试用资格时，配合下方的晚高峰 5 项测试清单可避开绝大多数雷区。
   </p>

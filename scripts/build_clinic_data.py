@@ -47,7 +47,7 @@ def main():
             grouped[row["cluster"]].append({"id": f"q-{int(row['index']):03d}", "index": int(row["index"]), "question": row["rawText"], "answer": answer_for(row["rawText"])})
     topics = [{**TOPIC_META[s], "count": len(grouped[s]), "questions": grouped[s]} for s in ["basics", "clients", "routes-speed", "billing-risk", "streaming-ai", "troubleshooting"]]
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps({"totalQuestions": sum(t["count"] for t in topics), "updatedAt": "2026-12-08", "topics": topics}, ensure_ascii=False, indent=2), encoding="utf8")
+    OUT_JSON.write_text(json.dumps({"totalQuestions": sum(t["count"] for t in topics), "updatedAt": "2026-12-22", "topics": topics}, ensure_ascii=False, indent=2), encoding="utf8")
     print(f"Generated clinic.json with {sum(t['count'] for t in topics)} questions.")
 
 if __name__ == "__main__":

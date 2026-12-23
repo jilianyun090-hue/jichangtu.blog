@@ -1,12 +1,40 @@
 ---
 layout: layouts/base.njk
-title: ChatGPT机场推荐与流媒体解锁机场怎么选：Netflix/Disney+/TikTok指南
-description: 想用ChatGPT、Claude、Netflix、Disney+或TikTok该选什么机场？详解地区合规、原生IP与出口风控差异，避免买错节点。
+title: ChatGPT 与流媒体机场推荐 2026-2027：Netflix / Disney+ / Claude 选购指南
+description: 2026-2027想用ChatGPT、Claude、Gemini、Netflix、Disney+或TikTok该选什么机场？详解地区合规、原生IP、住宅IP与出口风控差异，避免买错节点。
 permalink: /select/use-cases/index.html
 ---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/select/use-cases/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场推荐指南", "item": "{{ site.url }}/select/" },
+        { "@type": "ListItem", "position": 3, "name": "ChatGPT与流媒体解锁机场", "item": "{{ site.url }}/select/use-cases/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
 <section class="container section-band">
-  <p class="section-kicker">01 机场推荐 · 按用途挑机场</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">ChatGPT、Netflix 与外贸办公：不同用途怎么挑机场？</h1>
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/select/">01 机场推荐</a> / <span>按用途挑机场</span>
+  </nav>
+  <p class="section-kicker">01 机场推荐 · 2026-2027 按用途挑机场</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">ChatGPT、Netflix 与外贸办公：2026-2027 不同用途怎么挑机场？</h1>
   <p class="hero-lead reading-measure">
     同样一个机场，拿来看 YouTube 秒开 4K，拿去登 ChatGPT 或 Claude 却可能疯狂弹窗报错。先看清不同用途的门槛，再去挑服务商就不会花冤枉钱。
   </p>

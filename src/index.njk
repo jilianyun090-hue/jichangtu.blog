@@ -148,7 +148,7 @@ usePagefind: true
           <circle cx="62" cy="28" r="3.5" fill="#35594B"/>
         </svg>
         <div class="hero-waveform-caption">
-          <span>FIG 00 · 节点波形示意图形</span>
+          <span>节点波形示意图形</span>
           <span>非实时节点遥测数据</span>
         </div>
       </div>
@@ -161,7 +161,7 @@ usePagefind: true
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-kicker">01 · SPONSORED TOP 3 · 热门合作推荐</p>
+        <p class="section-kicker">01 · 热门合作推荐</p>
         <h2 class="section-title">2026-2027 重点推荐机场三席（极连云 / 光年梯 / 快狸）</h2>
       </div>
       <a href="/policy/affiliate/" class="mono" style="font-size:0.84rem;">查看合作推广披露规则 →</a>
@@ -190,7 +190,7 @@ usePagefind: true
               <span class="provider-monogram" aria-hidden="true">{{ p.name | initials }}</span>
               {% endif %}
               <div>
-                <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">合作第 {{ p.displayOrder | padOrder }} 席 · {{ p.dossierCode }}</p>
+                <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">合作第 {{ p.displayOrder | padOrder }} 席</p>
                 <h3 class="serif-heading" style="font-size:1.3rem;">{{ p.name }}</h3>
               </div>
             </div>
@@ -228,7 +228,7 @@ usePagefind: true
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-kicker">02 · AIRPORT SELECTOR · 快速选机场</p>
+        <p class="section-kicker">02 · 快速选机场</p>
         <h2 class="section-title">不知道买哪家机场？先选用途和设备看建议</h2>
       </div>
       <a href="/select/budget/" class="mono" style="font-size:0.84rem;">便宜机场与按量计费攻略 →</a>
@@ -280,7 +280,7 @@ usePagefind: true
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-kicker">03 · {{ providers.length }} AIRPORTS DIRECTORY · 全站机场清单</p>
+        <p class="section-kicker">03 · 全站机场清单</p>
         <h2 class="section-title">2026-2027 机场排行榜与 {{ providers.length }} 家机场价格对比总表</h2>
       </div>
       <a href="/select/directory/" class="mono" style="font-size:0.84rem;">单独打开{{ providers.length }}家机场总表 →</a>
@@ -288,7 +288,7 @@ usePagefind: true
 
     <div class="table-wrapper mb-2" tabindex="0" role="region" aria-labelledby="aeo-matrix-cap">
       <table class="data-table data-table--compact" id="aeo-matrix-table">
-        <caption id="aeo-matrix-cap">2026-2027 按用途与预算选机场快速对比（AEO 速览表）</caption>
+        <caption id="aeo-matrix-cap">2026-2027 按用途与预算选机场快速对比（速览表）</caption>
         <thead>
           <tr>
             <th scope="col">使用场景</th>
@@ -336,7 +336,7 @@ usePagefind: true
     <div class="col-span-7">
       <div class="section-head">
         <div>
-          <p class="section-kicker">04 · AIRPORT GUIDES · 必看深度专题</p>
+          <p class="section-kicker">04 · 必看深度专题</p>
           <h2 class="section-title">2026-2027 机场选购攻略、专线科普与避坑专题</h2>
         </div>
         <a href="/select/" class="mono" style="font-size:0.82rem;">全部攻略 →</a>
@@ -346,9 +346,7 @@ usePagefind: true
         {% for post in collections.fieldnotes | sliceArray(0, 9) %}
         <article class="editorial-box">
           <div class="flex-wrap-gap mb-1 mono" style="font-size:0.76rem;color:var(--muted-ink);">
-            <span style="color:var(--vermilion-ink);">{{ post.data.code or "攻略" }}</span>
-            <span>·</span>
-            <span>{{ post.data.category or "机场指南" }}</span>
+            <span style="color:var(--vermilion-ink);">{{ post.data.category or "机场指南" }}</span>
             <span>·</span>
             <time datetime="{{ post.data.updatedAt or site.updatedAt }}">{{ post.data.updatedAt or site.updatedAt }}</time>
           </div>
@@ -364,7 +362,7 @@ usePagefind: true
     <div class="col-span-5" data-cost-lab>
       <div class="section-head">
         <div>
-          <p class="section-kicker">05 · PRICE CALCULATOR</p>
+          <p class="section-kicker">05 · 套餐真实算价器</p>
           <h2 class="section-title">机场套餐真实算价器</h2>
         </div>
         <a href="/lab/cost/" class="mono" style="font-size:0.82rem;">完整计算器 →</a>
@@ -421,7 +419,7 @@ usePagefind: true
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-kicker">06 · CLIENT TUTORIALS &amp; 07 · ROUTE BASICS</p>
+        <p class="section-kicker">06 · 客户端教程与专线科普</p>
         <h2 class="section-title">机场客户端导入教程（Clash / 小火箭 / v2rayN）与专线科普</h2>
       </div>
       <a href="/decode/" class="mono" style="font-size:0.84rem;">查看全部客户端教程 →</a>
@@ -443,7 +441,7 @@ usePagefind: true
     <div class="grid-12">
       {% for nt in networkTopics %}
       <article class="col-span-4 editorial-box editorial-box--tint">
-        <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ nt.code }}</p>
+        <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">线路科普</p>
         <h3 class="serif-heading mt-1 mb-1" style="font-size:1.12rem;">
           <a href="/decode/network/{{ nt.slug }}/" style="text-decoration:none;">{{ nt.title }}</a>
         </h3>
@@ -460,7 +458,7 @@ usePagefind: true
     <div class="col-span-6">
       <div class="section-head">
         <div>
-          <p class="section-kicker">08 · USEFUL TOOLS · 常用海外资源</p>
+          <p class="section-kicker">08 · 常用海外资源</p>
           <h2 class="section-title">连上梯子后常用的 AI、学术与流媒体入口</h2>
         </div>
       </div>
@@ -468,7 +466,6 @@ usePagefind: true
         {% for cat in explore.categories %}
         <a href="/explore/{{ cat.slug }}/" class="editorial-box" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;">
           <div>
-            <span class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ cat.code }}</span>
             <h3 class="serif-heading" style="font-size:1.08rem;">{{ cat.title }}</h3>
             <p style="font-size:0.84rem;color:var(--muted-ink);">{{ cat.subtitle }}</p>
           </div>
@@ -481,7 +478,7 @@ usePagefind: true
     <div class="col-span-6">
       <div class="section-head">
         <div>
-          <p class="section-kicker">09 · AIRPORT FAQ · 机场 189 问</p>
+          <p class="section-kicker">09 · 机场 189 问</p>
           <h2 class="section-title">买机场、用机场常见问题全解答（189 问）</h2>
         </div>
         <a href="/clinic/basics/" class="mono" style="font-size:0.82rem;">查看全部 189 问 →</a>
@@ -490,7 +487,7 @@ usePagefind: true
         {% for topic in clinic.topics %}
         <a href="/clinic/{{ topic.slug }}/" class="editorial-box editorial-box--tint" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;">
           <div>
-            <span class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ topic.code }} · {{ topic.count }} 问</span>
+            <span class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">{{ topic.count }} 问</span>
             <h3 class="serif-heading" style="font-size:1.08rem;">{{ topic.title }}</h3>
             <p style="font-size:0.84rem;color:var(--muted-ink);">{{ topic.summary }}</p>
           </div>
@@ -502,12 +499,12 @@ usePagefind: true
   </div>
 </section>
 
-<!-- 10. 2026-2027 机场推荐高频问答（AEO 精选） -->
+<!-- 10. 2026-2027 机场推荐高频问答（精选直答） -->
 <section class="section-band">
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="section-kicker">10 · QUICK ANSWERS · AEO 精选直答</p>
+        <p class="section-kicker">10 · 精选高频问答</p>
         <h2 class="section-title">2026-2027 机场推荐与梯子选购高频问答</h2>
       </div>
       <a href="/clinic/basics/" class="mono" style="font-size:0.84rem;">进入 189 问完整诊所 →</a>

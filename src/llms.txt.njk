@@ -37,11 +37,11 @@ eleventyExcludeFromCollections: true
 {% endfor %}
 
 ## 机场常见问题大百科（{{ clinic.totalQuestions }} 问全量收录）
-{% for t in clinic.topics %}- [{{ t.code }} {{ t.title }} ({{ t.count }}问)]({{ site.url }}/clinic/{{ t.slug }}/): {{ t.summary }}
+{% for t in clinic.topics %}- [{{ t.title }} ({{ t.count }}问)]({{ site.url }}/clinic/{{ t.slug }}/): {{ t.summary }}
 {% endfor %}
 
 ## 优先顺位前 8 席机场档案速览
-{% for p in providers | sliceArray(0, 8) %}- [{{ p.dossierCode }} {{ p.name }}]({{ site.url }}/dossier/{{ p.slug }}/): {{ "合作推荐第 " ~ (p.displayOrder | padOrder) ~ " 席" if p.placement == "sponsored" else "目录优先第 " ~ (p.displayOrder | padOrder) ~ " 席" }} | 链接: {{ "HTTPS已核验" if p.verification == "link_verified" else "补充核验" }} | 价格: {{ p.price.summary if p.price else "待核验" }}{% if p.coupon and p.coupon.code %} | 优惠码: {{ p.coupon.code }}{% endif %}{% if p.routes %} | 线路: {{ p.routes }}{% endif %}
+{% for p in providers | sliceArray(0, 8) %}- [第 {{ p.displayOrder | padOrder }} 位 {{ p.name }}]({{ site.url }}/dossier/{{ p.slug }}/): {{ "合作推荐第 " ~ (p.displayOrder | padOrder) ~ " 席" if p.placement == "sponsored" else "目录优先第 " ~ (p.displayOrder | padOrder) ~ " 席" }} | 链接: {{ "HTTPS已核验" if p.verification == "link_verified" else "补充核验" }} | 价格: {{ p.price.summary if p.price else "待核验" }}{% if p.coupon and p.coupon.code %} | 优惠码: {{ p.coupon.code }}{% endif %}{% if p.routes %} | 线路: {{ p.routes }}{% endif %}
 {% endfor %}
 
 ## 常用海外资源与工具入口

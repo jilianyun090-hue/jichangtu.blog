@@ -34,7 +34,7 @@ permalink: /lab/compare/index.html
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
     <a href="/">机场严选首页</a> / <span>多机场参数并排对比器</span>
   </nav>
-  <p class="section-kicker">LAB 02 · 多机场对比</p>
+  <p class="section-kicker">实用工具 · 多机场对比</p>
   <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.7rem);margin-block:0.4rem 0.85rem;">2026-2027 多机场参数并排对比器</h1>
   <p class="hero-lead reading-measure">
     从全量 {{ providers.length }} 家台账中任选三席进行并排对照。已补全的套餐价格、优惠码、线路协议、解锁与退款政策实时对比展示；未提交或待补充参数保留为“待核验 (null)”。
@@ -82,7 +82,6 @@ permalink: /lab/compare/index.html
         "displayOrder": {{ p.displayOrder }},
         "name": {{ p.name | jsonString | safe }},
         "slug": {{ p.slug | jsonString | safe }},
-        "dossierCode": {{ p.dossierCode | jsonString | safe }},
         "placement": {{ p.placement | jsonString | safe }},
         "publishLink": {{ p.publishLink }},
         "probeHttpStatus": {{ p.probeHttpStatus if p.probeHttpStatus !== null else "null" }},

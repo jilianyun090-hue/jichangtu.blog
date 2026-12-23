@@ -349,7 +349,6 @@ function initCompareLab(): void {
     displayOrder: number;
     name: string;
     slug: string;
-    dossierCode: string;
     placement: string;
     publishLink: boolean;
     probeHttpStatus: number | null;
@@ -393,7 +392,7 @@ function initCompareLab(): void {
     });
 
     const rows: Array<{ label: string; get: (p: CompareProvider) => string }> = [
-      { label: '档案编号与顺位', get: (p) => `${esc(p.dossierCode)}（第 ${p.displayOrder} 位）` },
+      { label: '目录收录顺位', get: (p) => `第 ${p.displayOrder} 位` },
       { label: '席位披露属性', get: (p) => (p.placement === 'sponsored' ? '合作推荐席位' : '目录收录') },
       {
         label: '链接安全核验',

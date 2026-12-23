@@ -88,7 +88,7 @@ permalink: /select/index.html
 <section class="container section-band">
   <div class="section-head">
     <div>
-      <p class="section-kicker">TOP 3 合作推荐机场席位</p>
+      <p class="section-kicker">合作推荐前三席</p>
       <h2 class="section-title">首页重点推荐三席机场档案</h2>
     </div>
     <a href="/lab/compare/" class="btn btn--sm btn--primary">对比多款机场参数</a>
@@ -97,13 +97,13 @@ permalink: /select/index.html
     {% for p in providers | sliceArray(0, 3) %}
     <div class="col-span-4 editorial-box editorial-box--tint">
       <div class="flex-wrap-gap mb-1" style="justify-content:space-between;">
-        <strong>#{{ p.displayOrder | padOrder }} {{ p.name }}</strong>
+        <strong>第 {{ p.displayOrder | padOrder }} 席 {{ p.name }}</strong>
         <span class="badge badge--sponsored">合作推荐</span>
       </div>
       <p style="font-size:0.88rem;color:var(--muted-ink);margin-block-end:0.85rem;">
         官网链接：{% if p.publishLink %}HTTPS 安全可用 ({{ p.probeHttpStatus }}){% else %}人工核验中{% endif %}；起步报价：{{ p.price.summary if p.price else "待核验" }}{% if p.coupon and p.coupon.code %}；优惠码：<code class="mono">{{ p.coupon.code }}</code>{% endif %}。
       </p>
-      <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">查看 {{ p.name }} 档案 {{ p.dossierCode }}</a>
+      <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">查看 {{ p.name }} 档案</a>
     </div>
     {% endfor %}
   </div>
@@ -112,7 +112,7 @@ permalink: /select/index.html
 <section class="container section-band">
   <div class="section-head">
     <div>
-      <p class="section-kicker">DEPTH GUIDES · 深度机场攻略</p>
+      <p class="section-kicker">深度机场攻略</p>
       <h2 class="section-title">全部机场选购与使用教程长文（9 篇）</h2>
     </div>
   </div>
@@ -120,9 +120,7 @@ permalink: /select/index.html
     {% for post in collections.fieldnotes %}
     <article class="col-span-6 editorial-box">
       <div class="flex-wrap-gap mb-1 mono" style="font-size:0.76rem;color:var(--muted-ink);">
-        <span style="color:var(--vermilion-ink);">{{ post.data.code or "攻略" }}</span>
-        <span>·</span>
-        <span>{{ post.data.category or "机场指南" }}</span>
+        <span style="color:var(--vermilion-ink);">{{ post.data.category or "机场指南" }}</span>
         <span>·</span>
         <time datetime="{{ post.data.updatedAt or site.updatedAt }}">{{ post.data.updatedAt or site.updatedAt }}</time>
       </div>

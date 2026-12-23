@@ -36,11 +36,11 @@ eleventyComputed:
 {% endblock %}
 <section class="container section-band">
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
-    <a href="/">机场严选首页</a> / <span>03 常用海外资源</span> / <span>{{ category.code }}</span>
+    <a href="/">机场严选首页</a> / <span>03 常用海外资源</span> / <span>{{ category.title }}</span>
   </nav>
 
   <header class="reading-measure" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
-    <p class="section-kicker">{{ category.code }} · EXPLORE</p>
+    <p class="section-kicker">常用海外资源</p>
     <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ category.title }}</h1>
     <p class="hero-lead">{{ category.subtitle }}</p>
   </header>
@@ -52,7 +52,7 @@ eleventyComputed:
   <nav aria-label="数字生活五大分类" class="flex-wrap-gap mb-2">
     {% for cat in explore.categories %}
     <a href="/explore/{{ cat.slug }}/" class="btn btn--sm {% if cat.slug == category.slug %}btn--primary{% endif %}" {% if cat.slug == category.slug %}aria-current="page"{% endif %}>
-      {{ cat.code }} {{ cat.title }}
+      {{ cat.title }}
     </a>
     {% endfor %}
   </nav>

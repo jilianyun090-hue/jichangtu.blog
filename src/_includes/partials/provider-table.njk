@@ -69,7 +69,7 @@
               {% endif %}
               <div>
                 <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;white-space:nowrap;">{{ p.name }}</a>
-                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{{ p.dossierCode }}{% if p.placement == 'sponsored' %} · 合作推荐{% elif p.riskStatus == 'defunct' %} · ⚠️ 已跑路{% elif p.riskStatus == 'high_risk' %} · ⚠️ 高危预警{% endif %}</div>
+                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{% if p.placement == 'sponsored' %}合作推荐{% elif p.riskStatus == 'defunct' %}⚠️ 已跑路{% elif p.riskStatus == 'high_risk' %}⚠️ 高危预警{% else %}目录收录{% endif %}</div>
               </div>
             </div>
           </th>

@@ -48,11 +48,11 @@ eleventyComputed:
 {% endblock %}
 <section class="container section-band">
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
-    <a href="/">机场严选首页</a> / <span>机场常见问题大百科 ({{ clinic.totalQuestions }}问)</span> / <span>{{ topic.code }}</span>
+    <a href="/">机场严选首页</a> / <span>机场常见问题大百科 ({{ clinic.totalQuestions }}问)</span> / <span>{{ topic.title }}</span>
   </nav>
 
   <header class="reading-measure" style="padding-block-end:1.25rem;border-block-end:var(--border-ink);">
-    <p class="section-kicker">{{ topic.code }} · 机场 189 问 · 本类 {{ topic.count }} 问</p>
+    <p class="section-kicker">机场 189 问 · 本类 {{ topic.count }} 问</p>
     <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.75rem;">{{ topic.title }}</h1>
     <p class="hero-lead">{{ topic.summary }}</p>
   </header>
@@ -65,7 +65,7 @@ eleventyComputed:
       class="btn btn--sm {% if t.slug == topic.slug %}btn--primary{% endif %}"
       {% if t.slug == topic.slug %}aria-current="page"{% endif %}
     >
-      {{ t.code }} {{ t.title }} ({{ t.count }})
+      {{ t.title }} ({{ t.count }})
     </a>
     {% endfor %}
   </nav>

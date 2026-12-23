@@ -7,9 +7,9 @@ pagination:
 permalink: "/dossier/{{ provider.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ provider.name }}怎么样？2026-2027套餐价格、优惠码与官网安全核验 [{{ provider.dossierCode }}]"
+  title: "{{ provider.name }}怎么样？2026-2027套餐价格、优惠码与官网安全核验"
   keywords: "{{ provider.name }},{{ provider.name }}机场,{{ provider.name }}怎么样,{{ provider.name }}官网,{{ provider.name }}优惠码,2026-2027机场推荐,2026-2027梯子推荐"
-  description: "{{ provider.name }}（{{ provider.dossierCode }}）2026-2027最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}月付/年付套餐价格对比、优惠码、线路协议与Clash/小火箭使用指南。"
+  description: "{{ provider.name }} 2026-2027最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}月付/年付套餐价格对比、优惠码、线路协议与Clash/小火箭使用指南。"
 ---
 {% block extraHead %}
 <script type="application/ld+json">
@@ -18,7 +18,7 @@ eleventyComputed:
   "@graph": [
     {
       "@type": "WebPage",
-      "name": {{ (provider.name ~ " 怎么样？2026-2027 套餐价格与安全核验档案 [" ~ provider.dossierCode ~ "]") | jsonString | safe }},
+      "name": {{ (provider.name ~ " 怎么样？2026-2027 套餐价格与安全核验档案") | jsonString | safe }},
       "url": "{{ site.url }}/dossier/{{ provider.slug }}/",
       "inLanguage": "zh-CN",
       "dateModified": "{{ site.updatedAt }}",
@@ -75,7 +75,7 @@ eleventyComputed:
 
 <article class="container section-band">
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
-    <a href="/">机场严选首页</a> / <a href="/select/directory/">{{ providers.length }}家机场目录</a> / <span>{{ provider.dossierCode }} {{ provider.name }}</span>
+    <a href="/">机场严选首页</a> / <a href="/select/directory/">{{ providers.length }}家机场目录</a> / <span>{{ provider.name }}</span>
   </nav>
 
   {% if provider.riskStatus != 'normal' and provider.riskNotice %}
@@ -102,7 +102,7 @@ eleventyComputed:
         <span class="provider-monogram" aria-hidden="true">{{ provider.name | initials }}</span>
         {% endif %}
         <div>
-          <p class="section-kicker">{{ provider.dossierCode }} · 收录顺位 #{{ provider.displayOrder | padOrder }}{% if provider.aliases and provider.aliases.length > 0 %} · 别名：{{ provider.aliases | join(' / ') }}{% endif %}</p>
+          <p class="section-kicker">收录顺位 第 {{ provider.displayOrder | padOrder }} 位{% if provider.aliases and provider.aliases.length > 0 %} · 别名：{{ provider.aliases | join(' / ') }}{% endif %}</p>
           <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.6rem);margin:0;">{{ provider.name }} 怎么样？套餐价格与核验档案</h1>
         </div>
       </div>
@@ -172,7 +172,7 @@ eleventyComputed:
   <section class="mt-3" aria-labelledby="plans-heading">
     <div class="section-head" style="margin-block-end:1rem;">
       <div>
-        <p class="section-kicker">PLANS &amp; PRICING · 套餐详情</p>
+        <p class="section-kicker">套餐详情</p>
         <h2 id="plans-heading" class="serif-heading" style="font-size:1.3rem;">{{ provider.name }}{% if provider.riskStatus != 'normal' %} 历史收录价格参考{% else %} 完整套餐价格表{% endif %}</h2>
       </div>
       {% if provider.coupon and provider.coupon.code %}
@@ -215,8 +215,7 @@ eleventyComputed:
         已补全的简介、套餐与优惠码如实展示；尚未提交或未实测的参数保持 <code class="mono">待核验 (null)</code>，不凭空编造。
       </p>
       <dl class="spec-dl">
-        <dt>档案编号</dt><dd>{{ provider.dossierCode }}</dd>
-        <dt>目录展示顺位</dt><dd>#{{ provider.displayOrder | padOrder }} ({{ "合作推荐席位" if provider.placement == "sponsored" else "目录收录" }})</dd>
+        <dt>目录展示顺位</dt><dd>第 {{ provider.displayOrder | padOrder }} 位 ({{ "合作推荐席位" if provider.placement == "sponsored" else "目录收录" }})</dd>
         <dt>套餐起步 / 档位</dt><dd>{{ provider.price.summary if provider.price else "待核验 (null)" }}</dd>
         <dt>优惠码 / 折扣</dt><dd>{% if provider.coupon and provider.coupon.code %}{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}{% elif provider.coupon and provider.coupon.note %}{{ provider.coupon.note }}{% else %}待核验 (null){% endif %}</dd>
         <dt>月流量 / 流量规格</dt><dd>{{ provider.traffic or "待核验 (null)" }}</dd>

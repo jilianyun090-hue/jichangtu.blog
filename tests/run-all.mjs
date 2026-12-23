@@ -279,7 +279,7 @@ async function runPlaywrightTests(baseUrl) {
     await page.goto(`${baseUrl}/lab/compare/`, { waitUntil: 'networkidle' });
     await page.selectOption('[data-compare-select] >> nth=0', 'guangnianti');
     const compareText = await page.locator('[data-compare-tbody]').textContent();
-    if (!compareText?.includes('DS-002')) throw new Error('Compare lab failed to update to DS-002');
+    if (!compareText?.includes('第 2 位')) throw new Error('Compare lab failed to update to 第 2 位');
 
     // 4. Dossier page
     await page.goto(`${baseUrl}/dossier/jilianyun/`, { waitUntil: 'networkidle' });

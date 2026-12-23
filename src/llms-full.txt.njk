@@ -25,7 +25,7 @@ eleventyExcludeFromCollections: true
 ## 二、全量 {{ providers.length }} 家机场核验档案汇总（按目录固定顺位）
 说明：第 01–03 位为合作推荐席位；第 04–08 位为优先顺位；其余条目按收录顺位展示。已确认跑路/高危条目已屏蔽官网跳转链接。
 
-{% for p in providers %}### #{{ p.displayOrder | padOrder }} {{ p.name }} [{{ p.dossierCode }}]
+{% for p in providers %}### 第 {{ p.displayOrder | padOrder }} 位 {{ p.name }}
 - **档案页面**：{{ site.url }}/dossier/{{ p.slug }}/
 - **席位属性**：{{ "合作推荐席位（固定前3席披露）" if p.placement == "sponsored" else "目录收录" }}
 - **风险与链接核验**：{% if p.riskStatus == "defunct" %}⚠️ 已确认跑路失联 · 已屏蔽外链切勿充值{% elif p.riskStatus == "high_risk" %}⚠️ 高危风险预警 · 已拦截外链{% elif p.verification == "link_verified" %}HTTPS 安全已核验 (HTTP {{ p.probeHttpStatus }}){% else %}站长补充开放访问（{{ p.manualQueueReasons | join("；") }}）{% endif %}
@@ -44,7 +44,7 @@ eleventyExcludeFromCollections: true
 {% for c in clients %}- **{{ c.name }}**（{{ site.url }}/decode/clients/{{ c.slug }}/）：内核 {{ c.kernel }} | 系统 {{ c.platforms | join(" / ") }} | 授权 {{ c.license }} — {{ c.summary }}
 {% endfor %}
 
-{% for nt in networkTopics %}### {{ nt.code }} {{ nt.title }}（{{ site.url }}/decode/network/{{ nt.slug }}/）
+{% for nt in networkTopics %}### {{ nt.title }}（{{ site.url }}/decode/network/{{ nt.slug }}/）
 {{ nt.summary }}
 {% for t in nt.terms %}- **{{ t.term }}**：{{ t.def }}
 {% endfor %}
@@ -59,5 +59,5 @@ eleventyExcludeFromCollections: true
 ---
 
 ## 五、常见问题大百科分类索引（共 {{ clinic.totalQuestions }} 问）
-{% for t in clinic.topics %}- **{{ t.code }} {{ t.title }}**（{{ t.count }} 问，{{ site.url }}/clinic/{{ t.slug }}/）：{{ t.summary }}
+{% for t in clinic.topics %}- **{{ t.title }}**（{{ t.count }} 问，{{ site.url }}/clinic/{{ t.slug }}/）：{{ t.summary }}
 {% endfor %}

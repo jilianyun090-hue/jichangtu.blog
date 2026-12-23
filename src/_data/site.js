@@ -7,6 +7,7 @@ export default function () {
     domain: 'jichangtu.blog',
     enTag: 'AIRPORT SELECT',
     tagline: '机场推荐 2026-2027：57家机场排行榜、价格对比与稳定梯子选购清单',
+    keywords: '机场推荐 2026-2027,2026-2027机场推荐,2026-2027机场排行榜,稳定机场推荐,梯子推荐 2026-2027,便宜机场推荐,专线机场推荐,Clash机场推荐,小火箭机场推荐,IEPL专线,IPLC专线,机场严选',
     description: '2026-2027机场推荐与梯子排行榜（12月更新）：汇总57家机场排名、官网HTTPS安全核验、47家完整月付/年付套餐价格与优惠码、每GB单价计算及IEPL/IPLC专线对比；前三主推位按合作关系明确标注，附Clash与小火箭教程及189问百科。',
     url: siteUrl,
     domainConfirmed: true,

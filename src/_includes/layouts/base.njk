@@ -6,6 +6,7 @@
   {% set fullTitle = title ~ " | " ~ site.name if title else site.name ~ " — " ~ site.tagline %}
   <title>{{ fullTitle }}</title>
   <meta name="description" content="{{ description or site.description }}">
+  <meta name="keywords" content="{{ keywords or site.keywords }}">
   <meta name="author" content="{{ author or site.author }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   {% if site.noindex or noindex %}

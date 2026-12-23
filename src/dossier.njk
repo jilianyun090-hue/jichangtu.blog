@@ -8,6 +8,7 @@ permalink: "/dossier/{{ provider.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
   title: "{{ provider.name }}怎么样？2026-2027套餐价格、优惠码与官网安全核验 [{{ provider.dossierCode }}]"
+  keywords: "{{ provider.name }},{{ provider.name }}机场,{{ provider.name }}怎么样,{{ provider.name }}官网,{{ provider.name }}优惠码,2026-2027机场推荐,2026-2027梯子推荐"
   description: "{{ provider.name }}（{{ provider.dossierCode }}）2026-2027最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}月付/年付套餐价格对比、优惠码、线路协议与Clash/小火箭使用指南。"
 ---
 {% block extraHead %}

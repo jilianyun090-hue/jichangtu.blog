@@ -7,7 +7,8 @@ pagination:
 permalink: "/clinic/{{ topic.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ topic.title }}（收录{{ topic.count }}问）— 问题诊所"
+  title: "{{ topic.title }}（2026-2027收录{{ topic.count }}问）— 问题诊所"
+  keywords: "{{ topic.title }},2026-2027机场常见问题,机场189问,2026-2027机场推荐,2026-2027梯子推荐"
   description: "{{ topic.summary }} 全量收录并解答本分类下 {{ topic.count }} 条真实用户检索疑问。"
 ---
 {% block extraHead %}

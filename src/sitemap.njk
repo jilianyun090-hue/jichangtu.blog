@@ -3,14 +3,23 @@ permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 {%- for item in collections.all %}
-  {%- if item.url and not item.data.noindex and item.url != '/404.html' and item.url != '/feed.xml' and item.url != '/sitemap.xml' and item.url != '/robots.txt' and item.url != '/llms.txt' and item.url != '/llms-full.txt' %}
+  {%- if item.url and not item.data.noindex and item.url != '/404.html' and item.url != '/feed.xml' and item.url != '/sitemap.xml' and item.url != '/robots.txt' and item.url != '/llms.txt' and item.url != '/llms-full.txt' and item.url != '/data/airports.csv' %}
   <url>
     <loc>{{ site.url }}{{ item.url }}</loc>
     <lastmod>{{ (item.data.updatedAt or site.updatedAt) | isoDate }}</lastmod>
-    <changefreq>{% if item.url == '/' or item.url == '/select/directory/' or item.url == '/select/offers/' %}weekly{% else %}monthly{% endif %}</changefreq>
-    <priority>{% if item.url == '/' %}1.0{% elif item.url == '/select/directory/' or item.url == '/select/' %}0.9{% elif item.url.startsWith('/fieldnotes/') or item.url.startsWith('/lab/') or item.url.startsWith('/decode/') %}0.8{% else %}0.7{% endif %}</priority>
+    <changefreq>{% if item.url == '/' or item.url == '/ranking/' or item.url == '/select/directory/' or item.url == '/select/offers/' or item.url == '/changelog/' %}weekly{% else %}monthly{% endif %}</changefreq>
+    <priority>{% if item.url == '/' or item.url == '/ranking/' %}1.0{% elif item.url == '/select/directory/' or item.url == '/select/' or item.url.startsWith('/select/') %}0.9{% elif item.url.startsWith('/fieldnotes/') or item.url.startsWith('/lab/') or item.url.startsWith('/decode/') %}0.8{% else %}0.7{% endif %}</priority>
+    {%- if item.url == '/' or item.url == '/ranking/' %}
+    <image:image>
+      <image:loc>{{ site.url }}/assets/og-cover.png</image:loc>
+    </image:image>
+    {%- elif item.data.provider and item.data.provider.logo %}
+    <image:image>
+      <image:loc>{{ site.url }}{{ item.data.provider.logo.localPath }}</image:loc>
+    </image:image>
+    {%- endif %}
   </url>
   {%- endif %}
 {%- endfor %}

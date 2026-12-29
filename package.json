@@ -13,7 +13,8 @@
     "dev": "npm run validate:data && npm run build:ts && eleventy --serve --port 8080",
     "preview": "node scripts/preview-server.mjs",
     "test": "node tests/run-all.mjs",
-    "audit:secrets": "node scripts/scan-secrets.mjs"
+    "audit:secrets": "node scripts/scan-secrets.mjs",
+    "indexnow:submit": "node scripts/submit-indexnow.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",

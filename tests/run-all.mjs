@@ -97,6 +97,11 @@ async function runStaticChecks() {
     if (!/<title>[^<]+<\/title>/i.test(html)) throw new Error(`Missing <title> in ${rel}`);
     if (!/<link rel="canonical" href="[^"]+">/i.test(html)) throw new Error(`Missing canonical in ${rel}`);
 
+    const descMatch = html.match(/<meta name="description" content="([^"]*)"/i);
+    if (!descMatch || descMatch[1].length < 95) {
+      throw new Error(`Meta description too short (<95 chars) in ${rel}: len=${descMatch ? descMatch[1].length : 0}`);
+    }
+
     // Verify no blocked manual_review registrationUrl is linked publicly
     for (const badUrl of blockedUrls) {
       if (html.includes(`href="${badUrl}"`)) {
@@ -125,10 +130,13 @@ async function runStaticChecks() {
     }
   }
 
-  // Check sitemap, feed, robots, pagefind
+  // Check sitemap, feed, robots, pagefind, CSV, IndexNow key
   await fs.access(path.join(SITE_DIR, 'sitemap.xml'));
   await fs.access(path.join(SITE_DIR, 'feed.xml'));
   await fs.access(path.join(SITE_DIR, 'llms.txt'));
+  await fs.access(path.join(SITE_DIR, 'llms-full.txt'));
+  await fs.access(path.join(SITE_DIR, 'data', 'airports.csv'));
+  await fs.access(path.join(SITE_DIR, 'c8e4b91d3a7f46028e5d19a4f2c6b703.txt'));
   await fs.access(path.join(SITE_DIR, 'robots.txt'));
   await fs.access(path.join(SITE_DIR, '404.html'));
   await fs.access(path.join(SITE_DIR, 'pagefind', 'pagefind-ui.js'));
@@ -138,7 +146,11 @@ async function runStaticChecks() {
   if (sitemap.includes('.example') || robots.includes('.example')) {
     throw new Error('Placeholder .example domain found in sitemap.xml or robots.txt');
   }
-  if (!sitemap.includes('https://jichangtu.blog/dossier/jilianyun/') || !sitemap.includes('https://jichangtu.blog/clinic/basics/')) {
+  if (
+    !sitemap.includes('https://jichangtu.blog/ranking/') ||
+    !sitemap.includes('https://jichangtu.blog/dossier/jilianyun/') ||
+    !sitemap.includes('https://jichangtu.blog/clinic/basics/')
+  ) {
     throw new Error('sitemap.xml missing key canonical URLs for jichangtu.blog');
   }
   if (!robots.includes('Sitemap: https://jichangtu.blog/sitemap.xml') || !robots.includes('Allow: /')) {
@@ -284,6 +296,18 @@ async function runPlaywrightTests(baseUrl) {
     // 4. Dossier page
     await page.goto(`${baseUrl}/dossier/jilianyun/`, { waitUntil: 'networkidle' });
     await page.screenshot({ path: path.join(SCREENSHOT_DIR, 'desktop-dossier-jilianyun.png') });
+
+    // 4b. /ranking/ & /select/stable/ pages
+    await page.goto(`${baseUrl}/ranking/`, { waitUntil: 'networkidle' });
+    const overflowRanking = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
+    if (overflowRanking) throw new Error('Desktop /ranking/ has horizontal overflow');
+    await page.selectOption('[data-dir-status]', 'special_line');
+    const specialCount = await page.locator('#provider-directory-table tbody tr:not([hidden])').count();
+    if (specialCount < 20) throw new Error(`Expected >=20 special_line rows on /ranking/, got ${specialCount}`);
+    await page.selectOption('[data-dir-status]', 'all');
+    await page.goto(`${baseUrl}/select/stable/`, { waitUntil: 'networkidle' });
+    const stableRows = await page.locator('table tbody tr').count();
+    if (stableRows < 20) throw new Error(`Expected >=20 rows on /select/stable/, got ${stableRows}`);
 
     // 5. Clinic page (check all 189 questions across 6 pages exist)
     await page.goto(`${baseUrl}/clinic/basics/`, { waitUntil: 'networkidle' });

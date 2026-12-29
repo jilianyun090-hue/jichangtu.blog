@@ -1,0 +1,168 @@
+---
+pagination:
+  data: scenarios
+  size: 1
+  alias: scenario
+  addAllPagesToCollections: true
+permalink: "/select/{{ scenario.slug }}/index.html"
+layout: layouts/base.njk
+eleventyComputed:
+  title: "{{ scenario.title }}"
+  keywords: "{{ scenario.keywords }}"
+  description: "{{ scenario.description }}"
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": {{ scenario.title | jsonString | safe }},
+      "description": {{ scenario.description | jsonString | safe }},
+      "url": "{{ site.url }}/select/{{ scenario.slug }}/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-lead", ".aeo-summary"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场排行榜", "item": "{{ site.url }}/ranking/" },
+        { "@type": "ListItem", "position": 3, "name": {{ scenario.shortTitle | jsonString | safe }}, "item": "{{ site.url }}/select/{{ scenario.slug }}/" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": {{ (scenario.shortTitle ~ "（共 " ~ scenario.items.length ~ " 家）") | jsonString | safe }},
+      "numberOfItems": {{ scenario.items.length }},
+      "itemListElement": [
+        {% for item in scenario.items %}
+        {
+          "@type": "ListItem",
+          "position": {{ loop.index }},
+          "name": {{ item.name | jsonString | safe }},
+          "url": "{{ site.url }}/dossier/{{ item.slug }}/"
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for f in scenario.faqs %}
+        {
+          "@type": "Question",
+          "name": {{ f.q | jsonString | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ f.a | jsonString | safe }}
+          }
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<section class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/ranking/">机场排行榜</a> / <span>{{ scenario.shortTitle }}</span>
+  </nav>
+  <p class="section-kicker">{{ scenario.kicker }} · 共 {{ scenario.items.length }} 家 · 更新于 {{ site.updatedAt }}</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.75rem);margin-block:0.4rem 0.9rem;">{{ scenario.h1 }}</h1>
+  <p class="hero-lead reading-measure">{{ scenario.lead }}</p>
+
+  <div class="notice-banner aeo-summary">
+    <strong>场景速览结论（TL;DR）：</strong>{{ scenario.tldr }}
+  </div>
+
+  <!-- 场景切换胶囊 -->
+  <nav aria-label="按场景选梯子切换" class="flex-wrap-gap mt-2">
+    <a href="/ranking/" class="btn btn--sm">总排行榜 (57家)</a>
+    <a href="/select/budget/" class="btn btn--sm">便宜与按量攻略</a>
+    <a href="/select/use-cases/" class="btn btn--sm">AI 与流媒体场景</a>
+    <a href="/select/offers/" class="btn btn--sm">优惠码汇总</a>
+    {% for sc in scenarios %}
+    <a href="/select/{{ sc.slug }}/" class="btn btn--sm {% if sc.slug == scenario.slug %}btn--primary{% endif %}" {% if sc.slug == scenario.slug %}aria-current="page"{% endif %}>{{ sc.shortTitle }}</a>
+    {% endfor %}
+  </nav>
+</section>
+
+<section class="container section-band">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">筛选结果 · 共 {{ scenario.items.length }} 家</p>
+      <h2 class="section-title">{{ scenario.shortTitle }}清单与价格对比</h2>
+    </div>
+    <a href="/lab/cost/" class="mono" style="font-size:0.84rem;">算清每 GB 真实单价 →</a>
+  </div>
+  <p class="mb-2" style="font-size:0.9rem;color:var(--muted-ink);">{{ scenario.filterNote }}</p>
+
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="scenario-list-cap">
+    <table class="data-table">
+      <caption id="scenario-list-cap">{{ scenario.shortTitle }}（共 {{ scenario.items.length }} 家，按全站收录顺位排列）</caption>
+      <thead>
+        <tr>
+          <th scope="col">全站顺位</th>
+          <th scope="col">机场名称</th>
+          <th scope="col">线路架构</th>
+          <th scope="col">套餐起步报价</th>
+          <th scope="col">标称每 GB</th>
+          <th scope="col">优惠码 / 设备</th>
+          <th scope="col">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in scenario.items %}
+        <tr>
+          <td class="mono col-nowrap">#{{ p.displayOrder | padOrder }}</td>
+          <th scope="row">
+            <a href="/dossier/{{ p.slug }}/" style="text-decoration:none;font-weight:700;">{{ p.name }}</a>
+            <div class="mono" style="font-size:0.72rem;color:var(--muted-ink);">{% if p.placement == 'sponsored' %}合作推荐{% else %}目录收录{% endif %}</div>
+          </th>
+          <td style="font-size:0.84rem;">{{ p.routes or "待核验" }}</td>
+          <td class="mono" style="font-size:0.84rem;">{{ p.price.summary if p.price else "待核验" }}</td>
+          <td class="mono col-nowrap">{% if p.mainPlan %}¥{{ p.mainPlan.perGb }}{% else %}待核验{% endif %}</td>
+          <td style="font-size:0.82rem;">
+            {% if p.coupon and p.coupon.code %}<span class="coupon-pill">{{ p.coupon.code }}</span>{% endif %}
+            {% if p.deviceLimit %}<div class="mono" style="font-size:0.74rem;color:var(--muted-ink);margin-block-start:0.2rem;">{{ p.deviceLimit }}</div>{% endif %}
+          </td>
+          <td class="col-nowrap">
+            <div class="flex-wrap-gap" style="flex-wrap:nowrap;">
+              <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看档案</a>
+              {% if p.publishLink %}
+              <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">官网注册</a>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container section-band">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">常见问题直答</p>
+      <h2 class="section-title">{{ scenario.shortTitle }}常见问题</h2>
+    </div>
+    <a href="/ranking/#faq" class="mono" style="font-size:0.84rem;">查看总排行榜 12 问 →</a>
+  </div>
+  <div class="grid-12">
+    {% for f in scenario.faqs %}
+    <article class="col-span-4 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">{{ f.q }}</h3>
+      <p style="font-size:0.9rem;color:var(--muted-ink);">{{ f.a }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

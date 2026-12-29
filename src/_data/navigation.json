@@ -4,16 +4,19 @@
       "code": "01",
       "id": "select",
       "label": "HOT",
-      "zhLabel": "机场推荐",
-      "url": "/select/",
+      "zhLabel": "机场与梯子推荐",
+      "url": "/ranking/",
       "items": [
-        { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026-2027机场选购四步法与合作席位说明" },
-        { "label": "57家机场排行榜与目录大全", "url": "/select/directory/", "desc": "全量机场序列、套餐价格与官网链接核验" },
-        { "label": "便宜机场与按量计费攻略", "url": "/select/budget/", "desc": "月付、不限时流量包与性价比拆解" },
-        { "label": "ChatGPT与流媒体解锁机场", "url": "/select/use-cases/", "desc": "AI工具、Netflix、Disney+与TikTok选法" },
-        { "label": "机场优惠码与一元试用指南", "url": "/select/offers/", "desc": "试用测试清单与优惠活动防坑" },
-        { "label": "机场套餐真实算价器", "url": "/lab/cost/", "desc": "一键算清月均成本与每 GB 单价" },
-        { "label": "多机场参数并排对比", "url": "/lab/compare/", "desc": "对比57家机场套餐、优惠码与核验档案" }
+        { "label": "2026-2027 机场排行榜（57家总榜）", "url": "/ranking/", "desc": "十大机场、分项分类榜、每GB单价与12问全解" },
+        { "label": "机场怎么选（避坑总指南）", "url": "/select/", "desc": "2026-2027机场与梯子选购四步法" },
+        { "label": "57家机场全量核验目录", "url": "/select/directory/", "desc": "支持排序筛选的全站57家机场价格与安全台账" },
+        { "label": "稳定机场推荐（晚高峰抗丢包）", "url": "/select/stable/", "desc": "IEPL/IPLC专线与BGP多线优化主力清单" },
+        { "label": "IEPL / IPLC 专线机场对比", "url": "/select/special-line/", "desc": "物理内网专线机场起步价与优惠码汇总" },
+        { "label": "便宜机场与按量不限时攻略", "url": "/select/budget/", "desc": "月付止损、低价学生党与按量流量包（另见 /select/payg/）" },
+        { "label": "AI / ChatGPT 与流媒体机场", "url": "/select/ai/", "desc": "ChatGPT、Claude、Gemini、Netflix 解锁选型" },
+        { "label": "不限设备机场推荐", "url": "/select/unlimited-devices/", "desc": "手机、电脑、平板多端共用不限设备数清单" },
+        { "label": "机场优惠码与试用指南", "url": "/select/offers/", "desc": "合作折扣码汇总与晚高峰5项测试清单" },
+        { "label": "套餐算价器 & 多机场并排对比", "url": "/lab/cost/", "desc": "扣除2x/3x倍率算真实每GB单价（对比页 /lab/compare/）" }
       ]
     },
     {
@@ -24,12 +27,13 @@
       "url": "/decode/",
       "items": [
         { "label": "机场使用教程总索引", "url": "/decode/", "desc": "客户端下载、订阅导入与线路常识" },
-        { "label": "Clash机场与Verge教程", "url": "/decode/clients/clash-verge-rev/", "desc": "Windows/Mac 主力客户端教程" },
+        { "label": "Clash机场与Verge教程", "url": "/decode/clients/clash-verge-rev/", "desc": "Windows/Mac 主力 Mihomo 内核客户端教程" },
         { "label": "小火箭Shadowrocket教程", "url": "/decode/clients/shadowrocket/", "desc": "iPhone / iPad 苹果用户导入订阅指南" },
         { "label": "v2rayN与安卓v2rayNG教程", "url": "/decode/clients/v2rayn/", "desc": "电脑与安卓手机常见导入配置" },
         { "label": "sing-box与Hiddify客户端", "url": "/decode/clients/sing-box/", "desc": "新一代轻量通用客户端介绍" },
         { "label": "IPLC / IEPL专线与中转区别", "url": "/decode/network/routes-and-transit/", "desc": "看懂专线机场为什么贵、晚高峰稳不稳" },
         { "label": "原生IP、住宅IP与防封常识", "url": "/decode/network/ip-reputation/", "desc": "为什么能看视频却打不开 ChatGPT" },
+        { "label": "按量付费与备用防失联机场", "url": "/select/payg/", "desc": "30家不限时流量包与双梯子容灾方案" },
         { "label": "机场常见问题189问百科", "url": "/clinic/basics/", "desc": "连不上、全红、节点倍率等全解答" }
       ]
     },
@@ -49,6 +53,8 @@
     }
   ],
   "footerPolicyLinks": [
+    { "label": "评分依据与核验方法论", "url": "/methodology/" },
+    { "label": "全站榜单更新记录", "url": "/changelog/" },
     { "label": "测评标准与客观声明", "url": "/policy/editorial/" },
     { "label": "合作推广与佣金披露", "url": "/policy/affiliate/" },
     { "label": "隐私安全声明", "url": "/policy/privacy/" },

@@ -8,8 +8,8 @@ permalink: "/dossier/{{ provider.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
   title: "{{ provider.name }}怎么样？2026-2027套餐价格、优惠码与官网安全核验"
-  keywords: "{{ provider.name }},{{ provider.name }}机场,{{ provider.name }}怎么样,{{ provider.name }}官网,{{ provider.name }}优惠码,2026-2027机场推荐,2026-2027梯子推荐"
-  description: "{{ provider.name }} 2026-2027最新档案：{{ provider.price.summary if provider.price else '收录官网HTTPS安全状态' }}，含{{ provider.name }}月付/年付套餐价格对比、优惠码、线路协议与Clash/小火箭使用指南。"
+  keywords: "{{ provider.name }},{{ provider.name }}机场,{{ provider.name }}梯子,{{ provider.name }}怎么样,{{ provider.name }}官网,{{ provider.name }}优惠码,2026-2027机场推荐,2026-2027梯子推荐"
+  description: "{{ provider.name }} 2026-2027最新机场核验档案（全站第{{ provider.displayOrder }}位{% if provider.placement == 'sponsored' %}·合作推荐{% endif %}）：{% if provider.riskStatus != 'normal' %}⚠️已拦截外链的跑路/高危预警记录，{% elif provider.publishLink %}官网HTTPS安全已核验（HTTP {{ provider.probeHttpStatus }}），{% endif %}{{ provider.price.summary if provider.price else '月付/年付套餐价格与流量配额待补充核验' }}{% if provider.coupon and provider.coupon.code %}，优惠码{{ provider.coupon.code }}{% if provider.coupon.note %}（{{ provider.coupon.note }}）{% endif %}{% endif %}；线路{{ provider.routes or '架构待核验' }}，附{{ provider.name }}月付试水避坑建议及Clash/小火箭导入教程。"
 ---
 {% block extraHead %}
 <script type="application/ld+json">
@@ -275,7 +275,12 @@ eleventyComputed:
         <li>→ <a href="/decode/clients/v2rayn/">Windows / Android：v2rayN &amp; v2rayNG 教程</a></li>
         <li>→ <a href="/decode/clients/sing-box/">全平台：sing-box 与 Hiddify 客户端教程</a></li>
       </ul>
-      <a href="/clinic/troubleshooting/" class="btn btn--sm">导入失败 / 节点全红排查 →</a>
+      <div class="flex-wrap-gap">
+        <a href="/clinic/troubleshooting/" class="btn btn--sm">导入失败 / 节点全红排查 →</a>
+        <a href="/ranking/" class="btn btn--sm">返回机场排行榜总榜</a>
+        <a href="/select/stable/" class="btn btn--sm">稳定机场推荐</a>
+        <a href="/select/ai/" class="btn btn--sm">AI / ChatGPT 机场</a>
+      </div>
     </section>
   </div>
 </article>

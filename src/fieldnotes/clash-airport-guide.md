@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 title: Clash 机场推荐 2026-2027：适合 Clash Verge / Mihomo 使用的稳定机场怎么选
-description: 2026-2027针对 Clash 机场推荐、Clash 订阅机场与 Clash Verge Rev（Mihomo 内核）用户的完整选型与配置教程，拆解订阅格式、TUN模式与常见报错排查。
+description: 2026-2027针对Clash机场推荐、Clash订阅梯子与Clash Verge Rev（Mihomo/Clash.Meta内核）用户的完整选型与配置教程：详解原版停更避坑、订阅链接导入、TUN虚拟网卡终端代理与节点全红超时排查。
 code: FN-07
 category: 客户端机场攻略
 order: 7

@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 title: v2rayN 与安卓 v2rayNG 机场推荐 2026-2027：Windows 和手机用户怎么挑稳定机场
-description: 2026-2027针对 v2rayN 机场推荐、v2rayNG 机场推荐与 sing-box / Hiddify 用户的选型指南，解析系统代理端口、手机防杀后台以及订阅链接导入失败排查。
+description: 2026-2027针对v2rayN机场推荐、安卓v2rayNG梯子推荐与sing-box/Hiddify用户的完整配置指南：对比Xray-core与sing-box内核、系统代理端口与TUN模式差异、安卓防杀后台保活设置及订阅导入报错排查。
 code: FN-09
 category: 客户端机场攻略
 order: 9

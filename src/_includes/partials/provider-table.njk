@@ -7,15 +7,19 @@
     <div>
       <label for="dir-status-filter" class="visually-hidden">按条件筛选</label>
       <select id="dir-status-filter" data-dir-status>
-        <option value="all">全部机场 ({{ providers.length }}家)</option>
+        <option value="all">全部机场 ({{ rankingData.rows.length }}家)</option>
         <option value="sponsored">合作推荐前三席 (极连云/光年梯/快狸)</option>
-        <option value="has_plans">已补全套餐价格表</option>
-        <option value="has_coupon">含优惠码折扣</option>
+        <option value="special_line">IEPL / IPLC 专线与多线优化 ({{ rankingData.stats.specialLineCount }}家)</option>
+        <option value="payg">支持按量不限时流量包 ({{ rankingData.stats.paygCount }}家)</option>
+        <option value="ai_unlock">标注支持 ChatGPT / AI 解锁 ({{ rankingData.stats.aiCount }}家)</option>
+        <option value="unlimited_devices">标注不限设备数 ({{ rankingData.stats.unlimitedDeviceCount }}家)</option>
+        <option value="has_plans">已补全套餐价格表 ({{ rankingData.stats.priced }}家)</option>
+        <option value="has_coupon">含优惠码折扣 ({{ rankingData.stats.couponCount }}家)</option>
         <option value="has_logo">已展示品牌图标 (Logo)</option>
       </select>
     </div>
     <p class="mono" style="font-size:0.8rem;color:var(--muted-ink);margin-inline-start:auto;" data-dir-count>
-      当前显示 {{ providers.length }} / {{ providers.length }} 家
+      当前显示 {{ rankingData.rows.length }} / {{ rankingData.rows.length }} 家
     </p>
   </div>
 
@@ -24,7 +28,7 @@
   <div tabindex="0" role="region" aria-labelledby="dir-table-caption" class="table-wrapper">
     <table class="data-table" id="provider-directory-table">
       <caption id="dir-table-caption">
-        2026-2027 机场排行榜与 {{ providers.length }} 家机场目录（第 1–3 为合作推荐席位，4–8 为优先顺位，其余随机排列）
+        2026-2027 机场排行榜与 {{ rankingData.rows.length }} 家梯子目录（第 1–3 为合作推荐席位，4–8 为优先顺位）
       </caption>
       <thead>
         <tr>
@@ -34,13 +38,13 @@
           <th scope="col" data-type="string">
             <button type="button" class="sort-btn" commandfor="provider-directory-table" command="--sort" aria-description="可排序">机场名称</button>
           </th>
-          <th scope="col">线路</th>
-          <th scope="col">价格</th>
+          <th scope="col">线路等级</th>
+          <th scope="col">价格与每 GB 参考</th>
           <th scope="col">操作</th>
         </tr>
       </thead>
       <tbody>
-        {% for p in providers %}
+        {% for p in rankingData.rows %}
         <tr
           data-order="{{ p.displayOrder }}"
           data-name="{{ p.name | lower }}"
@@ -50,6 +54,10 @@
           data-has-logo="{{ 'true' if p.logo else 'false' }}"
           data-has-plans="{{ 'true' if p.price else 'false' }}"
           data-has-coupon="{{ 'true' if (p.coupon and p.coupon.code) else 'false' }}"
+          data-special-line="{{ 'true' if p.routeInfo.isSpecialLine else 'false' }}"
+          data-payg="{{ 'true' if p.hasPayg else 'false' }}"
+          data-ai="{{ 'true' if p.supportsAi else 'false' }}"
+          data-unlimited="{{ 'true' if p.isUnlimitedDevices else 'false' }}"
           data-risk="{{ p.riskStatus or 'normal' }}"
         >
           <td class="mono col-nowrap" data-value="{{ p.displayOrder }}">#{{ p.displayOrder | padOrder }}</td>
@@ -69,14 +77,14 @@
               {% endif %}
               <div>
                 <a href="/dossier/{{ p.slug }}/" style="font-weight:700;text-decoration:none;white-space:nowrap;">{{ p.name }}</a>
-                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{% if p.placement == 'sponsored' %}合作推荐{% elif p.riskStatus == 'defunct' %}⚠️ 已跑路{% elif p.riskStatus == 'high_risk' %}⚠️ 高危预警{% else %}目录收录{% endif %}</div>
+                <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);white-space:nowrap;">{% if p.placement == 'sponsored' %}合作推荐{% elif p.riskStatus == 'defunct' %}⚠️ 已跑路{% elif p.riskStatus == 'high_risk' %}⚠️ 高危预警{% else %}{{ p.positioning }}{% endif %}</div>
               </div>
             </div>
           </th>
           <td style="font-size:0.84rem;">
             {% if p.routes %}
               <div style="color:{% if p.riskStatus != 'normal' %}var(--vermilion-ink);font-weight:700{% else %}var(--ink){% endif %};">
-                {{ p.routes }}
+                <span class="mono" style="font-size:0.74rem;font-weight:700;">[{{ p.routeInfo.grade }}]</span> {{ p.routes }}
               </div>
               {% if p.protocols or p.deviceLimit %}
               <div style="font-size:0.76rem;color:var(--muted-ink);margin-block-start:0.15rem;">
@@ -84,7 +92,7 @@
               </div>
               {% endif %}
             {% else %}
-              <span class="mono" style="color:var(--muted-ink);">待核验</span>
+              <span class="mono" style="color:var(--muted-ink);">[{{ p.routeInfo.grade }}] 待核验</span>
             {% endif %}
           </td>
           <td style="font-size:0.84rem;">
@@ -92,6 +100,11 @@
               <div style="font-weight:700;color:{% if p.riskStatus != 'normal' %}var(--vermilion-ink){% else %}var(--ink){% endif %};">
                 {{ p.price.summary }}
               </div>
+              {% if p.mainPlan or p.hasPayg %}
+              <div class="mono" style="font-size:0.74rem;color:var(--muted-ink);margin-block-start:0.15rem;">
+                {% if p.mainPlan %}标称 ¥{{ p.mainPlan.perGb }}/GB{% endif %}{% if p.mainPlan and p.hasPayg %} · {% endif %}{% if p.hasPayg %}含不限时包{% endif %}
+              </div>
+              {% endif %}
               {% if p.coupon and p.coupon.code %}
               <div class="mono" style="font-size:0.76rem;color:var(--vermilion-ink);font-weight:700;margin-block-start:0.15rem;">
                 优惠码：{{ p.coupon.code }}{% if p.coupon.note %}（{{ p.coupon.note }}）{% endif %}

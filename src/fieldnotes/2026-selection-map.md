@@ -1,11 +1,11 @@
 ---
 layout: layouts/article.njk
 title: 2026-2027 机场推荐怎么选？从月付预算到稳定备用梯子避坑指南
-description: 2026-2027机场推荐选购攻略：不从虚幻的“跑分排行榜”开始，而是从日常流量估算、单月止损线、客户端适配与双机场容灾构建一套可复用的选购路径。
+description: 2026-2027机场推荐与梯子选购避坑攻略（12月更新）：跳过虚幻测速截图与暗广排行榜，从日常10–500GB流量估算、单月止损线、官网HTTPS安全核验、Clash/小火箭客户端适配与双机场容灾构建可复用的买机场决策路径。
 code: FN-01
 category: 消费决策调查
 order: 1
-updatedAt: "2026-12-22"
+updatedAt: "2026-12-29"
 audience: 需要从零选择或更换跨区网络服务的新老用户
 coreQuestion: 如何在不轻信营销测速榜单的前提下，建立低风险的网络工具消费组合？
 permalink: /fieldnotes/2026-selection-map/index.html

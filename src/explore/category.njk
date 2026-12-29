@@ -7,8 +7,9 @@ pagination:
 permalink: "/explore/{{ category.slug }}/index.html"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ category.title }} — 2026-2027 数字生活资源目录"
-  description: "{{ category.subtitle }} 官方主站入口、地区限制、价格模式、系统兼容与账号权限核验清单。"
+  title: "{{ category.title }} — 2026-2027 海外常用数字生活资源导航"
+  keywords: "{{ category.title }},2026-2027机场推荐,梯子推荐,海外AI工具导航,ChatGPT入口,流媒体解锁"
+  description: "2026-2027 {{ category.title }}官方资源核验清单（更新于{{ explore.updatedAt }}）：{{ category.subtitle }}，详细列出每个平台的官网主站直达入口、地区可用边界、付费模式、系统兼容与账号风控注册要求。"
 ---
 {% block extraHead %}
 <script type="application/ld+json">

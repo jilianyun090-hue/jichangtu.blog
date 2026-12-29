@@ -1,0 +1,8 @@
+---
+permalink: /data/airports.csv
+eleventyExcludeFromCollections: true
+---
+displayOrder,slug,name,placement,riskStatus,verification,publishLink,entryMonthly,entryYearly,effectiveLowestMonthly,mainPlanPerGb,hasPayAsYouGo,couponCode,routeGrade,routes,deviceLimit,unlockServices,dossierUrl
+{%- for p in rankingData.rows %}
+{{ p.displayOrder }},{{ p.slug }},"{{ p.name | replace('"', '""') }}",{{ p.placement }},{{ p.riskStatus or "normal" }},{{ p.verification }},{{ p.publishLink }},{{ p.entryMonthly if p.entryMonthly !== null else "" }},{{ p.entryYearly if p.entryYearly !== null else "" }},{{ p.effectiveLowestMonthly if p.effectiveLowestMonthly !== null else "" }},{{ p.mainPlan.perGb if p.mainPlan else "" }},{{ p.hasPayg }},{{ p.coupon.code if (p.coupon and p.coupon.code) else "" }},"{{ p.routeInfo.grade | replace('"', '""') }}","{{ (p.routes or '') | replace('"', '""') }}","{{ (p.deviceLimit or '') | replace('"', '""') }}","{{ (p.unlock.services | join(';') if (p.unlock and p.unlock.services) else '') | replace('"', '""') }}",{{ site.url }}/dossier/{{ p.slug }}/
+{%- endfor %}

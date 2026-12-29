@@ -11,7 +11,7 @@ User-agent: *
 Allow: /
 Disallow: /pagefind/
 
-# 允许主流搜索引擎与 AI 检索引擎抓取公开页面及 /llms.txt、/llms-full.txt
+# 允许主流搜索引擎与 AI 检索引擎抓取公开页面、/llms.txt、/llms-full.txt 及 /data/airports.csv
 User-agent: Bingbot
 Allow: /
 Disallow: /pagefind/
@@ -47,6 +47,10 @@ Allow: /
 
 User-agent: Amazonbot
 Allow: /
+
+User-agent: Baiduspider
+Allow: /
+Disallow: /pagefind/
 {% endif %}
 
 Sitemap: {{ site.url }}/sitemap.xml

@@ -194,10 +194,19 @@ function initDirectoryTable(): void {
       const hasLogo = row.dataset.hasLogo === 'true';
       const hasPlans = row.dataset.hasPlans === 'true';
       const hasCoupon = row.dataset.hasCoupon === 'true';
+      const isSpecialLine = row.dataset.specialLine === 'true';
+      const hasPayg = row.dataset.payg === 'true';
+      const isAi = row.dataset.ai === 'true';
+      const isUnlimited = row.dataset.unlimited === 'true';
+      const risk = row.dataset.risk || 'normal';
 
       const matchesText = !q || name.includes(q) || aliases.includes(q);
       let matchesStatus = true;
       if (filterVal === 'sponsored') matchesStatus = placement === 'sponsored';
+      else if (filterVal === 'special_line') matchesStatus = isSpecialLine && risk === 'normal';
+      else if (filterVal === 'payg') matchesStatus = hasPayg && risk === 'normal';
+      else if (filterVal === 'ai_unlock') matchesStatus = isAi && risk === 'normal';
+      else if (filterVal === 'unlimited_devices') matchesStatus = isUnlimited && risk === 'normal';
       else if (filterVal === 'has_plans') matchesStatus = hasPlans;
       else if (filterVal === 'has_coupon') matchesStatus = hasCoupon;
       else if (filterVal === 'link_verified') matchesStatus = verification === 'link_verified';

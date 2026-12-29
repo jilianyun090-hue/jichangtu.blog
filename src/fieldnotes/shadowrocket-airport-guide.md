@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 title: Shadowrocket 小火箭机场推荐 2026-2027：iPhone 苹果手机选订阅与分流教程
-description: 2026-2027面向 Shadowrocket 机场推荐与小火箭用户：详解外区 Apple ID 避坑、规则/全局模式区别、ChatGPT与流媒体分流配置以及订阅导入报错处理。
+description: 2026-2027面向Shadowrocket小火箭机场推荐与iPhone/iPad苹果手机用户的保姆级教程：详解个人外区Apple ID下载防锁机、规则分流与全局代理区别、ChatGPT与Netflix流媒体分流配置及订阅导入失败排查。
 code: FN-08
 category: 客户端机场攻略
 order: 8

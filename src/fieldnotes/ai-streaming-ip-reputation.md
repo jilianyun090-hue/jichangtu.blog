@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 title: ChatGPT 与流媒体机场推荐 2026-2027：原生 IP、住宅 IP 与防风控解析
-description: 2026-2027为什么有些机场看视频飞快却用不了 ChatGPT？详解原生 IP、广播 IP、住宅 IP 与 Netflix/Disney+/TikTok/Claude 解锁原理。
+description: 2026-2027为什么有些机场看视频飞快却打不开ChatGPT与Claude？深入拆解原生IP、广播IP、机房ASN与住宅IP的风控机制差异，附Netflix、Disney+、TikTok、Gemini地区合规选型避坑与避开香港节点指南。
 code: FN-06
 category: 技术与消费解码
 order: 6

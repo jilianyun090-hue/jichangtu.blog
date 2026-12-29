@@ -1,0 +1,618 @@
+---
+layout: layouts/base.njk
+title: 机场排行榜 2026-2027：57 家机场推荐与梯子价格对比（12 月更新）
+keywords: 机场排行榜,机场推荐,梯子推荐,2026-2027机场排行榜,2027机场推荐,2026-2027梯子推荐,十大机场排行,稳定机场推荐,便宜机场推荐,专线机场推荐
+description: 2026-2027机场排行榜与梯子推荐总榜（12月29日更新）：汇总57家机场推荐顺位、官网HTTPS安全核验、47家完整月付/年付报价与每GB标称参考单价、十大机场对比、5个分项分类榜、10大选型场景与12问高频问答；前三合作主推位（极连云、光年梯、快狸）明确披露。
+permalink: /ranking/index.html
+usePagefind: true
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#org",
+      "name": {{ site.name | jsonString | safe }},
+      "url": "{{ site.url }}/",
+      "email": "{{ site.editorialEmail }}",
+      "publishingPrinciples": "{{ site.url }}/policy/editorial/",
+      "correctionsPolicy": "{{ site.url }}/policy/corrections/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#site",
+      "name": {{ site.name | jsonString | safe }},
+      "url": "{{ site.url }}/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "{{ site.url }}/#org" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "{{ site.url }}/search/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场排行榜", "item": "{{ site.url }}/ranking/" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-08",
+      "dateModified": "{{ site.updatedAt }}",
+      "mainEntityOfPage": "{{ site.url }}/ranking/",
+      "image": "{{ site.url }}/assets/og-cover.png",
+      "author": { "@type": "Organization", "name": {{ site.author | jsonString | safe }}, "url": "{{ site.url }}/about/" },
+      "publisher": { "@id": "{{ site.url }}/#org" },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".hero-lead", ".aeo-summary", ".faq-answer"]
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "2026-2027 中文机场排行榜与价格核验台账（57家）",
+      "description": "汇总57家机场与梯子服务商的固定收录顺位、官网HTTPS核验、月付/年付报价、每GB标称参考单价、优惠码与风险等级。",
+      "url": "{{ site.url }}/ranking/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "{{ site.url }}/data/airports.csv"
+        }
+      ],
+      "creator": { "@id": "{{ site.url }}/#org" },
+      "dateModified": "{{ site.updatedAt }}",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "ItemList",
+      "name": "2026-2027 机场排行榜与梯子推荐完整榜单（57家）",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": {{ rankingData.rows.length }},
+      "itemListElement": [
+        {% for p in rankingData.rows %}
+        {
+          "@type": "ListItem",
+          "position": {{ p.displayOrder }},
+          "name": {{ p.name | jsonString | safe }},
+          "url": "{{ site.url }}/dossier/{{ p.slug }}/"
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026-2027 机场排行榜第一名和前三名分别是哪几家？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "机场严选第 01–03 位固定合作推荐席位依次为极连云（IEPL/IPLC 专线，月付 ¥15.5 起，优惠码 JLY888）、光年梯（全线 IPLC 专线，月付 ¥18 起，优惠码 GNT80）、快狸（60+ 专线节点，月付 ¥18 起，优惠码 kl888），三家均已完成 HTTPS 安全核验且明确标注推广合作关系（rel=sponsored）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2026-2027 年十大机场推荐前十名有哪些？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本站固定优先顺位前十名依次为：极连云、光年梯、快狸（以上 1–3 为合作推荐）、大佬云、速界、瞬云、环球梯、神行加速（以上 4–8 为目录优先顺位）、拼好连 (Runway Cloud) 与 lizione。第 9 名及以后同时提供便宜月付、年付低价、专线与不限时等分项筛选。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机场推荐和梯子推荐是一回事吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在中文检索语境中，“梯子”通常泛指代理订阅服务（俗称机场）及配套客户端；购买机场订阅链接后导入 Clash Verge Rev、Shadowrocket（小火箭）或 v2rayN 即可使用，因此 2026-2027 机场推荐与梯子推荐对比的是同一批服务商。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这份机场排行榜含测速截图吗？排名依据是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不含虚构测速或单次峰值截图。第 01–03 为明确披露的合作推荐席位，第 04–08 为目录固定优先顺位；其余指标（月付入门价、折合最低月价、标称每 GB 单价、线路等级、风险等级与 HTTPS 安全状态）均由公开资料与实测链接探测计算得出，未采购实测的字段如实标为待核验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "合作机场会影响排行榜其他榜单的客观数据吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。合作关系仅决定首页与总表前 3 席推荐展示位，且全站统一标注合作推荐与 rel=sponsored；便宜月付榜、年付低价榜、每 GB 参考榜与风险拦截状态均按公开套餐报价与安全探测规则自动计算。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "第一次买机场或梯子应该买月付、年付还是按量不限时？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "第一次试水一律只买月付或小额试用，确认自家电信/联通/移动宽带晚高峰（20:00–23:00）连续稳定后再考虑季付或年付；轻度查资料或防失联备用可配一份按量不限时流量包。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机场一个月多少钱、每 GB 单价多少算合理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按全站 47 家已补全报价统计，主流 IEPL/IPLC 专线机场月付主力档集中在 ¥15–¥25（100–150GB），标称每 GB 约 ¥0.12–¥0.20；部分年付小包可折合 ¥7–¥9/月。若标称过低但节点带 2x/3x 倍率，请用机场算价器核对真实单价。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "排行榜上写“待核验”或靠后的机场是不是不能买？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。未补全报价的 10 家机场因缺乏完整公开套餐信息保留为“待核验”，而部分排在后面的服务商（如 9云、锦云、山海机场）月付起步仅 ¥6。但已确认跑路的「奈云」与高危「隐云」已永久拦截外链，切勿充值。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "排行榜上的机场能用 ChatGPT、Claude 和看 Netflix 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "全站有 39 家在公开资料中标注支持 AI 或流媒体解锁，但实际可用性受出口 IP 并发与平台规则实时影响；使用 ChatGPT/Claude 务必避开香港节点，选择日本、新加坡或美国节点并月付实测。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "电脑和手机买完机场订阅应该用什么客户端？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows/macOS/Linux 桌面端推荐开源活跃维护的 Clash Verge Rev（Mihomo 内核）、v2rayN 或 sing-box；iPhone/iPad 推荐使用个人海外区 Apple ID 购买 Shadowrocket（小火箭）或 Stash；Android 推荐 v2rayNG 或 Clash Meta。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "机场排行榜多久更新一次？在哪里看历史变动？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "随机场价格变动、新品牌收录及 HTTPS 安全探测结果实时更新，页面顶部标注最新日期，全站修订与风险拦截记录统一归档在更新记录页（/changelog/）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速判断一家机场官网链接是不是安全的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "核对官网是否启用有效 HTTPS 证书、是否存在裸 IP 端口或异常跨域名跳转。本站已对 55 家正常运营机场开放核验后的官网注册入口，并在每家档案页保留探测记录。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<section class="container section-band">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <span>2026-2027 机场排行榜</span>
+  </nav>
+  <p class="section-kicker">2026-2027 机场排行榜 · 梯子推荐总榜 · <time datetime="{{ site.updatedAt }}">{{ site.updatedAt }}</time> 更新</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.8vw,2.9rem);margin-block:0.4rem 0.9rem;">机场排行榜 2026-2027：{{ rankingData.stats.total }} 家机场推荐与梯子价格对比</h1>
+  <p class="hero-lead reading-measure">
+    2026 年 12 月机场与梯子排行榜共收录 {{ rankingData.stats.total }} 家服务商：第 01–03 位固定合作推荐席位依次为<strong>极连云</strong>（月付 ¥15.5 起，优惠码 <code class="mono">JLY888</code>）、<strong>光年梯</strong>（月付 ¥18 起，优惠码 <code class="mono">GNT80</code>）、<strong>快狸</strong>（月付 ¥18 起，优惠码 <code class="mono">kl888</code>），第 04–08 位为<strong>大佬云、速界、瞬云、环球梯、神行加速</strong>。全站已完成 {{ rankingData.stats.priced }} 家完整套餐报价收录与 {{ rankingData.stats.publishedLinks }} 家官网注册入口开放，已跑路/高危品牌（奈云、隐云）已永久拦截外链。
+  </p>
+
+  <div class="notice-banner aeo-summary">
+    <strong>快速结论（TL;DR）：</strong>这份 2026-2027 机场排行榜与梯子推荐对比的是同一批代理订阅服务。<strong>全站不编造凌晨峰值测速截图</strong>，全部价格、优惠码、每 GB 标称参考单价与 HTTPS 链接状态均可核对；首次购买请先月付试水 1 个月，并配合 <a href="/lab/cost/">套餐真实算价器</a> 检查 2x/3x 节点倍率。
+  </div>
+
+  <!-- 本页目录快捷跳转 -->
+  <nav aria-label="本页排行榜目录" class="flex-wrap-gap mt-2">
+    <a href="#top10-section" class="btn btn--sm btn--primary">十大机场前十名</a>
+    <a href="#sub-rankings-section" class="btn btn--sm">五大分项分类榜</a>
+    <a href="#scenario-matrix-section" class="btn btn--sm">按场景选梯子</a>
+    <a href="#full-ranking-section" class="btn btn--sm">完整 {{ rankingData.stats.total }} 家总表</a>
+    <a href="#methodology-section" class="btn btn--sm">排名依据</a>
+    <a href="#risk-watchlist-section" class="btn btn--sm">跑路与风险预警</a>
+    <a href="#faq" class="btn btn--sm">排行榜 12 问</a>
+  </nav>
+</section>
+
+<!-- 前三席卡片 -->
+<section class="container section-band">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">重点推荐前三席 · 合作披露</p>
+      <h2 class="section-title">2026-2027 重点合作机场推荐前三名</h2>
+    </div>
+    <a href="/policy/affiliate/" class="mono" style="font-size:0.84rem;">推广合作与透明披露规则 →</a>
+  </div>
+  <div class="grid-12">
+    {% for p in rankingData.top3 %}
+    <article class="col-span-4 seat-card {% if loop.first %}seat-card--top{% endif %}">
+      <div>
+        <div class="seat-card__header mb-1">
+          <div class="provider-identity">
+            {% if p.logo %}
+            <img src="{{ p.logo.localPath }}" alt="{{ p.name }} 机场Logo" width="{{ p.logo.width }}" height="{{ p.logo.height }}" class="provider-logo">
+            {% else %}
+            <span class="provider-monogram" aria-hidden="true">{{ p.name | initials }}</span>
+            {% endif %}
+            <div>
+              <p class="mono" style="font-size:0.75rem;color:var(--vermilion-ink);">合作第 {{ p.displayOrder | padOrder }} 席</p>
+              <h3 class="serif-heading" style="font-size:1.3rem;">{{ p.name }}</h3>
+            </div>
+          </div>
+          <span class="badge badge--sponsored">合作推荐</span>
+        </div>
+        <dl class="spec-dl">
+          <dt>线路等级</dt><dd>{{ p.routeInfo.grade }}</dd>
+          <dt>月付入门 / 年付</dt><dd>{{ p.price.summary if p.price else "待核验" }}</dd>
+          <dt>标称每 GB 参考</dt><dd>{% if p.mainPlan %}¥{{ p.mainPlan.perGb }} / GB{% else %}待核验{% endif %}</dd>
+          <dt>优惠码</dt><dd>{% if p.coupon and p.coupon.code %}{{ p.coupon.code }}（{{ p.coupon.note }}）{% else %}无{% endif %}</dd>
+          <dt>设备 / 核验</dt><dd>{{ p.deviceLimit or "待核验" }} · HTTP {{ p.probeHttpStatus }}</dd>
+        </dl>
+      </div>
+      <div class="flex-wrap-gap">
+        <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">看详细套餐与档案</a>
+        {% if p.publishLink %}
+        <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">官网注册</a>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- 十大机场排行（前十名） -->
+<section class="container section-band" id="top10-section">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">Top 10 · 优先顺位前十名</p>
+      <h2 class="section-title">十大机场排行（前 10 名速览与入选特点）</h2>
+    </div>
+    <a href="/lab/compare/" class="mono" style="font-size:0.84rem;">任选 3 家并排对比 →</a>
+  </div>
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="top10-cap">
+    <table class="data-table">
+      <caption id="top10-cap">2026-2027 机场排行榜前十名（第 01–03 为合作推荐，第 04–08 为目录优先顺位）</caption>
+      <thead>
+        <tr>
+          <th scope="col">名次</th>
+          <th scope="col">机场名称</th>
+          <th scope="col">核心特点与适用人群</th>
+          <th scope="col">月付入门</th>
+          <th scope="col">标称每 GB</th>
+          <th scope="col">线路等级</th>
+          <th scope="col">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in rankingData.top10 %}
+        <tr>
+          <td class="mono col-nowrap">#{{ p.displayOrder | padOrder }}</td>
+          <th scope="row">
+            <a href="/dossier/{{ p.slug }}/" style="text-decoration:none;font-weight:700;">{{ p.name }}</a>
+            <div class="mono" style="font-size:0.72rem;color:var(--muted-ink);">{% if p.placement == 'sponsored' %}合作推荐{% else %}目录优先{% endif %}</div>
+          </th>
+          <td style="font-size:0.86rem;max-inline-size:38ch;">{{ p.summary or "已开放官网注册入口，套餐与特点待补充" }}</td>
+          <td class="mono col-nowrap">{% if p.entryMonthly %}¥{{ p.entryMonthly }} / 月{% else %}待核验{% endif %}</td>
+          <td class="mono col-nowrap">{% if p.mainPlan %}¥{{ p.mainPlan.perGb }}{% else %}待核验{% endif %}</td>
+          <td class="mono col-nowrap">{{ p.routeInfo.grade }}</td>
+          <td class="col-nowrap">
+            <div class="flex-wrap-gap" style="flex-wrap:nowrap;">
+              <a href="/dossier/{{ p.slug }}/" class="btn btn--sm">评测档案</a>
+              {% if p.publishLink %}
+              <a href="{{ p.registrationUrl }}" target="_blank" rel="sponsored nofollow noopener" class="btn btn--sm btn--primary">官网注册</a>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 分类排行榜：五个维度各取前五 -->
+<section class="container section-band" id="sub-rankings-section">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">分项榜单 · 客观指标自动计算</p>
+      <h2 class="section-title">分类排行榜：按低价月付、年付折合、每 GB 单价、专线与 AI 解锁</h2>
+    </div>
+    <span class="mono" style="font-size:0.8rem;color:var(--muted-ink);">严格按公开报价与字段计算，不含合作加权</span>
+  </div>
+
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="sub-rank-cap">
+    <table class="data-table">
+      <caption id="sub-rank-cap">五大单项指标前五名（点击品牌名查看详细套餐与官网安全探测）</caption>
+      <thead>
+        <tr>
+          <th scope="col">分类榜单</th>
+          <th scope="col">第 1 名</th>
+          <th scope="col">第 2 名</th>
+          <th scope="col">第 3 名</th>
+          <th scope="col">第 4 名</th>
+          <th scope="col">第 5 名</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><a href="/select/budget/">便宜月付排行</a></th>
+          {% for r in rankingData.byCheapMonthly | sliceArray(0, 5) %}
+          <td><a href="/dossier/{{ r.slug }}/">{{ r.name }}</a><div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">¥{{ r.entryMonthly }}/月</div></td>
+          {% endfor %}
+        </tr>
+        <tr>
+          <th scope="row"><a href="/select/budget/">年付折合低价排行</a></th>
+          {% for r in rankingData.byCheapYearly | sliceArray(0, 5) %}
+          <td><a href="/dossier/{{ r.slug }}/">{{ r.name }}</a><div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">¥{{ r.entryYearly }}/年 (¥{{ r.yearlyMonthlyEq }}/月)</div></td>
+          {% endfor %}
+        </tr>
+        <tr>
+          <th scope="row"><a href="/lab/cost/">标称每 GB 性价比</a></th>
+          {% for r in rankingData.byPerGb | sliceArray(0, 5) %}
+          <td><a href="/dossier/{{ r.slug }}/">{{ r.name }}</a><div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">¥{{ r.mainPlan.perGb }}/GB</div></td>
+          {% endfor %}
+        </tr>
+        <tr>
+          <th scope="row"><a href="/select/special-line/">IEPL / IPLC 专线榜</a></th>
+          {% for r in rankingData.bySpecialLine | sliceArray(0, 5) %}
+          <td><a href="/dossier/{{ r.slug }}/">{{ r.name }}</a><div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">{{ r.routeInfo.shortType }}</div></td>
+          {% endfor %}
+        </tr>
+        <tr>
+          <th scope="row"><a href="/select/ai/">AI / ChatGPT 解锁标注</a></th>
+          {% for r in rankingData.byAiUnlock | sliceArray(0, 5) %}
+          <td><a href="/dossier/{{ r.slug }}/">{{ r.name }}</a><div class="mono" style="font-size:0.74rem;color:var(--muted-ink);">{{ r.unlock.services | sliceArray(0, 3) | join(" · ") }}</div></td>
+          {% endfor %}
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 按场景看榜单矩阵 -->
+<section class="container section-band" id="scenario-matrix-section">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">按场景选梯子 · 精准导航</p>
+      <h2 class="section-title">不知道买哪家？按你的使用场景直接挑机场</h2>
+    </div>
+    <a href="/select/" class="mono" style="font-size:0.84rem;">查看新手四步避坑指南 →</a>
+  </div>
+  <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="scenario-cap">
+    <table class="data-table">
+      <caption id="scenario-cap">2026-2027 十大核心选型场景直达矩阵</caption>
+      <thead>
+        <tr>
+          <th scope="col">选购场景</th>
+          <th scope="col">入选数量</th>
+          <th scope="col">核心选法与避坑</th>
+          <th scope="col">专题页面</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">稳定主力机场（晚高峰抗丢包）</th>
+          <td class="mono">{{ rankingData.stats.specialLineCount }} 家</td>
+          <td>优先 IEPL/IPLC 专线或 BGP 多线优化，首次月付连测晚高峰</td>
+          <td><a href="/select/stable/" class="btn btn--sm">稳定机场推荐 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">IEPL / IPLC 物理专线机场</th>
+          <td class="mono">{{ rankingData.stats.specialLineCount }} 家</td>
+          <td>避开公网国际出口拥堵，注意检查节点是否 1.0x 倍率</td>
+          <td><a href="/select/special-line/" class="btn btn--sm">专线机场推荐 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">便宜机场 / 低价学生党</th>
+          <td class="mono">{{ rankingData.byCheapMonthly.length }} 家</td>
+          <td>看清最低实付周期与 2x/3x 倍率，用算价器核对每 GB 单价</td>
+          <td><a href="/select/budget/" class="btn btn--sm">便宜机场推荐 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">ChatGPT / Claude / Gemini AI 专用</th>
+          <td class="mono">{{ rankingData.stats.aiCount }} 家</td>
+          <td>务必避开香港节点，优选日/新/美低并发与原生 IP 落地</td>
+          <td><a href="/select/ai/" class="btn btn--sm">AI 机场推荐 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">按量付费 / 不限时流量包（备用）</th>
+          <td class="mono">{{ rankingData.stats.paygCount }} 家</td>
+          <td>不按月清零适合轻度与主力断线容灾，切忌单次囤太大额</td>
+          <td><a href="/select/payg/" class="btn btn--sm">按量不限时机场 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">不限设备（手机/电脑/iPad 共用）</th>
+          <td class="mono">{{ rankingData.stats.unlimitedDeviceCount }} 家</td>
+          <td>适合个人多终端在线，勿将订阅外传多人导致并发风控</td>
+          <td><a href="/select/unlimited-devices/" class="btn btn--sm">不限设备机场 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Clash / Clash Verge Rev (Mihomo)</th>
+          <td class="mono">桌面主流</td>
+          <td>停用原版 Clash，统一用开源 Clash Verge Rev 并在开发时开 TUN</td>
+          <td><a href="/fieldnotes/clash-airport-guide/" class="btn btn--sm">Clash 机场教程 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">iPhone / iPad 小火箭 Shadowrocket</th>
+          <td class="mono">iOS 主流</td>
+          <td>仅使用个人海外区 Apple ID 购买，切勿登录陌生共享账号</td>
+          <td><a href="/fieldnotes/shadowrocket-airport-guide/" class="btn btn--sm">小火箭机场教程 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Netflix / Disney+ / TikTok 流媒体</th>
+          <td class="mono">影音解锁</td>
+          <td>4K 消耗约 3–7GB/小时，关注低倍率大流量与地区版权属性</td>
+          <td><a href="/select/use-cases/" class="btn btn--sm">流媒体机场指南 →</a></td>
+        </tr>
+        <tr>
+          <th scope="row">机场优惠码与折扣汇总</th>
+          <td class="mono">{{ rankingData.stats.couponCount }} 家含码</td>
+          <td>核对优惠码属于“首单折扣”还是“循环永久折扣”</td>
+          <td><a href="/select/offers/" class="btn btn--sm">机场优惠码汇总 →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 完整 57 家机场排行榜 -->
+<section class="container section-band" id="full-ranking-section">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">全站 {{ rankingData.stats.total }} 家 · 实时筛选排序</p>
+      <h2 class="section-title">完整机场排行榜（{{ rankingData.stats.total }} 家价格、线路与风险总表）</h2>
+    </div>
+    <a href="/data/airports.csv" class="mono" style="font-size:0.84rem;">下载公开 CSV 台账 →</a>
+  </div>
+  <p class="mb-2" style="font-size:0.9rem;color:var(--muted-ink);">
+    注：第 01–03 为合作推荐席位，第 04–08 为目录优先顺位；“折合月价”取月付入门与年付折合月价中的较低值，“标称每 GB”按入门周期月付套餐直接相除（未计入高倍率节点折损），完整档位与历史探测记录请点进各家档案页查看。
+  </p>
+
+  {% include "partials/provider-table.njk" %}
+</section>
+
+<!-- 排名依据与风控提示 -->
+<section class="container section-band" id="methodology-section">
+  <div class="grid-12">
+    <div class="col-span-7 editorial-box">
+      <p class="section-kicker">排名依据 · 透明方法论</p>
+      <h2 class="serif-heading mb-1" style="font-size:1.35rem;">这份机场排行榜是怎么排出来的？</h2>
+      <p style="font-size:0.92rem;color:var(--muted-ink);margin-block-end:0.85rem;">
+        同一家机场在电信、联通、移动与不同省市晚高峰的表现差异极大，因此本站<strong>不编造虚假测速跑分</strong>，而是把合作披露、安全探测与可核验的套餐成本摊开在台面上：
+      </p>
+      <div class="table-wrapper">
+        <table class="data-table data-table--compact">
+          <thead>
+            <tr>
+              <th scope="col">顺位与指标</th>
+              <th scope="col">判定与计算规则</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">第 01–03 席（合作推荐）</th>
+              <td>极连云、光年梯、快狸为合作推广席位（外链标注 <code class="mono">rel="sponsored"</code>），仍须通过 HTTPS 安全探测且完整公开套餐价目表。</td>
+            </tr>
+            <tr>
+              <th scope="row">第 04–08 席（优先顺位）</th>
+              <td>大佬云、速界、瞬云、环球梯、神行加速按固定目录序列展示，与合作席位严格隔离披露。</td>
+            </tr>
+            <tr>
+              <th scope="row">线路等级（A / B / C / D）</th>
+              <td>A 专线（纯 IEPL/IPLC 物理内网）；B 专线+优化（混合专线或 BGP 多线）；C 中转/直连；D 资料待核验。</td>
+            </tr>
+            <tr>
+              <th scope="row">安全与风险状态</th>
+              <td>对全部 57 家注册域执行 HTTPS、裸 IP、跳转一致性检测；对已跑路的「奈云」与高危「隐云」强制屏蔽外链。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mt-2 flex-wrap-gap">
+        <a href="/methodology/" class="btn btn--sm">查看完整评分与核验方法论 →</a>
+        <a href="/changelog/" class="btn btn--sm">查看全站榜单更新记录 →</a>
+      </div>
+    </div>
+
+    <div class="col-span-5 editorial-box editorial-box--tint" id="risk-watchlist-section">
+      <p class="section-kicker">防坑预警 · 风险观察清单</p>
+      <h2 class="serif-heading mb-1" style="font-size:1.35rem;">跑路拦截与待补充核验名单</h2>
+      <p style="font-size:0.88rem;color:var(--muted-ink);margin-block-end:0.75rem;">
+        以下两家已列入<strong>永久拦截外链</strong>，切勿任何形式充值或购买：
+      </p>
+      <ul style="display:grid;gap:0.55rem;font-size:0.88rem;margin-block-end:1rem;">
+        <li style="border-inline-start:3px solid var(--vermilion-ink);padding-inline-start:0.75rem;">
+          <strong>⚠️ <a href="/dossier/naiyun/">奈云（第 34 位）</a></strong>：已确认跑路失联，全站拦截官网注册链接并保留警示档案。
+        </li>
+        <li style="border-inline-start:3px solid var(--vermilion-ink);padding-inline-start:0.75rem;">
+          <strong>⚠️ <a href="/dossier/yinyun/">隐云（第 44 位）</a></strong>：高危风险预警（与异常主体关联及通道异常），已拦截外链。
+        </li>
+      </ul>
+      <p style="font-size:0.86rem;color:var(--muted-ink);">
+        此外，目录中有 {{ rankingData.stats.unpriced }} 家机场（如 浪网、唯兔云、鲤云、二猫云、firefly、熊猫、无忧链接、微风网络 等）暂未补齐完整套餐表，档案中保持“待核验”，首次下单请务必先月付或查看官网结算页。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 排行榜常见问题（12 问与 FAQPage Schema 1:1 对应） -->
+<section class="container section-band" id="faq">
+  <div class="section-head">
+    <div>
+      <p class="section-kicker">AEO 高频直答 · 12 问</p>
+      <h2 class="section-title">机场排行榜与梯子推荐常见问题</h2>
+    </div>
+    <a href="/clinic/basics/" class="mono" style="font-size:0.84rem;">进入机场常见问题 189 问百科 →</a>
+  </div>
+
+  <div class="grid-12">
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">2026-2027 机场排行榜第一名和前三名分别是哪几家？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">机场严选第 01–03 位固定合作推荐席位依次为 <a href="/dossier/jilianyun/">极连云</a>（IEPL/IPLC 专线，月付 ¥15.5 起，优惠码 <code class="mono">JLY888</code>）、<a href="/dossier/guangnianti/">光年梯</a>（全线 IPLC 专线，月付 ¥18 起，优惠码 <code class="mono">GNT80</code>）、<a href="/dossier/kuaili/">快狸</a>（60+ 专线节点，月付 ¥18 起，优惠码 <code class="mono">kl888</code>），三家均已完成 HTTPS 安全核验并明确标注合作关系。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">2026-2027 年十大机场推荐前十名有哪些？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">本站优先顺位前十名依次为：极连云、光年梯、快狸（1–3 合作推荐）、大佬云、速界、瞬云、环球梯、神行加速（4–8 目录优先）、拼好连 (Runway Cloud) 与 lizione。你也可以在上方的“五大分项分类榜”按最低月付、年付低价或专线直接挑选。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">机场推荐和梯子推荐是一回事吗？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">在中文搜索习惯里，“梯子”是对科学上网代理工具的统称，现阶段绝大多数用户购买的都是提供订阅链接的“机场”服务，再配合 Clash Verge Rev、Shadowrocket（小火箭）或 v2rayN 客户端导入使用，因此 2026-2027 机场推荐与梯子推荐对比的是同一批服务商。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">这份机场排行榜含测速截图吗？排名依据是什么？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">不含虚构测速截图。第 01–03 为合作推荐席位，第 04–08 为目录固定优先顺位；其余指标（月付入门价、折合最低月价、标称每 GB 单价、线路等级与 HTTPS 探测状态）均基于公开套餐资料与链接检测计算，详见 <a href="/methodology/">评分与核验方法论</a>。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">合作机场会影响排行榜其他榜单的客观数据吗？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">不会。合作关系仅决定首页与目录前 3 席推荐位并统一标注 <code class="mono">rel="sponsored"</code>；便宜月付榜、年付低价榜、每 GB 参考榜与风险拦截完全由客观报价和安全探测规则自动生成。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">第一次买机场或梯子应该买月付、年付还是按量不限时？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">第一次买一律先选<strong>月付或小额试用</strong>，在自家宽带晚高峰（20:00–23:00）连测满 1 个月再考虑长期套餐；轻度用户或主力容灾备用推荐选 <a href="/select/payg/">按量不限时流量包</a>。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">机场一个月多少钱、每 GB 单价多少算合理？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">按全站 47 家已补全报价统计，IEPL/IPLC 专线主力月付档多在 ¥15–¥25（100–150GB），标称每 GB 约 ¥0.12–¥0.20；少数低价中转月付低至 ¥6–¥10。下单前建议用 <a href="/lab/cost/">机场算价器</a> 扣除 2x/3x 倍率核算真实单价。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">排行榜上写“待核验”或靠后的机场是不是不能买？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">不一定。部分排名靠后机场（如 9云、锦云、山海机场）入门月付仅 ¥6；但已确认跑路的「奈云」与高危「隐云」已永久拦截外链，切勿充值；未补全套餐的 10 家机场请以官网实时结算页为准。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">排行榜上的机场能用 ChatGPT、Claude 和看 Netflix 吗？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">全站有 {{ rankingData.stats.aiCount }} 家在公开资料标注支持 AI 工具，但实际解锁受出口 IP 并发与平台风控策略动态影响；用 ChatGPT/Claude 务必避开香港节点，详见 <a href="/select/ai/">AI 机场推荐指南</a>。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">电脑和手机买完机场订阅应该用什么客户端？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">桌面端（Windows/macOS/Linux）推荐使用 <a href="/decode/clients/clash-verge-rev/">Clash Verge Rev</a> 或 <a href="/decode/clients/v2rayn/">v2rayN</a>；iPhone/iPad 使用 <a href="/decode/clients/shadowrocket/">Shadowrocket 小火箭</a>；Android 使用 v2rayNG 或 sing-box。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">机场排行榜多久更新一次？在哪里看历史变动？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">随各家套餐报价、优惠码、新收录服务商及 HTTPS 安全探测结果持续更新，全站历次修订记录均归档于 <a href="/changelog/">更新记录页</a>。</p>
+    </article>
+
+    <article class="col-span-6 editorial-box">
+      <h3 class="serif-heading mb-1" style="font-size:1.05rem;">如何快速判断一家机场官网链接是不是安全的？</h3>
+      <p class="faq-answer" style="font-size:0.9rem;color:var(--muted-ink);">检查入口是否使用有效 HTTPS 证书、是否出现裸 IP 端口或异常跨域名跳转。本站已对 {{ rankingData.stats.publishedLinks }} 家正常运营机场开放核验后的注册入口，并在每家档案页保留安全探测日志。</p>
+    </article>
+  </div>
+</section>

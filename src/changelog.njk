@@ -1,0 +1,66 @@
+---
+layout: layouts/base.njk
+title: 机场严选更新记录与榜单变动日志（2026-2027）
+keywords: 机场严选更新记录,机场排行榜变动,2026-2027机场推荐,梯子推荐更新,跑路机场预警
+description: 机场严选（jichangtu.blog）全站更新记录与榜单变动日志：按日期透明记录57家机场收录增删、合作推荐席位调整、套餐价格与优惠码核验、已跑路跑雷机场拦截及SEO/GEO/AEO结构化升级明细。
+permalink: /changelog/index.html
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/changelog/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场排行榜", "item": "{{ site.url }}/ranking/" },
+        { "@type": "ListItem", "position": 3, "name": "全站更新记录", "item": "{{ site.url }}/changelog/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<section class="container section-band reading-measure">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/ranking/">机场排行榜</a> / <span>更新记录</span>
+  </nav>
+  <p class="section-kicker">全站变更台账 · 持续更新</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.85rem;">机场排行榜更新记录与核验日志</h1>
+  <p class="hero-lead">每一次机场价格核对、优惠码变更、高危跑路拦截与页面功能升级都会记录在此，不把旧数据当成现价。</p>
+
+  <div class="article-prose mt-2">
+    <h2>2026-12-29 · 排行榜枢纽页、5大场景分榜与 Bing SEO/GEO/AEO 全面升级</h2>
+    <ul>
+      <li>新增独立核心榜单页 <a href="/ranking/"><code>/ranking/</code>（2026-2027 机场排行榜）</a>，提供十大机场速览、五大单项分类榜（低价月付 / 年付低价 / 每 GB 单价 / IEPL-IPLC 专线 / AI 解锁）、10 大选型场景矩阵及全量 57 家 <code>ItemList</code> 与 12 问 <code>FAQPage</code> 结构化数据。</li>
+      <li>新增 5 个高意图场景专题页：<a href="/select/stable/">稳定机场推荐</a>、<a href="/select/special-line/">IEPL/IPLC 专线机场</a>、<a href="/select/ai/">AI / ChatGPT 机场</a>、<a href="/select/payg/">按量不限时机场</a>、<a href="/select/unlimited-devices/">不限设备机场</a>。</li>
+      <li>新增机器可读开源数据集 <a href="/data/airports.csv"><code>/data/airports.csv</code></a>、方法论专页 <a href="/methodology/"><code>/methodology/</code></a> 与本更新记录页，同步补齐全站 100+ 页面的加长版 Meta Description 与 IndexNow 推送支持。</li>
+    </ul>
+
+    <h2>2026-12-22 · 2026-2027 跨年口径与结构化语料升级</h2>
+    <ul>
+      <li>全站标题、关键词与 Open Graph 封面升级至 2026-2027 口径，补充 <code>/llms.txt</code> 与 <code>/llms-full.txt</code> 全量知识索引。</li>
+    </ul>
+
+    <h2>2026-12-09 · 补齐 55 家官网注册入口与 47 家套餐优惠码</h2>
+    <ul>
+      <li>新增收录拼好连 (Runway Cloud) 至 57 家总表；合作前三席位固定为极连云、光年梯、快狸，第 04–08 位为大佬云、速界、瞬云、环球梯、神行加速。</li>
+      <li>补全 47 家月付/年付套餐表与优惠码；对已跑路「奈云」与高危「隐云」实施永久外链拦截与档案预警。</li>
+    </ul>
+
+    <h2>2026-12-08 · 创刊基线与链接安全探测</h2>
+    <ul>
+      <li>完成全站首批服务商官网 HTTPS、裸 IP、跳转一致性探测，上线套餐真实算价器、多机场并排对比器与 189 问百科诊所。</li>
+    </ul>
+  </div>
+</section>

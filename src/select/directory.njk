@@ -1,8 +1,8 @@
 ---
 layout: layouts/base.njk
-title: 机场排行榜 2026-2027：57家机场排名、套餐价格对比与官网安全核验总表 (12月更新)
-keywords: 2026-2027机场排行榜,机场排行榜 2026-2027,57家机场排名,机场价格对比,机场官网安全核验,2026-2027机场推荐
-description: 2026-2027机场排行榜完整收录名单（57家）：第1-3合作主推位（极连云、光年梯、快狸）与4-8优先顺位明确标注，一张表看清47家月付入门价、年付价格、优惠码、IEPL/IPLC专线与HTTPS安全核验及跑路预警。
+title: 机场排行榜与目录 2026-2027：57家机场推荐、价格对比与官网安全核验总表
+keywords: 2026-2027机场排行榜,机场排行榜,机场推荐,梯子推荐,57家机场排名,机场价格对比,机场官网安全核验
+description: 2026-2027机场排行榜与梯子推荐完整收录总表（57家，12月29日更新）：第1-3合作主推位（极连云、光年梯、快狸）与4-8优先顺位明确标注，一张表对比47家月付入门价、年付折合价、每GB参考单价、优惠码、IEPL/IPLC专线与HTTPS安全核验。
 permalink: /select/directory/index.html
 ---
 {% block extraHead %}
@@ -25,19 +25,26 @@ permalink: /select/directory/index.html
     {
       "@type": "Dataset",
       "name": "2026-2027 中文机场服务商安全核验与套餐价格台账（57家）",
-      "description": "汇总57家机场的固定收录顺位、HTTPS官网核验状态、47家完整月付/年付套餐价格、优惠码、线路协议与跑路风险预警。",
+      "description": "汇总57家机场与梯子的固定收录顺位、HTTPS官网核验状态、47家完整月付/年付套餐价格、标称每GB参考单价、优惠码、线路协议与跑路风险预警。",
       "url": "{{ site.url }}/select/directory/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "{{ site.url }}/data/airports.csv"
+        }
+      ],
       "creator": { "@type": "Organization", "name": {{ site.name | jsonString | safe }} },
       "dateModified": "{{ site.updatedAt }}",
       "inLanguage": "zh-CN"
     },
     {
       "@type": "ItemList",
-      "name": "2026-2027 机场排行榜优先顺位前八席",
+      "name": "2026-2027 机场排行榜与梯子推荐全量目录（57家）",
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
-      "numberOfItems": 8,
+      "numberOfItems": {{ rankingData.rows.length }},
       "itemListElement": [
-        {% for p in providers | sliceArray(0, 8) %}
+        {% for p in rankingData.rows %}
         {
           "@type": "ListItem",
           "position": {{ p.displayOrder }},
@@ -51,8 +58,8 @@ permalink: /select/directory/index.html
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
-        { "@type": "ListItem", "position": 2, "name": "机场推荐指南", "item": "{{ site.url }}/select/" },
-        { "@type": "ListItem", "position": 3, "name": "57家机场排行榜目录", "item": "{{ site.url }}/select/directory/" }
+        { "@type": "ListItem", "position": 2, "name": "机场排行榜", "item": "{{ site.url }}/ranking/" },
+        { "@type": "ListItem", "position": 3, "name": "57家机场目录总表", "item": "{{ site.url }}/select/directory/" }
       ]
     }
   ]
@@ -61,13 +68,23 @@ permalink: /select/directory/index.html
 {% endblock %}
 <section class="container section-band">
   <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
-    <a href="/">机场严选首页</a> / <a href="/select/">01 机场推荐</a> / <span>57家机场排行榜总表</span>
+    <a href="/">机场严选首页</a> / <a href="/ranking/">机场排行榜</a> / <span>57家机场目录总表</span>
   </nav>
-  <p class="section-kicker">01 机场推荐 · {{ providers.length }} 家机场大全与安全核验榜 (12月更新)</p>
-  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 机场排行榜与 {{ providers.length }} 家机场价格对比总表</h1>
+  <p class="section-kicker">01 机场推荐 · {{ rankingData.rows.length }} 家机场大全与安全核验榜 (12月29日更新)</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-block:0.4rem 0.9rem;">2026-2027 机场排行榜与 {{ rankingData.rows.length }} 家梯子价格对比总表</h1>
   <p class="hero-lead reading-measure">
-    本表第 01–03 位为合作推荐席位（极连云、光年梯、快狸），第 04–08 位为优先展示序列（大佬云、速界、瞬云、环球梯、神行加速），其余条目随机排序。目前已补全 47 家套餐价格、优惠码与简介特点，55 家正常服务商均已开放“官网注册”超链接；已确认跑路的「奈云」与高危「隐云」已拦截外链并标注警示。
+    本表第 01–03 位为合作推荐席位（极连云、光年梯、快狸），第 04–08 位为优先展示序列（大佬云、速界、瞬云、环球梯、神行加速），其余条目按收录台账排序。目前已补全 {{ rankingData.stats.priced }} 家套餐价格、优惠码与简介特点，{{ rankingData.stats.publishedLinks }} 家正常服务商均已开放“官网注册”超链接；已确认跑路的「奈云」与高危「隐云」已拦截外链并标注警示。
   </p>
+
+  <nav aria-label="目录关联榜单" class="flex-wrap-gap mt-2 mb-2">
+    <a href="/ranking/" class="btn btn--sm btn--primary">看十大机场与五项分榜 →</a>
+    <a href="/select/stable/" class="btn btn--sm">稳定机场推荐</a>
+    <a href="/select/special-line/" class="btn btn--sm">IEPL/IPLC 专线</a>
+    <a href="/select/ai/" class="btn btn--sm">ChatGPT / AI 机场</a>
+    <a href="/select/payg/" class="btn btn--sm">按量不限时</a>
+    <a href="/select/unlimited-devices/" class="btn btn--sm">不限设备</a>
+    <a href="/data/airports.csv" class="btn btn--sm">导出 CSV 台账</a>
+  </nav>
 
   <div class="mt-2">
     {% include "partials/provider-table.njk" %}

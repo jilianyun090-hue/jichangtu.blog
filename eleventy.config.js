@@ -1,6 +1,7 @@
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy('src/assets');
   eleventyConfig.addPassthroughCopy('src/styles');
+  eleventyConfig.addPassthroughCopy('src/c8e4b91d3a7f46028e5d19a4f2c6b703.txt');
   eleventyConfig.addPassthroughCopy({ '_ts_dist': 'scripts' });
 
   eleventyConfig.addFilter('padOrder', (num) => String(num).padStart(2, '0'));

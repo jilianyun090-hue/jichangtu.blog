@@ -5,7 +5,7 @@
         <div class="brand-mark mb-1">
           <span class="brand-mark__dot" aria-hidden="true"></span>
           <span class="brand-mark__en" style="color:var(--paper);">{{ site.name }}</span>
-          <span class="brand-mark__zh" style="color:#C8C4B8;">2026-2027机场推荐导航</span>
+          <span class="brand-mark__zh" style="color:#C8C4B8;">2026-2027机场与梯子推荐</span>
         </div>
         <p class="footer-muted" style="max-inline-size:44ch;">
           专注于中文科学上网机场推荐、梯子排行榜核验、Clash/小火箭客户端教程与海外工具导航。坚持“合作席位明确标注、安全核验先于外链、未知套餐参数不虚构”。
@@ -16,23 +16,26 @@
       </div>
 
       <div class="col-span-4">
-        <h2 class="serif-heading mb-1" style="font-size:1rem;color:var(--paper);">网站声明与合规规范</h2>
+        <h2 class="serif-heading mb-1" style="font-size:1rem;color:var(--paper);">网站声明与数据公开</h2>
         <ul style="display:grid;gap:0.4rem;">
           {% for link in navigation.footerPolicyLinks %}
           <li><a href="{{ link.url }}">{{ link.label }}</a></li>
           {% endfor %}
+          <li><a href="/data/airports.csv">57家机场公开台账 (CSV)</a></li>
+          <li><a href="/llms.txt">AI 知识库索引 (llms.txt)</a></li>
         </ul>
       </div>
 
       <div class="col-span-3">
-        <h2 class="serif-heading mb-1" style="font-size:1rem;color:var(--paper);">热门频道直达</h2>
+        <h2 class="serif-heading mb-1" style="font-size:1rem;color:var(--paper);">热门榜单与专题直达</h2>
         <ul style="display:grid;gap:0.4rem;">
-          <li><a href="/select/">01 机场推荐与选购指南</a></li>
-          <li><a href="/select/directory/">{{ providers.length }}家机场排行榜目录</a></li>
-          <li><a href="/decode/">02 客户端教程与线路科普</a></li>
-          <li><a href="/explore/ai/">03 AI工具与海外资源</a></li>
-          <li><a href="/clinic/basics/">机场常见问题 (189问)</a></li>
-          <li><a href="/lab/cost/">机场套餐算价器</a></li>
+          <li><a href="/ranking/">2026-2027 机场排行榜（总榜）</a></li>
+          <li><a href="/select/directory/">{{ providers.length }}家机场全量目录表</a></li>
+          <li><a href="/select/stable/">稳定机场推荐</a> · <a href="/select/special-line/">专线机场</a></li>
+          <li><a href="/select/budget/">便宜机场推荐</a> · <a href="/select/payg/">按量不限时</a></li>
+          <li><a href="/select/ai/">AI / ChatGPT 机场</a> · <a href="/select/unlimited-devices/">不限设备</a></li>
+          <li><a href="/decode/">Clash / 小火箭 / v2rayN 教程</a></li>
+          <li><a href="/clinic/basics/">机场常见问题 (189问)</a> · <a href="/lab/cost/">算价器</a></li>
         </ul>
       </div>
     </div>

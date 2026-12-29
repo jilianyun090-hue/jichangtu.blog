@@ -1,0 +1,59 @@
+---
+layout: layouts/base.njk
+title: 机场排行榜评分依据与安全核验方法论（2026-2027）
+keywords: 机场评分方法,机场安全核验,机场排行榜依据,2026-2027机场推荐,梯子推荐标准
+description: 机场严选（jichangtu.blog）排行榜排名依据、资料核验标准与合作披露方法论：详解第01-03合作席位隔离原则、57家官网HTTPS与跳转安全探测规则、折合月价与标称每GB单价计算公式及跑路拦截机制。
+permalink: /methodology/index.html
+---
+{% block extraHead %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": {{ title | jsonString | safe }},
+      "description": {{ description | jsonString | safe }},
+      "url": "{{ site.url }}/methodology/",
+      "inLanguage": "zh-CN",
+      "dateModified": "{{ site.updatedAt }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "机场严选首页", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "机场排行榜", "item": "{{ site.url }}/ranking/" },
+        { "@type": "ListItem", "position": 3, "name": "评分与安全核验方法论", "item": "{{ site.url }}/methodology/" }
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+<section class="container section-band reading-measure">
+  <nav aria-label="面包屑导航" class="mono mb-1" style="font-size:0.8rem;color:var(--muted-ink);">
+    <a href="/">机场严选首页</a> / <a href="/ranking/">机场排行榜</a> / <span>评分与安全核验方法论</span>
+  </nav>
+  <p class="section-kicker">透明核验标准 · Methodology</p>
+  <h1 class="hero-headline" style="font-size:clamp(1.75rem,3.4vw,2.5rem);margin-block:0.4rem 0.85rem;">机场排行榜评分依据与安全核验方法论</h1>
+  <p class="hero-lead">所有数据均源自公开套餐报价、官方协议说明与自动化 HTTPS 链接探测，不含虚构的凌晨峰值测速图。</p>
+
+  <div class="article-prose mt-2">
+    <h2>1. 顺位规则与合作披露分离</h2>
+    <ul>
+      <li><strong>第 01–03 席（合作推荐位）</strong>：<a href="/dossier/jilianyun/">极连云</a>、<a href="/dossier/guangnianti/">光年梯</a>、<a href="/dossier/kuaili/">快狸</a>为明确披露的推广合作席位，站外注册链接统一标注 <code>rel="sponsored nofollow noopener"</code>。</li>
+      <li><strong>第 04–08 席（目录优先位）</strong>：大佬云、速界、瞬云、环球梯、神行加速按固定目录顺序展示，与合作位清楚区隔。</li>
+      <li><strong>分项榜单完全客观计算</strong>：便宜月付榜、年付折合低价榜、标称每 GB 性价比榜、IEPL/IPLC 专线榜与 AI 解锁标注榜均由脚本按公开数据自动筛选排序，合作关系不改变分项数据。</li>
+    </ul>
+
+    <h2>2. 价格与每 GB 单价计算公式</h2>
+    <ul>
+      <li><strong>折合最低月价</strong>：取 <code>月付入门价</code> 与 <code>年付最低价 ÷ 12</code> 两者中的较小值（仅用于横向价格比对，首次购买仍强烈建议优先月付试水）。</li>
+      <li><strong>标称每 GB 参考单价</strong>：<code>入门周期月付套餐价格 ÷ 该档位标称月流量 (GB)</code>。由于部分机场对特定高速/流媒体节点设 2x/3x 倍率，实际扣费成本请使用 <a href="/lab/cost/">机场算价器</a> 按倍率折算。</li>
+    </ul>
+
+    <h2>3. 官网入口安全探测门槛（Link Probe）</h2>
+    <p>本站对全部 {{ providers.length }} 家机场注册域名执行 HTTPS 证书、裸 IP 端口及跨域名重定向探测：55 家正常服务商开放「官网注册」超链接，已确认跑路的「奈云」与高危「隐云」永久屏蔽外链并置顶预警。详情见 <a href="/policy/editorial/">编辑准则</a> 与 <a href="/policy/affiliate/">推广披露</a>。</p>
+  </div>
+</section>
